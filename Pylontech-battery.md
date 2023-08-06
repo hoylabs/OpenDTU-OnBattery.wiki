@@ -1,0 +1,28 @@
+
+
+# Tools for Pylontech US2000/US3000/US5000
+
+Pylontech Battery BMS can communicate through a RS232 serial communication connection at the "Console" port.
+Please note that this connection needs regular old-school RS232 levels - +/- 3-12V. If you use a USB to serial adapter, those with TTL (5V) or 3,3V levels DO NOT WORK.
+
+You need a special crafted cable with RJ45 connector at the BMS side. You find USB-to-serial cables to buy for [Cisco routers](https://amzn.to/3rY6vu3)  and other network equipment with a RJ45 connector, you can use these cables but must change the pinout! This is shown in [this (lenghty) video.](https://www.youtube.com/watch?v=qj07v10E4XA)
+
+![grafik](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/4208120/8637e2a3-d124-4871-b6ac-683f5adc3594)
+![grafik](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/4208120/91b3fd1f-9633-4c5f-89ad-6aed6f98188e)
+
+
+## BatteryView Tool 
+
+https://www.panda-solar.de/Pylontech-US5000-Energiespeicher.html
+
+look at "Produktdatenblatt / Downloads" beside the description ("Beschreibung") 
+
+Deep link: https://www.panda-solar.de/images/BatteryView_us2000b_series_3-0-2-28_2.zip
+
+### Firmware
+
+Information about firmware problems: https://community.victronenergy.com/questions/182659/pylontech-us3000c-us5000-internal-failure-problem.html
+
+**Important!** Use at your own risk! Read before flash anything!
+
+Update-Program and Firmware: https://www.effekta.com/download/firmwareupdate-for-us2000c-3000c/
