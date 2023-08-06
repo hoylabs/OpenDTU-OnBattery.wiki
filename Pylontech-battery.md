@@ -1,6 +1,6 @@
 
 
-# Tools for Pylontech US2000/US3000/US5000
+# Tools for Pylontech US2000c/US3000c/US5000
 
 Pylontech Battery BMS can communicate through a RS232 serial communication connection at the "Console" port.
 Please note that this connection needs regular old-school RS232 levels - +/- 3-12V. If you use a USB to serial adapter, those with TTL (5V) or 3,3V levels DO NOT WORK.
