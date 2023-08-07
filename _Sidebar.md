@@ -9,6 +9,7 @@
 * [[Device Profiles|Device Profiles]]
 * [[MQTT|MQTT]]
 * [[Web API|Web API]]
+* [[Debugging|Debugging]]
 
 ## Hardware
 
