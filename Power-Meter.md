@@ -6,13 +6,18 @@ Power Meter supports 5 different modes
 * HTTP(S)+JSON
 * SML (OBIS)
 
-Examples for MQTT:
+### Examples for MQTT:
 * Tasmota and MQTT, push seperate values with rules [#344](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/344#discussioncomment-6592363)
 
 
-Examples for HTTP(S) + JSON: 
+### Examples for HTTP(S) + JSON: 
 
-* Shelly 3EM [#331](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/331#discussioncomment-6522927)
+**Shelly 3EM: Working configuration:**
+
+Discussion: [#331](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/331#discussioncomment-6522927)
+
+<img width="982" alt="Bildschirmfoto 2023-08-19 um 20 36 59" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/73672554/6cb9b160-55a9-46d7-8387-7f1e09d96d53">
+
 * Shelly PRO 3EM [#364](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/364)
 * Tasmota [#360](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/360#discussioncomment-6657308) [#339](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/339#discussioncomment-6544412) [#191](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/191#discussioncomment-5735887)
 * powerfox [#165](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/165#discussioncomment-6632189)
