@@ -10,7 +10,7 @@ This project supports communication with the JK BMS using a wired medium. Parame
 
 Multiple wiring methods are supported. The `battery.rx` and `battery.tx` pins must be defined in the pin mapping for all methods. When using the "RS-485 Transceiver on MCU" interface type, `battery.rxen` and `battery.txen` pins must also be defined. See the [device profile documentation](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles) for more details.
 
-### Untested: UART-TTL
+### UART-TTL
 
 The BMS may be connected directly to two ESP32 pins. For the UART receive pin on the ESP32 an input-only pin may be used.
 
@@ -46,7 +46,7 @@ This setup also works over long distances for the RS485 lines.
 └────────┘         └───────────┘       └────────┘         └───────┘
 ```
 
-Use the "TTL-UART on MCU" interface type in the OpenDTU-OnBattery settings for this setup. The ESP32 will talk UART to the converter board. The RS485 transceiver is transparent to the ESP32. That also means it has no explicit control over the transmitter or receiver.
+Use the "TTL-UART on MCU" interface type in the OpenDTU-OnBattery settings for this setup. The ESP32 will talk UART to the converter board. The RS485 transceiver is transparent to the ESP32. That also means it has no explicit control over the transmitter or receiver. That in turn might cause the ESP32 to read its own data. If that's the case, you will see errors in the message output (web console, serial interface), but the communication should still work. This is still to be tested.
 
 ### RS485 with Transceiver only
 
