@@ -40,9 +40,9 @@ Following modules have been found to be working well:
 ![SN65HVD230 CAN-Board 1](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a2a6f08c-af6b-48df-ab9b-c63a614e09cc)
 
 Connections to the RJ45 Port Pin:
-CAN L goes to PIN5
-CAN H goes to PIN4
-CAN Ground goes to PIN6
+1. CAN L goes to PIN5
+1. CAN H goes to PIN4
+1. CAN Ground goes to PIN6
 ![Pin Layout and Pylontech - - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/63756a22-e029-4704-a38e-1aa95b693444)
 
 
