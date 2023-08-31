@@ -33,13 +33,13 @@ OpenDTUonBattery can connect with the Pylontech batteries using CANbus.
 You need a simple module that can receive data (no transmition required).
 Following modules have been found to be working well:
 
-CAN Bus Shield with TJA1050 
+**CAN Bus Shield with TJA1050 **
 ![CAN Bus Shield with TJA1050 successfully tested with Pylontech battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f86d818f-d35f-4e8c-acfa-d23d9a20db21)
 
-SN65HVD230 CAN-Board
+**SN65HVD230 CAN-Board**
 ![SN65HVD230 CAN-Board 1](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a2a6f08c-af6b-48df-ab9b-c63a614e09cc)
 
-Connections to the RJ45 Port Pin
+Connections to the RJ45 Port Pin:
 CAN L goes to PIN5
 CAN H goes to PIN4
 CAN Ground goes to PIN6
