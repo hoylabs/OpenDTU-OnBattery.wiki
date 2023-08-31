@@ -15,4 +15,5 @@ https://youtu.be/slAlCC5aIq4?t=310
 
 ## Examples
 https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/360#discussioncomment-6739400
-![000 Important Tip about ADUM1201 b](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/7da5024c-d15e-426f-a9f0-3860551ed65e)
+![ADUM1201 Explanations Wiring](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6f411398-73f1-4e28-a180-2e89a13be8e1)
+
