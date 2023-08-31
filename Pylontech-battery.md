@@ -26,3 +26,23 @@ Information about firmware problems: https://community.victronenergy.com/questio
 **Important!** Use at your own risk! Read before flash anything!
 
 Update-Program and Firmware: https://www.effekta.com/download/firmwareupdate-for-us2000c-3000c/
+
+## CAN-Bus connection
+
+OpenDTUonBattery can connect with the Pylontech batteries using CANbus.
+You need a simple module that can receive data (no transmition required).
+Following modules have been found working well:
+CAN Bus Shield with TJA1050 
+![CAN Bus Shield with TJA1050 successfully tested with Pylontech battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f86d818f-d35f-4e8c-acfa-d23d9a20db21)
+
+SN65HVD230 CAN-Board
+![SN65HVD230 CAN-Board 1](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a2a6f08c-af6b-48df-ab9b-c63a614e09cc)
+
+Connections to the RJ45 Port Pin
+CAN L goes to PIN5
+CAN H goes to PIN4
+CAN Ground goes to PIN6
+![Pin Layout and Pylotech - - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/63756a22-e029-4704-a38e-1aa95b693444)
+
+
+
