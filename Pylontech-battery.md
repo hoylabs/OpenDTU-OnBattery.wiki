@@ -31,7 +31,8 @@ Update-Program and Firmware: https://www.effekta.com/download/firmwareupdate-for
 
 OpenDTUonBattery can connect with the Pylontech batteries using CANbus.
 You need a simple module that can receive data (no transmition required).
-Following modules have been found working well:
+Following modules have been found to be working well:
+
 CAN Bus Shield with TJA1050 
 ![CAN Bus Shield with TJA1050 successfully tested with Pylontech battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f86d818f-d35f-4e8c-acfa-d23d9a20db21)
 
