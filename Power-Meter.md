@@ -23,4 +23,5 @@ Discussion: [#331](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/33
 * powerfox [#165](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/165#discussioncomment-6632189)
 * simple JSON Array [#191](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/191#discussioncomment-5753809)
 * Volkszähler [#359](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/359#issuecomment-1667391372)
+* FHEM [#335](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/335#discussioncomment-6530449)
 
