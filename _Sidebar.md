@@ -21,7 +21,7 @@
 ## Software
 
 * [[Live View|Live View]]
-* [[Farbe des Wechselrichter-Fensters|Farbe des Wechselrichter-Fensters]]
+* [[Farbe des Wechselrichterfensters|Farbe des Wechselrichterfensters]]
 * [[VE.Direct|VE.Direct]]
 * [[Power Meter|Power Meter]]
 * [[Dynamic Power Limter|Dynamic Power Limiter]]
