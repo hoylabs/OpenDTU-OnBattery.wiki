@@ -24,6 +24,7 @@
 * [[VE.Direct|VE.Direct]]
 * [[Power Meter|Power Meter]]
 * [[Dynamic Power Limter|Dynamic Power Limiter]]
+* [[Dynamic Power Limiter ‐ Solar Passthrough|Dynamic Power Limiter ‐ Solar Passthrough]]
 * [[Battery|Battery]]
 * [[AC Charger|AC Charger]]
 
