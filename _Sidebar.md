@@ -14,6 +14,7 @@
 ## Hardware
 
 * [[Victron MPPT battery charger|Victron MPPT battery charger]]
+* [[VE.Direct|VE.Direct]]
 * [[Pylontech battery|Pylontech battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[Jikong JK BMS|Jikong JK BMS]]
@@ -22,7 +23,6 @@
 
 * [[Live View|Live View]]
 * [[Farbe des Wechselrichterfensters|Farbe des Wechselrichterfensters]]
-* [[VE.Direct|VE.Direct]]
 * [[Power Meter|Power Meter]]
 * [[Dynamic Power Limter|Dynamic Power Limiter]]
 * [[Dynamic Power Limiter ‐ Solar Passthrough|Dynamic Power Limiter ‐ Solar Passthrough]]
