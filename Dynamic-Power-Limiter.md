@@ -1,3 +1,5 @@
+
+
 How does Solar-Passthrough work?
 
 there are two modes
@@ -10,6 +12,7 @@ If there is no sunlight, no energy is fed into the grid. Once the start voltage 
 
 *to be described*
 
+More Details under [Dynamic Power Limiter ‐ Solar Passthrough](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar-Passthrough)
 
 Solar-Passthrough examples
 
