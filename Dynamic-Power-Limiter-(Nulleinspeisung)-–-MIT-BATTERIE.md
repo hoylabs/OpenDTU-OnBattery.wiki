@@ -51,3 +51,10 @@ _Sie müssen das Handbuch Ihrer Batterie lesen, um den Ladestand Ihrer Batterie 
 **DC Spannung - Stop solar passthrough:** Geben Sie eine Zahl sie leicht niedriger als der DC Spannung - Start solar passthrough ist.
 
 **DC Spannung - Lastkorrekturfaktor:** 0,0013 ist besser. Wenn Leistung von der Batterie abgegeben wird, bricht normalerweise die Spannung etwas ein. Damit nicht vorzeitig der Wechselrichter ausgeschaltet wird sobald der "Stop"-Schwellenwert erreicht wird, wird der hier angegebene Korrekturfaktor mit einberechnet. 
+
+![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/74dc1386-b569-4214-9057-7979a9667123)
+
+Mit Neustart einmal täglich, können Sie die „Tagesertrag“ Werte wieder auf Null setzen.
+Ein Neustart braucht man nur bei einer Batterie, ohne geht der Wechselrichter Nachts so oder so aus.
+im Gegenteil: Man kann um Mitternacht keinen Neustartbefehl senden/ausführen, da der Wechselrichter nicht an ist.
+
