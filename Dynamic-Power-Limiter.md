@@ -1,4 +1,8 @@
 
+Zero feed throttle (Nulleinspeisung) – [without Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%28Nulleinspeisung%29-%E2%80%93-OHNE-BATTERIE) 
+
+Zero feed throttle (Nulleinspeisung) – [with Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%28Nulleinspeisung%29-%E2%80%93-MIT-BATTERIE)
+
 
 How does Solar-Passthrough work?
 
