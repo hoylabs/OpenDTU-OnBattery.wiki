@@ -27,3 +27,8 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/336#discussioncomment
 https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/367
 
 ![](https://user-images.githubusercontent.com/91614910/259005314-b08eb544-71e1-4cf1-bb95-f5d1e3b3aec5.png)
+
+![OpenDTU-onBattery Dynamic Power Limiter DE -](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/dc8053be-017a-45f9-9d25-35daf606a79a)
+
+![OpenDTU-onBattery Dynamic Power Limiter EN -](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/89347ed5-a80d-40db-889a-cadc4224462a)
+
