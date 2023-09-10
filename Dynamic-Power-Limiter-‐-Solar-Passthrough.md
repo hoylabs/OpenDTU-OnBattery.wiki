@@ -46,3 +46,5 @@ Despite the above fact, the Victron Data showed 0 Amperes thus zero Watt during 
 It is not (yet) easy to explain the reason why it appears as if the Victron MPTT stopped producing (although it has not).
 In any case, Solar Passthrough is working, the battery is not charged above set limit and the Victron MPTT is producing the max possible amount.
 
+The relevant Victron MQTT Values are shown below:
+![Victron LeistungD](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b25c3fcc-0b8f-48de-90b6-7dff774b9d91)
