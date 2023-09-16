@@ -4,3 +4,5 @@ This section lists working examples of battery backed solar installations. All e
 [150|35 MPPT | 4x 385W | 2x 25,6V (51,2V Battery) | HM-1500 ](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/HM%E2%80%901500-%7C--4x-385W-%7C-150-35-MPPT-%7C--2x-25,6V-(51,2V)-LiFePo)
 
 [2x 100|20 MPPT | 2x 405Wp + 2x 415Wp | Pylontech 3,5kWh 48V | HM-1500 ](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/360)
+
+[1x 150|35 MPPT | 6x 405Wp | Pylontech 4,8kWh 48V | HM‐600](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/1x-150-35-MPPT-%7C-6x-405Wp-%7C-Pylontech-4,8kWh-48V-%7C-HM%E2%80%90600)
