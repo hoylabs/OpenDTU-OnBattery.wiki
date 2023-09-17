@@ -33,3 +33,19 @@ You can only notice this by monitoring the Amperes the 24V battery delivers.
 Thus, the above leave the 48V as the only sensible option (for significant power generation e.g. above 300W)
 
 ------------------------------------------
+
+### Wie viele Dunkelheitsstunden pro Tag?
+Die kürzeste Nacht hat ca. 6,5 Stunden Dunkelheit, ca 22:30h -   5:00h.
+
+Die längste Nacht dauert ca. 15,5 Stunden Dunkelheit, ca 17:00h - 8:30h. 
+
+Da das ganze   "Verschieben" der Sonnenauf- bzw. untergänge gleitend ist, kann man ungefähr so rechnen:
+6,5 Std + 15,5 Std = 22 Std.   
+Geteilt durch 2 ergibt eine _durchschnittliche Dunkelzeit_ von 11 Std.
+
+Detaillierter sieht es so aus:
+
+![NachtStunden](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/74bcc340-e837-4209-a80c-83622f3d966f)
+
+
+
