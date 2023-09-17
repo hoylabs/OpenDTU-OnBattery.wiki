@@ -17,3 +17,19 @@ I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25
 > - In case of 16 cells you get a voltage range from 48V-55.2V with a nominal voltage of your mentioned 51.2V.
 > - So, _**a „51.2V“ lifepo has a lower (maximum) voltage than a 48V lead acid battery.**_ 
 > **And in terms of 12/24/48V, it’s a 48V battery. Not a 51.2V one.**
+
+
+------------------------------------------
+
+### 12V, 24V or, 48V Battery?
+**The HOYMILES requires min 22V to start working** (Anlaufspannung)
+then it works until Voltage drops below 16V (Betriebsspannungsbereich)
+![](https://user-images.githubusercontent.com/129660360/241055695-cfda26dc-9230-47f6-b3be-7c358d915d28.JPG)
+
+**The HOYMILES has poor performance at 24V**
+The higher the production (above 500Watt), the worst is the performance of the Hoymiles at 24V.
+You can only notice this by monitoring the Amperes the 24V battery delivers.
+
+Thus, the above leave the 48V as the only sensible option (for significant power generation e.g. above 300W)
+
+------------------------------------------
