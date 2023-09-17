@@ -18,8 +18,7 @@ I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25
 > - So, _**a „51.2V“ lifepo has a lower (maximum) voltage than a 48V lead acid battery.**_ 
 > **And in terms of 12/24/48V, it’s a 48V battery. Not a 51.2V one.**
 
-
-------------------------------------------
+***
 
 ### 12V, 24V or, 48V Battery?
 **The HOYMILES requires min 22V to start working** (Anlaufspannung)
@@ -32,7 +31,7 @@ You can only notice this by monitoring the Amperes the 24V battery delivers.
 
 Thus, the above leave the 48V as the only sensible option (for significant power generation e.g. above 300W)
 
-------------------------------------------
+***
 
 ### Wie viele Dunkelheitsstunden pro Tag?
 Die kürzeste Nacht hat ca. 6,5 Stunden Dunkelheit, ca 22:30h -   5:00h.
@@ -46,6 +45,25 @@ Geteilt durch 2 ergibt eine _durchschnittliche Dunkelzeit_ von 11 Std.
 Detaillierter sieht es so aus:
 
 ![NachtStunden](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/74bcc340-e837-4209-a80c-83622f3d966f)
+
+
+***
+
+### Should you use 100% percent of your battery capacity each time?
+Apparently you should not! Opinions differ on how much you should use. You should form your own opinion on this (and read the manual of your battery).
+
+Nevertheless, all say that you should not drain your battery down to zero 0 % percent and that you should avoid charging it to 100% percent.
+
+OpenDTUonBattery can master both situations (under and over charging).
+
+Remember that your battery provides power to a HOYMILES, which also has an efficiency rating, let's say 96% percent.
+
+Below table gives an example of a 4,8kWh (48V, 100Ah) battery that should not be drained below 15% and not charged above 95%
+It gives you the available battery capacity and shows how many Watt p. hour your Hoymiles would be able to deliver during the night hours:
+
+![Capacity+MAx W p  Hrs](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c7537791-ff4e-44c5-a241-e820439e0525)
+
+
 
 
 
