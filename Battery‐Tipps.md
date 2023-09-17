@@ -63,6 +63,8 @@ It gives you the available battery capacity and shows how many Watt p. hour your
 
 ![Capacity+MAx W p  Hrs](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c7537791-ff4e-44c5-a241-e820439e0525)
 
+***
+
 
 
 
