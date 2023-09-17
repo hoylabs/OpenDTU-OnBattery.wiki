@@ -42,7 +42,7 @@ Da das ganze   "Verschieben" der Sonnenauf- bzw. untergänge gleitend ist, kann 
 6,5 Std + 15,5 Std = 22 Std.   
 Geteilt durch 2 ergibt eine _durchschnittliche Dunkelzeit_ von 11 Std.
 
-Detaillierter sieht es so aus:
+Detaillierter sieht es aber anders aus:
 
 ![NachtStunden](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/74bcc340-e837-4209-a80c-83622f3d966f)
 
