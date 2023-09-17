@@ -29,5 +29,6 @@
 * [[Dynamic Power Limiter (Nulleinspeisung) – OHNE BATTERIE|Dynamic Power Limiter (Nulleinspeisung) – OHNE BATTERIE]]
 * [[Dynamic Power Limiter (Nulleinspeisung) – MIT BATTERIE|Dynamic Power Limiter (Nulleinspeisung) – MIT BATTERIE]]
 * [[Battery|Battery]]
+* [[Battery-Tipps|Battery-Tipps]]
 * [[AC Charger|AC Charger]]
 
