@@ -32,8 +32,8 @@ If this is too complicated, a (more expensive) version of this with two voltage 
 ![Joy-IT SBC-CAN01](https://joy-it.net/files/files/Produkte/SBC-CAN01/SBC-Can01-2.png)
 
 After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easiest way is using a pin_mapping.json like this:
-
-`[
+```
+[
     {
         "name": "Huawei+Battery",
         "nrf24": {
@@ -60,7 +60,8 @@ After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easie
             "tx": 23
         }
     }
-]`
+]
+```
 
 Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work. Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
 
