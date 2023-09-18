@@ -26,7 +26,7 @@ For OpenDTU communication, a MCP2515/TJA1050 CAN shield is needed. Please note t
 
 Since the ESP generally operates at 3.3V power level, these boards also need to be modified in order to output a 5V signal. This can be done by cutting through a circuit path at the back of the board, as documented [in this discussion](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/299) ([more details here](https://forums.raspberrypi.com/viewtopic.php?t=141052)). Please be careful not to scratch the surrounding area, otherwise you risk a short circuit to ground.
 
-If this is too complicated, a (more expensive) version of this with two voltage inputs is also available, the Joy-IT SBC-CAN01 (other distributors also might be available)
+If this is too complicated, a (more expensive) version of this with two voltage inputs is also available, the Joy-IT SBC-CAN01 (I haven't found any other distributors yet):
 
 ![Joy-IT SBC-CAN01](https://joy-it.net/files/files/Produkte/SBC-CAN01/SBC-Can01-2.png)
 
