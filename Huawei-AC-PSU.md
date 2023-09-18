@@ -14,9 +14,10 @@ The R4850G2 model in particular became a favorite of some internet communities (
 This power supply can output over 50A at most voltages, which will most definitely be a lot more than most batteries can handle! So double check your settings. Also, even though the output side is relatively low voltage, these are serious currents, so make sure that
 
 1. you understand, what you are doing
-2. appropriate circuit breakers, wiring and connectors are used at the output side
+2. appropriate circuit breakers, wiring and connectors are used
 3. the input side is also capable of delivering the corresponding AC power over numerous hours (a C13/C14 connector is only good for <10A!)
-4. additional measures are present to detect a malfunction, e.g. external monitoring (remember, this is all home-brew stuff, which might fail, hang or simply not work as expected anytime soon)
+4. enough air circulation/heat dissipation is possible
+5. additional measures are present to detect a malfunction, e.g. external monitoring (remember, this is all home-brew stuff, which might fail, hang or simply not work as expected anytime soon)
 
 This being said, the Huawei unit itself was meant to work in network environments 24/7 for many many years, so it features high quality internal components, many internal monitoring circuits and several official certifications. In my opinion, this makes it a way better and safer option than most, if not any of the generic china-made power supplies available.
 
