@@ -1,6 +1,6 @@
 # Huawei R4850G2 power supply
 
-The Huawei Rxxxx lineup is a series of industrial grade power rectifier modules for professional usage. The naming scheme is pretty straightforward:
+The Huawei Rxxxx lineup is a series of industrial grade power rectifier modules for professional usage. Their naming scheme is pretty straightforward:
 
 - R -> Rectifier
 - first two digits, e.g. 48 -> nominal voltage
