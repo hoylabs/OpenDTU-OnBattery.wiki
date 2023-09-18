@@ -61,7 +61,7 @@ After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easie
     }
 ]`
 
-Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work. Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set.
+Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work. Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
 
 
 Blog / Forum references:
