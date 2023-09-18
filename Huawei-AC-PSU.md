@@ -61,7 +61,7 @@ After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easie
     }
 ]`
 
-Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work.
+Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work. Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set.
 
 
 Blog / Forum references:
