@@ -1,8 +1,75 @@
 # Huawei R4850G2 power supply
 
+The Huawei Rxxxx lineup is a series of industrial grade power rectifier modules for professional usage. The naming scheme is pretty easy:
+
+- R -> Rectifier
+- first two digits, e.g. 48 -> nominal voltage
+- next two digits, e.g. 50 -> maximum current
+- single letter -> Model line? There is at least G and N, from what I could find
+- last digit -> Generation number, e.g. 2
+
+The R4850G2 model in particular became a favorite of some internet communities (like this one :-)) due to its high efficiency, the flexible (and really high current) CAN controllable output as well as the availability and price point (currently ~70-90€ for used units and around 120-150€ for new "old stock" ones from Aliexpress or Ebay/Kleinanzeigen). Only real downside is the internal cooling fan, which is temperature/load controlled, but still somewhat noisy (so, like most server room equipment, belongs to a rack in a separate room).
+
+**Warning**
+This power supply can output over 50A at most voltages, which will most definitely be a lot more than most batteries can handle! Also, even though the output side is relatively low voltage, these are serious currents, so make sure that
+
+a) you understand, what you are doing
+b) appropriate circuit breakers, wiring and connectors are used at the output side
+c) the input side is also capable of delivering the AC power over numerous hours (a C13/C14 connector is only good for <10A!)
+d) additional measures are present to detect a malfunction, e.g. external monitoring (remember, this is all home-brew stuff, which might fail, hang or simply not work as expected anytime soon
+
+This being said, the Huawei unit itself was meant to work in network environments 24/7 for many many years, so it features high quality internal components, many internal monitoring circuits and several official certifications. In my opinion, this makes it a way better and safer option than most, if not any of the generic china-made power supplies available.
+
+For OpenDTU communication, a MCP2515/TJA1050 CAN shield is needed. Please note that the smaller/cheaper 4-pin shields (SN65HVD230) used for Pylontech battery communication will not work!
+
+![MCP2515/TJA1050 CAN Bus Module](https://m.media-amazon.com/images/I/71Od8TOG8rL._SL1500_.jpg)
+
+Since the ESP generally operates at 3.3V power level, these boards also need to be modified in order to output a 5V signal. This can be done by cutting through a circuit path at the back of the board, as documented [in this discussion](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/299) ([more details here](https://forums.raspberrypi.com/viewtopic.php?t=141052)). Please be careful not to scratch the surrounding area, otherwise you risk a short circuit to ground.
+
+If this is too complicated, a (more expensive) version of this with two voltage inputs is also available, the Joy-IT SBC-CAN01 (other distributors also might be available)
+
+![Joy-IT SBC-CAN01](https://joy-it.net/files/files/Produkte/SBC-CAN01/SBC-Can01-2.png)
+
+After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easiest way is using a pin_mapping.json like this:
+
+`[
+    {
+        "name": "Huawei+Battery",
+        "nrf24": {
+            "miso": -1,
+            "mosi": -1,
+            "clk": -1,
+            "irq": -1,
+            "en": -1,
+            "cs": -1
+        },
+        "huawei": {
+            "clk": 17,
+            "cs": 0,
+            "irq": 5,
+            "miso": 4,
+            "mosi": 16,
+            "power": 33
+        },
+        "eth": {
+            "enabled": false
+        },
+        "battery": {
+            "rx": 22,
+            "tx": 23
+        }
+    }
+]`
+
+Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work.
+
 
 Blog / Forum references:
 
 - [Beyondlogic.org Website](https://www.beyondlogic.org/review-huawei-r4850g2-power-supply-53-5vdc-3kw/)
 
 - [Forum thread (in german)](https://www.photovoltaikforum.com/thread/181697-zusatzladegr%C3%A4t-victron-bzw-allg-lifepo4-lader/?pageNo=1)
+
+- [Datasheet](https://www.cdiweb.com/datasheets/huawei/r4850g2%20rectifier%20data%20sheet%2005-.pdf)
+
+- [(Part of) user manual](https://www.beyondlogic.org/pdf/Huawei_R4850G2_Rectifier_User_Manual_V1.4.pdf)
