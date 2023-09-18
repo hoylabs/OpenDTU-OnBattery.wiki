@@ -45,5 +45,7 @@ Connections to the RJ45 Port Pin:
 1. CAN Ground goes to PIN6
 ![Pin Layout and Pylontech - - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/63756a22-e029-4704-a38e-1aa95b693444)
 
+**Warning!**
+On some cheap SN65HVD230 shields (pictured below), the terminating resistor between CANH and CANL (R2) might have to be removed in order to allow communication with the Pylontech battery (see https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/245)
 
-
+![Cheap SN65HVD230 shield](https://m.media-amazon.com/images/I/61o8QTVS4dL._AC_SL1500_.jpg)
