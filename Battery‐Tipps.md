@@ -88,7 +88,7 @@ Keep in mind, during the day you need solar power to cover your daily needs AND 
 Also, the charging process has some losses. If we take for example a 90% efficiency of the charging system, then the table below shows how much energy we need to send to the battery:
 ![How much charging required2](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/19bc52b4-c5c5-4f4b-9e82-c8f201d696dd)
 
-(The number of hours with **sufficient** light for your PV Panels is **lower **than the number of daylight hours shown on the table)
+(The number of hours with **sufficient** light for your PV Panels is **lower** than the number of daylight hours shown on the table)
 
 
 
