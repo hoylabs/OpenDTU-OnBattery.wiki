@@ -82,6 +82,14 @@ Not quite!
 
 ***
 
+### How much power do I need to charge my battery?
+
+Keep in mind, during the day you need solar power to cover your daily needs AND charge the battery.
+Also, the charging process has some losses. If we take for example a 90% efficiency of the charging system, then the table below shows how much energy we need to send to the battery:
+![How much charging required2](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/d909250c-fa76-4406-a4e8-5933a456d0d5)
+
+(The number of hours with sufficient light for your PV Panels is lower than the number of daylight hours shown on the table)
+
 
 
 
