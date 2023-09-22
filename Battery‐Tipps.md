@@ -65,6 +65,22 @@ It gives you the available battery capacity and shows how many Watt p. hour your
 
 ***
 
+### What size battery do you need to cover the night hours?
+
+Easy answer and difficult at the same time.
+Let's suppose you have a base consumption (Grundlast) of 160W per hour at night:
+![Est Battery size for 160W p HRS - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e1fe452b-c866-40b1-a3ee-0c91d0574d4d)
+
+Then, even during the long winter nights, you only need a 2,4kWh battery! Right?
+
+Not quite!
+
+- **First**, the above calculation is based on using 100% of the battery. But as we explained earlier, it is not recommended to use 100% of your battery's capacity. The examples above showed us discharging the battery up to 10% percent and charging it up to 95% percent thus, 85% percent of the total battery capacity is only being used. Below is the battery size needed if you only use 85% of the total battery capacity:
+![Est Battery size for 160W p HRS - Copy (2)](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/43caeaa9-5f69-4dbf-ba6f-b9b14a58c65a)
+
+- **Second**, 160W per hour maybe the case during night time (when you are sleeping). During the long winter nights though, you will probably be at home watching TV or cooking during the some night hours so, the consumption will probably be much higher (at least for some hours).
+
+***
 
 
 
