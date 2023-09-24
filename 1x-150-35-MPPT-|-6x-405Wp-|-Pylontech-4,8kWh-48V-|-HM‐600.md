@@ -30,7 +30,7 @@ Here are some pictures of my PCB and the pin mapping.
 
 The pin mapping json file for my PCB can be downloaded here.
 
-https://drive.google.com/file/d/1k1250tKtvtV6h49ex63VLZX26QTTJDZX/view?usp=sharing
+https://drive.google.com/file/d/1lUzZQ18o50LrRG40BxqsT1ZDRSwxh7zN/view?usp=sharing
 
 CANH from Pylontech is Pin4 from the RJ45
 
