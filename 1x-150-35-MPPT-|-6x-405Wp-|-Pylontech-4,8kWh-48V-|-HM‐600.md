@@ -23,7 +23,7 @@ Here are some pictures of my Installation so far:
 ![WhatsApp Image 2023-09-15 at 17 46 18 (1)](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/c423bf1c-8b15-4f89-9da6-e7da479e0515)
 ![WhatsApp Image 2023-09-15 at 17 46 18](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/4e342adb-3c02-44ac-a1b4-7a58a5f85685)
 
-Here are some pictures of my PCB and the pin mapping.
+Here are some pictures of my first PCB and the pin mapping.
 
 ![5b5c070d-10e0-4363-8c05-3f5b2941e793](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/18e694fc-ab99-4bd5-b4c1-1e6b5b492f6b)
 ![a0686b19-fbf7-45e2-ab2a-77e72d957318](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/b1147dbc-1a92-4093-9ac8-37a3a9ad7145)
@@ -31,6 +31,15 @@ Here are some pictures of my PCB and the pin mapping.
 The pin mapping json file for my PCB can be downloaded here.
 
 https://drive.google.com/file/d/1lUzZQ18o50LrRG40BxqsT1ZDRSwxh7zN/view?usp=sharing
+
+Here are some pictures of my first PCB and the pin mapping.
+
+![Schematic_OpenDTU-onBattery-V4 0_2023-09-24](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/73faa797-aaff-483d-baad-19aec38fa2e8)
+
+
+The pin mapping json file for my PCB can be downloaded here.
+
+https://drive.google.com/file/d/1YPi29GY9U1UjJn8m9xLDAxlYiCUk0H9c/view?usp=sharing
 
 CANH from Pylontech is Pin4 from the RJ45
 
