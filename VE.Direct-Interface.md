@@ -1,0 +1,71 @@
+# Interface Use
+
+OpenDTU-OnBattery supports reading and interpreting unsolicited status messages sent by VE.Direct-compatible devices. This currently includes Victron MPPT charge controllers and Victron SmartShunts. These devices send data in fixed intervals (1s for MPPT charge controllers with recent firmware) using a 5V or 3.3V serial UART.
+
+## LiveView Examples
+
+### MPPT Charge Controller
+
+![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/e7dfd96f-f3ba-4bf0-ba39-01e662e55781)
+
+### SmartShunt
+
+![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/12fd9c88-657a-435b-bb41-1abaa715eb7c)
+
+# Protocol Variants
+
+Victron devices support two protocols: One is the HEX-variant, the other is the text-variant. Currently, OpenDTU-OnBattery only supports interpretation of text-variant messages. Most Victron devices sent unsolicited messages in the HEX-variant as well. The contents of those messages are gracefully ignored.
+
+# VE.Direct Physical Interface
+
+The VE.Direct socket on the Victron device is male and is comprised of four pins, which are assigned as follows:
+
+![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/1cc05e02-eaf9-4b0d-837a-627c424549a9)
+
+The ESP32 on your OpenDTU-OnBattery is a data consumer, and the data producer is the respective Victron device.
+
+Since the device sends the data unsolicited, you can optionally leave the Victron RX pin unconnected. Assign `-1` to the respective TX pin in the pin mapping of your [device profile](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles).
+
+Note that the power pin of the Victron device must not be used to power high loads. It may supply around 10mA on average, according to the [FAQ](https://www.victronenergy.com/live/vedirect_protocol:faq).
+
+## Cables
+
+The pin header is an off-the-shelf header. After some research you may be able to source just the plug. It might be easier to buy an original VE.Direct cable, slice the cable, and wire its individual wires up to the ESP32. In case you order an original VE.Direct cable, beware that the wire colors may be misleading: Red might be GND, black might be VCC, and the other two may change their meaning on one end of the cable versus the other end, as the cable might be a "cross-over" cable. Test each wire and confirm to which pin it connects, e.g., using a multimeter.
+
+## Wiring Methods
+
+There are multiple options to wire the ESP32 running OpenDUT-OnBattery to a Victron device. The wiring is not straight-forward as many Victron devices use 5V logic levels, while the ESP32 uses 3.3V logic levels.
+
+The following setups were confirmed to be working.
+
+### ADUM1201 (safest, most preferred)
+
+The safest and most reliable option is to use a breakout board with an Analog Devices ADUM1201 chip on it. That chip is a digital isolator, which internally uses magnetic coupling to transfer information from one voltage domain to the other.
+
+The terminals of your breakout board should be clearly marked and probably resemble the names in this functional block diagram of the chip:
+
+![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/ba7e087c-92ea-41f4-bfc6-ef995b95df89)
+
+Connect `VDD1` and `GND1` to the Victron device ("left" voltage domain of the chip). Connect Victron `TX` (an output) to the input of the "left" voltage domain of the chip, i.e., `VIB`. Optional: Connect Victron `RX` (an input) to the output of the "left" voltage domain of the chip, i.e., `VOA`.
+
+Connect `VDD2` and `GND2` to the ESP32 3.3V supply ("right" voltage domain of the chip). Connect the output of the "right" voltage domain to a GPIO of the ESP32, which will be mapped as the (Victron or Battery) `RX` pin in the device profile (`pin_mapping.json`). It is okay to choose a pin that only works as an input. Optionally: Connect the input of the "right" voltage domain to a GPIO of the ESP32, which will be mapped as the (Victron or Battery) `TX` pin.
+
+Even if the voltage domains turn out to be the same, this chip will protect the devices from one another, in case a higher voltage than expected is encountered on any of the pins.
+
+### Level-Shifter (safe)
+
+Using a MOSFET and its parasitic diode, a [level-shifter](https://www.digikey.de/en/blog/logic-level-shifting-basics) can be assembled. This solution is less integrated and the respective boards usually take up more space, especially if they provide four or more channels. Also, these level-shifters will only work with the higher voltage domain on the correct "side" of the circuit. They might fail to work reliably if the voltage domains are the same.
+
+The wiring setup depends on your particular breakout board. Connect the Victron `TX` pin through the level-shifter with one of the ESP32 pins. Remember to wire `GND` as well as the positive supply voltage of the Victron and the ESP32, both at the respective "side" of the circuit.
+
+### Direct (simplest, least preferred)
+
+* Connect Victron `TX` to an unused ESP32 GPIO pin. This may be an input-only pin. Configure it in the pin mapping as (Victron or Battery) `RX`.
+* Connect `GND` between the two devices.
+
+This works even if your Victron device uses 5V logic levels since the ESP32 seems to tolerate 5V at its GPIOs. Note that this is not stated in the datasheet, but it was communicated at some point by Espressif. Use the Internet search engine of your choice to find respective statements. Be prepared that newer iterations of the ESP32 may **not** be 5V-tolerant without notice.
+
+# Toubleshooting
+
+* Make sure that the VE.Direct socket is not assigned an alternative function. Example: MPPT charge controllers can be configured to output a PWM signal.
+* MPPT charge controllers need to be able to source power from the battery at night, otherwise they are off and will not send messages.
