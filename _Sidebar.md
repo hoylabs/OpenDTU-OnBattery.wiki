@@ -14,7 +14,7 @@
 ## Hardware
 
 * [[Victron MPPT battery charger|Victron MPPT battery charger]]
-* [[VE.Direct|VE.Direct]]
+* [[VE.Direct|VE.Direct Interface]]
 * [[Pylontech battery|Pylontech battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[Jikong JK BMS|Jikong JK BMS]]
