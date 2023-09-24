@@ -30,7 +30,7 @@ Note that the power pin of the Victron device must not be used to power high loa
 
 ## Cables
 
-The pin header is an off-the-shelf header. After some research you may be able to source just the plug. It might be easier to buy an original VE.Direct cable, slice the cable, and wire its individual wires up to the ESP32. In case you order an original VE.Direct cable, beware that the wire colors may be misleading: Red might be GND, black might be VCC, and the other two may change their meaning on one end of the cable versus the other end, as the cable might be a "cross-over" cable. Test each wire and confirm to which pin it connects, e.g., using a multimeter.
+The pin header is an off-the-shelf JST PH 2.0 4-pin header, often called "4Pin MiniMicro JST 2.0 PH". After some research you may be able to source just the plug. It might be easier to buy an original VE.Direct cable, slice the cable, and wire its individual wires up to the ESP32. In case you order an original VE.Direct cable, beware that the wire colors may be misleading: Red might be GND, black might be VCC, and the other two may change their meaning on one end of the cable versus the other end, as the cable might be a "cross-over" cable. Test each wire and confirm to which pin it connects, e.g., using a multimeter.
 
 ## Wiring Methods
 
