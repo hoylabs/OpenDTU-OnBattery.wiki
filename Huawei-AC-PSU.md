@@ -80,4 +80,6 @@ Blog / Forum references:
 
 - [(Part of) user manual](https://www.beyondlogic.org/pdf/Huawei_R4850G2_Rectifier_User_Manual_V1.4.pdf)
 
-- [Forum thread Akkudoktor ](https://www.akkudoktor.net/forum/stell-dein-batterie-powerwall-projekt-vor/ac-dc-speicherloesung-mit-victron-mppt-pylontech-hoymiles-huawei-und-opendtu-onbattery/)
+- [Forum thread Akkudoktor](https://www.akkudoktor.net/forum/stell-dein-batterie-powerwall-projekt-vor/ac-dc-speicherloesung-mit-victron-mppt-pylontech-hoymiles-huawei-und-opendtu-onbattery/)
+
+- [Example Huawei R4850G2 power supply solution](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Huawei-R4850G2-power-supply-solution-(Example))
