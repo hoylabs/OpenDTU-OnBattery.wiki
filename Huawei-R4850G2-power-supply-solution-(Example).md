@@ -10,13 +10,15 @@ go to the Akkudoktor site here to see updates. I post here some pictures for red
 ![16523-PXL20230326184939534](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a59d17e2-91a9-4aa0-9a97-df9a3f82d18a)
 
 **MalteS** was kind enough to share the 3D Print of the holder he created:
+[huawei_netzteil_halter.zip](https://github.com/helgeerbe/OpenDTU-OnBattery/files/12774304/huawei_netzteil_halter.zip)
  
 ![huawei_netzteil_halter](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0288445b-d587-4294-afb1-c26c5a0ddff9)
 ![Capture](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6fa34f0b-9870-4cf3-8040-d1653d89fd6e)
 ![Capture2](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/ce348c99-4f6d-4ee8-90e0-d902c541c819)
 
+If you want to print it, you may want to check/improve the small deficiency of the model:
+![271443477-c1d8206c-847c-4a1c-aa93-23cdda5f7f20](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e9139ee9-6883-4a3a-81db-7b6ba320399c)
 
 
-[huawei_netzteil_halter.zip](https://github.com/helgeerbe/OpenDTU-OnBattery/files/12774304/huawei_netzteil_halter.zip)
 
 
