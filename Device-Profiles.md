@@ -116,9 +116,9 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 | Parameter     | Data Type | Description |
 | ------------- | --------- | ----------- |
 | victron.rx    | integer   | Victron VE.Direct receive pin |
-| victron.tx    | integer   | Victron VE.Direct transmit pin |
-| battery.rx    | integer   | Pylontech battery CAN bus or JK BMS receive pin |
-| battery.tx    | integer   | Pylontech battery CAN bus or JK BMS transmit pin |
+| victron.tx    | integer   | Victron VE.Direct transmit pin, can be set to -1 for now |
+| battery.rx    | integer   | Pylontech battery CAN bus, JK BMS receive pin or Victron SmartShunt receive pin |
+| battery.tx    | integer   | Pylontech battery CAN bus or JK BMS transmit pin, or Victron SmartShunt (can be set to -1) transmit pin |
 | battery.rxen  | integer   | JK BMS receive enable pin for RS485 transceiver mode |
 | battery.txen  | integer   | JK BMS transmit enable pin for RS485 transceiver mode |
 | huawei.miso   | integer   | MISO Pin for Huawei CAN bus interface |
