@@ -28,7 +28,7 @@ Sample files for some boards are provided as part of the project's [GIT code rep
         },
         "victron": {
             "rx": 22,
-            "tx": 21
+            "tx": -1
         },
         "battery": {
             "rx": 27,
@@ -104,6 +104,37 @@ Sample files for some boards are provided as part of the project's [GIT code rep
             "rxen": 15,
             "tx": 45,
             "txen": 46
+        }
+    },
+    {
+        "name": "OpenDTU FUSION v2 + Victron MPPT + Victron SmartShunt,
+        "nrf24": {
+            "miso": 48,
+            "mosi": 35,
+            "clk": 36,
+            "irq": 47,
+            "en": 38,
+            "cs": 37
+        },
+        "cmt": {
+            "clk": 6,
+            "cs": 4,
+            "fcs": 21,
+            "sdio": 5,
+            "gpio2": 3,
+            "gpio3": 8
+        },
+        "led": {
+            "led0": 17,
+            "led1": 18
+        },
+        "battery": {
+            "rx": 16,
+            "tx": -1
+        },
+        "victron": {
+            "rx": 22,
+            "tx": -1
         }
     }
 ]
