@@ -107,7 +107,7 @@ Sample files for some boards are provided as part of the project's [GIT code rep
         }
     },
     {
-        "name": "OpenDTU FUSION v2 + Victron MPPT + Victron SmartShunt,
+        "name": "OpenDTU FUSION v2 + Victron MPPT + Victron SmartShunt",
         "nrf24": {
             "miso": 48,
             "mosi": 35,
