@@ -2,11 +2,11 @@
 
 It is possible to change hardware settings like pin assignments or ethernet support using a JSON file. The JSON file can be uploaded using the configuration management in the web interface. Select `Pin Mapping (pin_mapping.json)` in the recovery section.
 
-When the file is uploaded the ESP performs a reboot. This is required as the pin settings could have changed within the file. By default all the pin assignments are used as compiled into the firmware.
+When the file is uploaded the ESP performs a reboot. This is required as the pin settings could have changed within the file. By default all the pin assignments are used as compiled into the firmware. In recent releases, less and less default pin assignments are part of the firmware. Please always upload and select the appropriate device profile for your platform.
 
 To change the device profile, navigate to the `Device Manager` and selected the appropriate profile. You can see the current (Active) and the new (Selected) in assignment in the table below the combobox.
 
-The JSON file can contain multiple profiles. Each profile requires a name and different parameters. If one parameter is not set, the default value, as compiled into the firmware is used. The example above shows all the currently supported values. Others may follow.
+The JSON file can contain multiple profiles. Each profile requires a name and different parameters. If one parameter is not set, the default value, as compiled into the firmware is used.
 
 Sample files for some boards are provided as part of the project's [GIT code repository](https://github.com/helgeerbe/OpenDTU-OnBattery/tree/development/docs/DeviceProfiles).
 
