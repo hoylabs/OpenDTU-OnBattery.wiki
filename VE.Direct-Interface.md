@@ -12,9 +12,15 @@ OpenDTU-OnBattery supports reading and interpreting unsolicited status messages 
 
 ![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/12fd9c88-657a-435b-bb41-1abaa715eb7c)
 
-# Protocol Variants
+# VE.Direct Design
+
+## Protocol Variants
 
 Victron devices support two protocols: One is the HEX-variant, the other is the text-variant. Currently, OpenDTU-OnBattery only supports interpretation of text-variant messages. Most Victron devices sent unsolicited messages in the HEX-variant as well. The contents of those messages are gracefully ignored.
+
+## Point-to-Point
+
+VE.Direct uses a point-to-point communication scheme. This means each and every device one wants to communicate with using OpenDTU-OnBattery needs its own communication channel, both regarding the wiring and the need for a seprate pin and UART on the ESP32.
 
 # VE.Direct Physical Interface
 
