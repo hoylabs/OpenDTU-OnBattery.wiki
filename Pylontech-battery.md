@@ -50,16 +50,18 @@ On some cheap SN65HVD230 boards (pictured below), the terminating resistor betwe
 
 ![Cheap SN65HVD230 shield](https://m.media-amazon.com/images/I/61o8QTVS4dL._AC_SL1500_.jpg)
 
-The need for terminating resistor between CANH and CANL (R2) depends on the kind of cable you are using (shielded vs unshielded twisted-pair), since you connect only one device (Pylontech) on the bus and the cable length is minimal, with or without resistor will probably make no difference, it will be a "trial & error". 
+The need for terminating resistor between CANH and CANL (R2) depends on the kind of cable you are using (shielded vs unshielded twisted-pair), _**since you connect only one device (Pylontech) on the bus and the cable length is minimal**_, with or without resistor will probably make no difference, it will be a "trial & error". 
+
 Here is some technical information:
 [Diagnosing CANBUS Communication Problems](https://www.orionbms.com/general/diagnosing-canbus-communication-problems/#:~:text=CANBUS%20is%20a%20high%20speed,frequencies%20on%20the%20same%20bus) 
 
 > There must be exactly two (2) termination resistors of 120 ohms each at the physical ends of the CANBUS.
-Both termination resistors must be on the physical ends of the CANBUS (ends of the main trunk). If they are not at the physical ends of the network, then the effectiveness of the termination filtering resistors will be negated.
+Both termination resistors must be on the physical ends of the CANBUS (ends of the main trunk). If they are not at the physical ends of the network, then the effectiveness of the termination filtering resistors will be negated. 
+Always use termination resistors. Even if the network appears to operate without termination resistors in quiet environments, it may not operate correctly when noise is introduced!
 
 > All CANBUS wire must be **twisted pair cable**, even short lengths (longer than 1 inch / 2 cm). The twisted pair wire is an essential part of how the differential mode filtering works on CANBUS, and without it, the signal can be easily distorted.
 
-> If the CANBUS wire being used is a **shielded** (twisted pair) cable, the shield should be grounded on one end only.
+> If the CANBUS wire being used is a **shielded** (twisted pair) cable, the shield should be grounded **on one end only**.
 If both ends of the CANBUS wire shield are grounded then ground loops may be formed which can cause interference.
 
 
