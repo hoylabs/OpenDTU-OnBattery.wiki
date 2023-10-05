@@ -50,7 +50,7 @@ On some cheap SN65HVD230 boards (pictured below), the terminating resistor betwe
 
 ![Cheap SN65HVD230 shield](https://m.media-amazon.com/images/I/61o8QTVS4dL._AC_SL1500_.jpg)
 
-The need for terminating resistor between CANH and CANL (R2) depends on the kind of cable you are using (shielded vs unshielded twisted-pair), _**since you connect only one device (Pylontech) on the bus and the cable length is minimal**_, with or without resistor will probably make no difference, it will be a "trial & error". 
+The need for terminating resistor between CANH and CANL (R2) depends on the kind of cable you are using (shielded vs unshielded twisted-pair), _**since you connect only one device (Pylontech) on the bus and the cable length is minimal,**_ with or without resistor will probably make no difference, it looks more like a "trial & error". 
 
 Here is some technical information:
 [Diagnosing CANBUS Communication Problems](https://www.orionbms.com/general/diagnosing-canbus-communication-problems/#:~:text=CANBUS%20is%20a%20high%20speed,frequencies%20on%20the%20same%20bus) 
