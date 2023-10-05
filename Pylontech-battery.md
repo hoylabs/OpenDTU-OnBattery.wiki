@@ -46,12 +46,14 @@ Connections to the RJ45 Port Pin:
 ![Pin Layout and Pylontech - - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/63756a22-e029-4704-a38e-1aa95b693444)
 
 **Warning!**
-On some cheap SN65HVD230 boards (pictured below), the terminating resistor between CANH and CANL (R2) might have to be removed in order to allow communication with the Pylontech battery (see https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/245)
+On some SN65HVD230 boards without termination jumper (pictured below), the terminating resistor between CANH and CANL (R2) must be removed in order to allow communication with the Pylontech battery (see https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/245)
+
+> [kloppy1984](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/477#discussioncomment-7196418)
+Bei meinen Test hat es gestern nur ohne den R2 Widerstand funktioniert.
 
 ![Cheap SN65HVD230 shield](https://m.media-amazon.com/images/I/61o8QTVS4dL._AC_SL1500_.jpg)
 
-The need for terminating resistor between CANH and CANL (R2) depends on the kind of cable you are using (shielded vs unshielded twisted-pair), _**since you connect only one device (Pylontech) on the bus and the cable length is minimal,**_ with or without resistor will probably make no difference, it looks more like a "trial & error". 
-
+The need for terminating resistor between CANH and CANL (R2) depends on the kind of cable you are using (shielded vs unshielded twisted-pair)
 Here is some technical information:
 [Diagnosing CANBUS Communication Problems](https://www.orionbms.com/general/diagnosing-canbus-communication-problems/#:~:text=CANBUS%20is%20a%20high%20speed,frequencies%20on%20the%20same%20bus) 
 
