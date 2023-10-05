@@ -2,6 +2,9 @@ The dynamic power limiter is responsible for automatic inverter power adjustment
 It will take the Power Meter (i.e. currently consumed power), the solar power and the battery charge state into account. 
 The dynamic power limiter supports a few different strategies that can be configured from the user interface:
 
+### Solar Passthrough
+Solar Passthrough is a very clever system that, when activated, ensures that any available Solar Power from the sun is first used to cover the needs of the household. Any unused Solar Power remaining, will be used to charge the battery. 
+
 ### Solar Passthrough is off
 When using this strategy, the inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for. 
 This is done as long as the battery charge state is above the limit set by the stop threshold. 
