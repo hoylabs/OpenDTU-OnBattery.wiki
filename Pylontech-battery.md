@@ -81,7 +81,7 @@ See a short screen capture video showing the function of it.
 https://www.youtube.com/watch?v=CiFts8KZV6k
 Currently only the keep alive message is being modified every second (incremented by one). The rest of the values are static (but can be modified in the script to be set on-the-fly) https://www.youtube.com/watch?v=CiFts8KZV6k
 
-Required CANtools package, install it using: python3 -m pip install cantools
+Required CANtools package, install it using: **python3 -m pip install cantools**
 
 https://www.waveshare.com/wiki/RS485_CAN_HAT
 
@@ -97,12 +97,11 @@ dtoverlay=mcp2515-can0,oscillator=12000000,interrupt=25,spimaxfrequency=2000000
 WICHTIG! YOU MUST CHANGE THE CAN0 bitrate before starting
 **sudo ip link set can0 up type can bitrate 500000**
 
-Then change to the directory where you have the two files
-pylon_can.py
-pylon_CAN_210124.dbc
+Then change to the directory where you have the two files 
+pylon_can.py & pylon_CAN_210124.dbc
 
 run the pylon_can.py script with the command:
-python pylon_can0.py
+**python pylon_can0.py**
 
 
  
