@@ -66,7 +66,43 @@ Always use termination resistors. Even if the network appears to operate without
 > If the CANBUS wire being used is a **shielded** (twisted pair) cable, the shield should be grounded **on one end only**.
 If both ends of the CANBUS wire shield are grounded then ground loops may be formed which can cause interference.
 
+---------------
+### Python script to emulate the outgoing CAN bus from Pylontech
 
+PYLON_EMU
+Python script to emulate the outgoing CAN bus traffic from a Pylontech LFP battery pack (48V)
+
+https://github.com/juamiso/PYLON_EMU
+
+It requires a raspberry pi (or a linux machine) plus extra hardware (_Waveshare RS485 CAN HAT_) to communicate via CAN.
+![71S-zVRmy1L _AC_SL1500_ - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/451fa057-11d3-412d-b301-1407b68356b1)
+
+See a short screen capture video showing the function of it. 
+https://www.youtube.com/watch?v=CiFts8KZV6k
+Currently only the keep alive message is being modified every second (incremented by one). The rest of the values are static (but can be modified in the script to be set on-the-fly) https://www.youtube.com/watch?v=CiFts8KZV6k
+
+Required CANtools package, install it using: python3 -m pip install cantools
+
+https://www.waveshare.com/wiki/RS485_CAN_HAT
+
+
+Install the Waveshare RS485 CAN HAT
+Your Waveshare RS485 CAN HAT version will probably have a 12M crystal so the config.txt lines should be
+
+dtparam=spi=on
+
+dtoverlay=mcp2515-can0,oscillator=12000000,interrupt=25,spimaxfrequency=2000000
+
+
+WICHTIG! YOU MUST CHANGE THE CAN0 bitrate before starting
+**sudo ip link set can0 up type can bitrate 500000**
+
+Then change to the directory where you have the two files
+pylon_can.py
+pylon_CAN_210124.dbc
+
+run the pylon_can.py script with the command:
+python pylon_can0.py
 
 
  
