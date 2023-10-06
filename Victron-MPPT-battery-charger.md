@@ -1,3 +1,6 @@
+
+[[Victron MPTT charger Tipps](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-Tipps)])
+
 To protect your ESP32 input, you should use an isolated level shifter 
 [[Wiring Methods-safest-most-preferred](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface#wiring-methods)])
 
