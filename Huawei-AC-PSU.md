@@ -29,8 +29,8 @@ Since the ESP generally operates at 3.3V power level, these boards also need to 
 
 **If the above is too complicated, a (more expensive) version of this with two voltage inputs is also available, the _Joy-IT SBC-CAN01_** (available at AMAZON, Conrad, Reichelt and other online shops).
 
-**IMPORTANT UPDATE!!!** Apparently, there are two versions of the Joy-IT SBC-CAN01 on the market. On with 8MHz clock and one with 16MHz 
-[Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. Only the 8MHz Version seems to be compatible with OpenDTU. Check the clock version before ordering.
+**IMPORTANT UPDATE!!!** Apparently, there are two versions of the Joy-IT SBC-CAN01 on the market. One has 8MHz clock and the other 16MHz clock. 
+[Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. Only the 8MHz Version seems to be compatible with OpenDTU. So, better check the clock version before ordering.
 
 
 ![Joy-IT SBC-CAN01](https://joy-it.net/files/files/Produkte/SBC-CAN01/SBC-Can01-2.png)
