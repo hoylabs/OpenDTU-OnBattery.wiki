@@ -23,7 +23,8 @@ This being said, the Huawei unit itself was meant to work in network environment
 
 For OpenDTU communication, a MCP2515/TJA1050 CAN shield is needed. Please note that the smaller/cheaper 4-pin shields (SN65HVD230) used for Pylontech battery communication will not work!
 
-![MCP2515/TJA1050 CAN Bus Module](https://m.media-amazon.com/images/I/71Od8TOG8rL._SL1500_.jpg)
+![MCP2515 CAN-Bus-Modul 2 - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c24be7ff-d54f-4d4d-b451-e094f6a7cb81)
+
 
 Since the ESP generally operates at 3.3V power level, these boards also need to be modified in order to output a 5V signal. This can be done by cutting through a circuit path at the back of the board, as documented [in this discussion](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/299) ([more details here](https://forums.raspberrypi.com/viewtopic.php?t=141052)). Please be careful not to scratch the surrounding area, otherwise you risk a short circuit to ground.
 
@@ -33,7 +34,8 @@ Since the ESP generally operates at 3.3V power level, these boards also need to 
 [Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. Only the 8MHz Version seems to be compatible with OpenDTU. So, better check the clock version before ordering.
 
 
-![Joy-IT SBC-CAN01](https://joy-it.net/files/files/Produkte/SBC-CAN01/SBC-Can01-2.png)
+![a - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f77ec299-b9f6-43fc-8512-8c3d6bc1c745)
+
 
 After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easiest way is using a pin_mapping.json like this:
 ```
