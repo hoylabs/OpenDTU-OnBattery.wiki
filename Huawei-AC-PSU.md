@@ -31,7 +31,7 @@ Since the ESP generally operates at 3.3V power level, these boards also need to 
 **If the above is too complicated, a (more expensive) version of this with two voltage inputs is also available, the _Joy-IT SBC-CAN01_** (available at AMAZON, Conrad, Reichelt and other online shops).
 
 **IMPORTANT UPDATE!!!** Apparently, there are two versions of the Joy-IT SBC-CAN01 on the market. One has 8MHz clock and the other 16MHz clock. 
-[Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. Only the 8MHz Version seems to be compatible with OpenDTU. So, better check the clock version before ordering.
+[Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. Currently, only the 8MHz Version seems to be compatible with OpenDTU (Stand October 2023). So, better check the clock version before ordering.
 `Why does it make a difference whether it clocks at 16 instead of 8MHz? Baud rate. That chip only knows relative timing, i.e., its input clock. If it doubles while all else is the same, then it speaks at double the speed. The prescaler needs to be doubled for the 16MHz model. Probably the CAN driver can already be configured (be told what the quarz frequency is) such that the correct prescaler is set. Probably 8MHz is hardcoded somewhere in OpenDTU-OnBattery.`
 
 ![a - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f77ec299-b9f6-43fc-8512-8c3d6bc1c745) 
