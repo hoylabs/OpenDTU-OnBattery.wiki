@@ -1,10 +1,10 @@
 Power Meter supports 5 different modes
 
 * MQTT
-* SDM 1 phase
-* SDM 3 phase
+* SDM 1 phase (SDM120/220/230)
+* SDM 3 phase (SDM72/630)
 * HTTP(S)+JSON
-* SML (OBIS)
+* SML (OBIS 16.7.0)
 
 ### Examples for MQTT:
 * Tasmota and MQTT, push seperate values with rules [#344](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/344#discussioncomment-6592363)
