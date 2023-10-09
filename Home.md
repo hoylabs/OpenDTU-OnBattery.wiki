@@ -49,15 +49,15 @@ This project is still under development and adds following features:
 
 ![Schematic01 Nulleinspeisung](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0a8ff327-a3b9-4ce1-85fa-5c28a90e2d2a)
 
-"With Battery and Victron"
+With Battery and DV charging with Victron MPPT and (optional) Victron SmartShunt
 
 ![Schematic02 - eBay how to charge a System with VICTRON+Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/402f3fc5-ea4d-4469-9c1b-c8428bb6ea6f)
 
-"With Pylontech Battery and Victron"
+With Pylontech Battery and DV charging with Victron MPPT
 
 ![Schematic03 - eBay how to charge a System with VICTRON+PYLONTECH ](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/48123826-1988-42f9-a702-91db203729f4)
 
-"With Battery and AC Rectifier"
+With Battery and AC charging with Huawei Rectifier
 
 ![Schematic04 how to charge a System with HuaweiR4850](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/32bfe0f0-b07b-400c-b95c-8f1606671cd3)
 
