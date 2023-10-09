@@ -25,7 +25,7 @@
 * [[Live View|Live View]]
 * [[Farbe des Wechselrichterfensters|Farbe des Wechselrichterfensters]]
 * [[Power Meter|Power Meter]]
-* [[Dynamic Power Limter|Dynamic Power Limiter]]
+* [[Dynamic Power Limiter|Dynamic Power Limiter]]
 * [[Dynamic Power Limiter ‐ Solar Passthrough|Dynamic Power Limiter ‐ Solar Passthrough]]
 * [[Dynamic Power Limiter (Nulleinspeisung) – OHNE BATTERIE|Dynamic Power Limiter (Nulleinspeisung) – OHNE BATTERIE]]
 * [[Dynamic Power Limiter (Nulleinspeisung) – MIT BATTERIE|Dynamic Power Limiter (Nulleinspeisung) – MIT BATTERIE]]
