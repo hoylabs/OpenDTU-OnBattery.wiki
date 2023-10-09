@@ -43,10 +43,15 @@ This project is still under development and adds following features:
 * Battery support via Victron SmartShunt (using Ve.Direct protocol). Use the SOC for starting/stopping the power output and provide the battery data.
 * Huawei R4850G2 power supply unit that can act as AC charger. Supports status shown on the web interface and options to set voltage and current limits on the web interface and via MQTT. Connection is done using CAN bus (needs to be separate from Pylontech CAN bus) via MCP2515/TJA1050 interface.
 
+## Examples
 
+"Nulleinspeisung"
 ![Schematic01 Nulleinspeisung](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0a8ff327-a3b9-4ce1-85fa-5c28a90e2d2a)
+"With Battery and Victron"
 ![Schematic02 - eBay how to charge a System with VICTRON+Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/402f3fc5-ea4d-4469-9c1b-c8428bb6ea6f)
+"With Pylontech Battery and Victron"
 ![Schematic03 - eBay how to charge a System with VICTRON+PYLONTECH ](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/48123826-1988-42f9-a702-91db203729f4)
+"With Battery and AC Rectifier"
 ![Schematic04 how to charge a System with HuaweiR4850](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/32bfe0f0-b07b-400c-b95c-8f1606671cd3)
 
 
