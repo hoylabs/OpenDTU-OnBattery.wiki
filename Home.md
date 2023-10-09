@@ -43,7 +43,7 @@ This project is still under development and adds following features:
 * Battery support via Victron SmartShunt (using Ve.Direct protocol). Use the SOC for starting/stopping the power output and provide the battery data.
 * Huawei R4850G2 power supply unit that can act as AC charger. Supports status shown on the web interface and options to set voltage and current limits on the web interface and via MQTT. Connection is done using CAN bus (needs to be separate from Pylontech CAN bus) via MCP2515/TJA1050 interface.
 
-## Examples
+## Examples (illustrative)
 
 "Nulleinspeisung"
 
