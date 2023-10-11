@@ -83,6 +83,8 @@ Other observations:
 
 Blog / Forum references:
 
+- [Huwawei_can.h code](https://github.com/helgeerbe/OpenDTU-OnBattery/blob/4ee49a6ecb90a800e57db7554a88b53cb0bf55af/include/Huawei_can.h)
+
 - [Beyondlogic.org Website](https://www.beyondlogic.org/review-huawei-r4850g2-power-supply-53-5vdc-3kw/)
 
 - [Forum thread (in german)](https://www.photovoltaikforum.com/thread/181697-zusatzladegr%C3%A4t-victron-bzw-allg-lifepo4-lader/?pageNo=1)
