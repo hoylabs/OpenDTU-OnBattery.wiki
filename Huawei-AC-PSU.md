@@ -79,7 +79,7 @@ After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easie
 
 Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work. Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
 
-Other observations:
+## Other observations:
 * When disconnecting from AC power, the PSU will spin the fan at full speed for several seconds. Don't be afraid!
 * When CAN communication is lost, the warning LED on the front flashes and the PSU will use customizable fallback ("offline") output values, so if you set these to 0 amps, it will stop charging altogether
 * Even if AC power is lost, the CAN communication will be fed from DC if a power source is connected there. This is nice if additional control is present, e.g. using a Tasmota switch to shutdown the PSU during no load scenarios (helps with idle consumption and fan noise at night)
