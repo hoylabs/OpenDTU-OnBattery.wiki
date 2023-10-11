@@ -88,6 +88,11 @@ Sop the easiest way is:
 
 ![Connect to start](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/73ff2270-18b6-40bc-929c-451d873fadfc)
 
+This of course makes the fan keep turning and it is noisy...
+
+Another option is to use a Relais (3.3V or 5V+Optocoupler) and let OpenDTU control it through (default) PIN 33 Power
+
+
 
 ## Other observations:
 * When disconnecting from AC power, the PSU will spin the fan at full speed for several seconds. Don't be afraid!
