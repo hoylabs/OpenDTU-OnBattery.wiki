@@ -82,9 +82,9 @@ Note that huawei.power needs to be set to an unused GPIO pin, otherwise communic
 
 ## Starting/Stopping 
 
-![Turn PSU on - No Precharge](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6db9d60f-1c01-4b60-afe7-7a21e79edb02)
+![Turn PSU on - No Precharge](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/abba1a47-7e6b-4033-abec-a4070977fe8b)
 
-Sop the easiest way is:
+So, the easiest way is:
 
 ![Connect to start](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/73ff2270-18b6-40bc-929c-451d873fadfc)
 
