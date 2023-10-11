@@ -21,6 +21,9 @@ This power supply can output over 50A at most voltages, which will most definite
 
 This being said, the Huawei unit itself was meant to work in network environments 24/7 for many many years, so it features high quality internal components, many internal monitoring circuits and several official certifications. In my opinion, this makes it a way better and safer option than most, if not any of the generic china-made power supplies available.
 
+
+## CANbus communication with OpenDTU
+
 For OpenDTU communication, a MCP2515/TJA1050 CAN shield is needed. Please note that the smaller/cheaper 4-pin shields (SN65HVD230) used for Pylontech battery communication will not work!
 
 ![MCP2515 CAN-Bus-Modul 2 - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c24be7ff-d54f-4d4d-b451-e094f6a7cb81)
@@ -81,7 +84,7 @@ Other observations:
 * When CAN communication is lost, the warning LED on the front flashes and the PSU will use customizable fallback ("offline") output values, so if you set these to 0 amps, it will stop charging altogether
 * Even if AC power is lost, the CAN communication will be fed from DC if a power source is connected there. This is nice if additional control is present, e.g. using a Tasmota switch to shutdown the PSU during no load scenarios (helps with idle consumption and fan noise at night)
 
-Blog / Forum references:
+## Blog / Forum references:
 
 - [Huwawei_can.h code](https://github.com/helgeerbe/OpenDTU-OnBattery/blob/4ee49a6ecb90a800e57db7554a88b53cb0bf55af/include/Huawei_can.h)
 
