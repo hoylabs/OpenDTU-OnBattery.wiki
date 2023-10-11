@@ -67,7 +67,10 @@ Always use termination resistors. Even if the network appears to operate without
 If both ends of the CANBUS wire shield are grounded then ground loops may be formed which can cause interference.
 
 ---------------
-### Python script to emulate the outgoing CAN bus from Pylontech
+### Pylontech Emulator
+Python script to emulate the outgoing CAN bus from Pylontech
+
+If you do not have a Pylontech battery yet, you can still test your OpenDTU CANbus installation with an Emulator:
 
 PYLON_EMU
 Python script to emulate the outgoing CAN bus traffic from a Pylontech LFP battery pack (48V)
