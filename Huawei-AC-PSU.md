@@ -90,7 +90,9 @@ Sop the easiest way is:
 
 This of course makes the fan keep turning and it is noisy...
 
-Another option is to use a Relais (3.3V or 5V+Optocoupler) and let OpenDTU control it through (default) PIN 33 Power
+Another option is to use a Relais (3.3V or 5V+Optocoupler) and let OpenDTU control it through Power PIN (default is PIN 33)
+
+![Relais 3 3V   5V](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/dc86630d-a111-40f8-96c2-cda4f5a705cd)
 
 
 
