@@ -95,11 +95,12 @@ Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and
 ![Relais 3 3V   5V - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/898a49ab-5fac-44f5-b121-15c46dcce296)
 
 [bf4ed](https://github.com/bf4ed)'s short and precise explanation:
+
 ![Example bf3ed - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8d53e24a-cb26-4f1a-9bd3-df78ee2fc4be)
 
-**Big Blue cable minus (-48V) goes to COM (COMmon)**
+* **Big Blue cable minus (-48V) goes to COM (COMmon)**
 
-**Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)**
+* **Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)**
 
 ### Relais NO (Normally Open) / NC (Normally Closed) / High/low level trigger
 [CaCu15](https://github.com/CaCu15) was kind enough to write some explanations: It is important whether you connect the two SlotDetect lines to NC or NO. 
