@@ -92,11 +92,13 @@ This of course makes the fan keep turning and it is noisy...
 
 Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and let OpenDTU control it through Power PIN (default is PIN 33)
 
-![Relais 3 3V   5V](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/dc86630d-a111-40f8-96c2-cda4f5a705cd)
+![Relais 3 3V   5V - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/898a49ab-5fac-44f5-b121-15c46dcce296)
+
 
 ![Example bf3ed - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8d53e24a-cb26-4f1a-9bd3-df78ee2fc4be)
-Big Blue cable minus (-48V) goes to COM (COMmon)
-Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)
+
+**Big Blue cable minus (-48V) goes to COM (COMmon)**
+**Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)**
 
 ### NO (Normally Open) / NC (Normally Closed) / High/low level trigger
 (to be translated)
