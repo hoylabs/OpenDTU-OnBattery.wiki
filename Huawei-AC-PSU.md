@@ -90,9 +90,23 @@ So, the easiest way is:
 
 This of course makes the fan keep turning and it is noisy...
 
-Another option is to use a Relais (3.3V or 5V+Optocoupler) and let OpenDTU control it through Power PIN (default is PIN 33)
+Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and let OpenDTU control it through Power PIN (default is PIN 33)
 
 ![Relais 3 3V   5V](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/dc86630d-a111-40f8-96c2-cda4f5a705cd)
+
+![Example bf3ed - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8d53e24a-cb26-4f1a-9bd3-df78ee2fc4be)
+Big Blue cable minus (-48V) goes to COM (COMmon)
+Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)
+
+### NO (Normally Open) / NC (Normally Closed) / High/low level trigger
+(to be translated)
+Wichtig ist aber, ob Du die beiden SlotDetect Leitungen nun an NC oder NO anschließt. Das entscheidet, wann das Relais eine Verbindung herstellt:
+
+1) Wenn Du die an NC (normally closed) anschließt, dann besteht eine Verbindung zwischen COM (-48V) und den beiden SlotDetects, wenn am Signal-PIN KEINE Spannung anliegt. Wenn dann der ESP eine Spannung an den SignalPIN anlegt, dann schaltet das Relais und dann ist COM (-48V) nicht mehr mit den SlotDetects verbunden. 
+
+2) Wenn Du die SlotDetect an NO (normally open) anschließt, dann ist es genau anders herum: Wenn hier dann keine Spannung am SignalPIN anliegt, dann besteht keine Verbindung zwischen COM (-48V) und den SlotDetects. Erst, wenn der ESP eine am SignalPIN eine Spannung anlegt, dann schaltet das Relais und stellt eine Verbindung her. 
+
+Dieses Verhalten wird bei vielen Relais noch durch einen Jumper gesteuert - in Deinem Bild oben ist das beim unteren Relais der Fall. Der Jumper "High//Low Level Trigger Selection" steuert, wann das Relais schließt. "High" meint, dass das Relais dann schliesst (also eine Verbindung von COM nach NC herstellt), wenn eine Spannungsdifferenz zwischen Signal und GND/Minus besteht.
 
 
 
