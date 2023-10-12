@@ -98,6 +98,7 @@ Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and
 ![Example bf3ed - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8d53e24a-cb26-4f1a-9bd3-df78ee2fc4be)
 
 **Big Blue cable minus (-48V) goes to COM (COMmon)**
+
 **Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)**
 
 ### NO (Normally Open) / NC (Normally Closed) / High/low level trigger
