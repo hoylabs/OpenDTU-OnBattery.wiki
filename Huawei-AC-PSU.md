@@ -101,16 +101,16 @@ Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and
 
 **Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)**
 
-### NO (Normally Open) / NC (Normally Closed) / High/low level trigger
-(to be translated)
-Wichtig ist aber, ob Du die beiden SlotDetect Leitungen nun an NC oder NO anschließt. Das entscheidet, wann das Relais eine Verbindung herstellt:
+### Relais NO (Normally Open) / NC (Normally Closed) / High/low level trigger
+It is important whether you connect the two SlotDetect lines to NC or NO. 
 
-1) Wenn Du die an NC (normally closed) anschließt, dann besteht eine Verbindung zwischen COM (-48V) und den beiden SlotDetects, wenn am Signal-PIN KEINE Spannung anliegt. Wenn dann der ESP eine Spannung an den SignalPIN anlegt, dann schaltet das Relais und dann ist COM (-48V) nicht mehr mit den SlotDetects verbunden. 
+This decides how the relay establishes a connection:
 
-2) Wenn Du die SlotDetect an NO (normally open) anschließt, dann ist es genau anders herum: Wenn hier dann keine Spannung am SignalPIN anliegt, dann besteht keine Verbindung zwischen COM (-48V) und den SlotDetects. Erst, wenn der ESP eine am SignalPIN eine Spannung anlegt, dann schaltet das Relais und stellt eine Verbindung her. 
+* If you connect them to NC (normally closed), then there is a connection between COM (-48V) and the two SlotDetects when there is NO voltage at the signal PIN. If then the ESP applies a voltage to the SignalPIN, then the relay switches and then COM (-48V) is no longer connected to the SlotDetects.
 
-Dieses Verhalten wird bei vielen Relais noch durch einen Jumper gesteuert - in Deinem Bild oben ist das beim unteren Relais der Fall. Der Jumper "High//Low Level Trigger Selection" steuert, wann das Relais schließt. "High" meint, dass das Relais dann schliesst (also eine Verbindung von COM nach NC herstellt), wenn eine Spannungsdifferenz zwischen Signal und GND/Minus besteht.
+* If you connect the SlotDetect to NO (normally open), then it is the other way round: If there is no voltage at the SignalPIN, then there is no connection between COM (-48V) and the SlotDetects. Only if the ESP applies a voltage at the SignalPIN, then the relay switches and establishes a connection.
 
+This behavior is controlled by a jumper at many relays - in the pictures above, this is the case for the red relay. The jumper "High//Low Level Trigger Selection" controls when the relay closes. "High" means that the relay closes (i.e. makes a connection from COM to NC) when there is a voltage difference between signal and GND/Minus.
 
 
 ## Other observations:
