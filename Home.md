@@ -45,7 +45,7 @@ This project is still under development and adds following features:
 
 ## Examples (illustrative)
 
-"Nulleinspeisung"
+zero feed-in ("Nulleinspeisung")
 
 ![Schematic01 Nulleinspeisung](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0a8ff327-a3b9-4ce1-85fa-5c28a90e2d2a)
 
