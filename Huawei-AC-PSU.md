@@ -99,7 +99,7 @@ So, the easiest way is:
 
 ![Connect to start](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/73ff2270-18b6-40bc-929c-451d873fadfc)
 
-This of course makes the fan keep turning and it is noisy...
+This of course makes the fan keep turning and it is _noisy_... (the guy who designed this fan should be barred from entering Paradise... On the other side this is an industrial 24/7 system not designed for home use so do not complain).
 
 Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and let OpenDTU control it through Power PIN (default is PIN 33)
 
