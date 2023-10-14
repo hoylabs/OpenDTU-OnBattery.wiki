@@ -46,33 +46,37 @@ The pictures show a 16MHz quarz and a 8MHz quarz. There should either be an inte
 ![8MHz A](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/d865d9df-b3ac-4f35-890f-6ce1d6a5843f)
 
 
-After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easiest way is using a pin_mapping.json like this:
+After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easiest way is using a pin_mapping.json like this (updated to default values Oct.2023):
 ```
 [
     {
         "name": "Huawei+Battery",
         "nrf24": {
-            "miso": -1,
-            "mosi": -1,
-            "clk": -1,
-            "irq": -1,
-            "en": -1,
-            "cs": -1
+            "miso": 19,
+            "mosi": 23,
+            "clk": 18,
+            "irq": 16,
+            "en": 4,
+            "cs": 5
         },
         "huawei": {
-            "clk": 17,
-            "cs": 0,
-            "irq": 5,
-            "miso": 4,
-            "mosi": 16,
-            "power": 33
+            "miso": 12,
+            "mosi": 13,
+            "clk": 26,
+            "irq": 25,
+            "power": 33,
+            "cs": 15
+        },
+        "victron": {
+            "rx": 22,
+            "tx": 21
         },
         "eth": {
             "enabled": false
         },
         "battery": {
-            "rx": 22,
-            "tx": 23
+            "rx": 27,
+            "tx": 14
         }
     }
 ]
