@@ -6,7 +6,9 @@ If you have neither of the above, OpenDTUonBattery has an alternative: It monito
 
 LiFePo4 Batteries are great. They have minimal variances to their Voltage compared to Lead batteries [see Cell Voltage](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps#cell-voltage)
 Typically, your LiFePo4 battery will have a table to show you how you can deduct the charge state % percent of your battery, according to its voltage.
+
 Here is an example of a 25V LiFePo4 battery:
+
 ![PowerQueen Capacity-Voltage - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/31a9e8a1-a6f1-4017-a1b0-e4f1d4088301)
 
 
@@ -29,20 +31,14 @@ Let's assume that 10% (25,6V) is the minimum Battery level we want to have.
 (you can see the battery voltage value under Voltage of String1, String2, String3, String4 Live Data of the inverter)
 
 So then, we have our key data:
-
-Voltage 25,6V (without load)
-
-Load (actual power) 1000W
-
-Corrected voltage 24,3V (under 1000W load)
+* Voltage 25,6V (without load)
+* Load (actual power) 1000W
+* Corrected voltage 24,3V (under 1000W load)
 
 The calculation of Load correction factor is as follows:
-
-Corrected voltage = DC voltage+ (Current power (W) x Load correction factor)
-
-i.e. Load correction factor = (Corrected Voltage - DC Voltage) / Current Power (W)
-
-Using our data from above, we have 0.0013 = (24.3V - 25.6V) / 1000(W)
+* Corrected voltage = DC voltage+ (Current power (W) x Load correction factor)
+* i.e. Load correction factor = (Corrected Voltage - DC Voltage) / Current Power (W)
+* Using our data from above, we have **0.0013 = (24.3V - 25.6V) / 1000(W)**
 (take the absolute factor, without minus)
 
-So if I use a DC voltage - Load correction factor of 0.0013 for this battery, I can be sure that my OpenDTU, with or without inverter load, will be able to calculate the exact moment when my battery reaches the minimum charge level (in the example 10% capacity) before stopping.
+**So, if I use a DC voltage - Load correction factor of 0.0013 for this battery, I can be sure that my OpenDTU, with or without inverter load, will be able to calculate the exact moment when my battery reaches the minimum charge level (in the example 10% capacity) before stopping.**
