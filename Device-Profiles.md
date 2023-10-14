@@ -158,3 +158,44 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 | huawei.cs     | integer   | CS Pin for Huawei CAN bus interface |
 | huawei.irq    | integer   | IRQ Pin for Huawei CAN bus interface |
 | huawei.power  | integer   | Power Pin for Huawei power control (e.g. using slot detect) |
+
+
+## Example configuration with most options
+![Wiring_ESP32_Symbol - with Victron   Pylontech   Huawei   Relais](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/3b79af2d-72ac-4435-b7f6-ec6799d3ac22)
+
+`{
+        "name": "Fuhrmann rx22tx21 HUAWEI NodeMCU 38 pin",
+        "nrf24": {
+            "miso": 19,
+            "mosi": 23,
+            "clk": 18,
+            "irq": 16,
+            "en": 4,
+            "cs": 5
+        },
+        "victron": {
+            "rx": 22,
+            "tx": 21
+        },
+        "battery": {
+            "rx": 27,
+            "tx": 14
+        },
+        "huawei": {
+            "miso": 12,
+            "mosi": 13,
+            "clk": 26,
+            "irq": 25,
+            "power": 33,
+            "cs": 15
+        },
+        "eth": {
+            "enabled": false,
+            "phy_addr": -1,
+            "power": -1,
+            "mdc": -1,
+            "mdio": -1,
+            "type": -1,
+            "clk_mode": -1
+        }
+    },`
