@@ -36,7 +36,8 @@ Since the ESP generally operates at 3.3V power level, these boards also need to 
 
 **IMPORTANT UPDATE:** Apparently, there are two versions of the Joy-IT SBC-CAN01 on the market. One has 8MHz clock and the other 16MHz clock.
 
-[Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. Currently, only the 8MHz Version seems to be compatible with OpenDTU (Stand October 2023). So, better check the clock version before ordering.
+[Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. Currently, only the 8MHz Version seems to be compatible with OpenDTU (Stand October 2023). 
+An updated OpenDTU Version working with both 8MHz/16MHz is under development. 
 
 Why does it make a difference whether it clocks at 16 instead of 8MHz? It directly affects the baud rate. The MCP2515 chip only knows relative timing, i.e., its input clock. If that clock doubles while all else is the same, then it "speaks" at double the speed. The prescaler needs to be adjusted (doubled) for the 16MHz model. Probably the CAN driver can already be configured (be told what the quarz frequency is) such that the correct prescaler is set. Probably 8MHz is hardcoded somewhere in OpenDTU-OnBattery.
 
@@ -82,9 +83,15 @@ After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easie
 ]
 ```
 
-Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work. Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
+Note that huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work. 
+Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. 
+The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
 
-## Starting/Stopping 
+![Wiring_ESP32_HUWAI ONLY](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/d917af3d-63c8-4ac0-b2a1-10db13f28936)
+
+
+
+## Starting/Stopping the Huawei AC PSU
 
 ![Turn PSU on - No Precharge](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/abba1a47-7e6b-4033-abec-a4070977fe8b)
 
