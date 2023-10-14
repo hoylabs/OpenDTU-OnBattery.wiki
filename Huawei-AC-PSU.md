@@ -123,6 +123,8 @@ This decides how the relay establishes a connection:
 * If you connect the SlotDetect to NO (normally open), then it is the other way round: If there is no voltage at the SignalPIN, then there is no connection between COM (-48V) and the SlotDetects. Only if the ESP applies a voltage at the SignalPIN, then the relay switches and establishes a connection.
 
 This behavior is controlled by a jumper at many relays - in the pictures above, this is the case for the red relay. The jumper "High//Low Level Trigger Selection" controls when the relay closes. "High" means that the relay closes (i.e. makes a connection from COM to NC) when there is a voltage difference between signal and GND/Minus.
+![Wiring_ESP32_Symbol - with Victron   Pylontech   Huawei   Relais](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/d07169b7-ecb3-4945-a1b5-f452031e9fc4)
+
 
 
 ## Other observations:
