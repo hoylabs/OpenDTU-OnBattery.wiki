@@ -161,7 +161,8 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 
 
 ## Example configuration with most options
-![Wiring_ESP32_Symbol - with Victron   Pylontech   Huawei   Relais](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/3b79af2d-72ac-4435-b7f6-ec6799d3ac22)
+![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/2c780ffc-b5e6-4c07-b0d8-89c62509d5ac)
+
 
 ```{
         "name": "Victron Pylontech HUAWEI NodeMCU 38 pin",
