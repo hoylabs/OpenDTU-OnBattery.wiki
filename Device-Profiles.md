@@ -200,3 +200,37 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
         }
     },
 ```
+
+## Other Information
+
+###SPI Bus
+Using an ESP32 board is not a "free card" to add any and every Add-On, without previous consideration.
+Actually, in most cases it actually is... however, do not expect you can add all modules at the same time.
+
+CaCu15 gives some background explanations:
+
+SPI Bus (Serial Peripheral Interface bus) A four-line, synchronous, serial bus from Motorola that is widely used to connect a microcontroller to peripheral chips on a circuit board.
+(Text to be translated later in English)
+Der ESP32 hat 2 frei verfügbare SPI Busse.
+
+Mehrere der vom OpenDTU verwendeten Adapter
+* der MCP2515 CAN bus module for the Huawei AC charger 
+* der LRF24L01 Radio Board for HM- Inverters
+* der CMT2300A Radio Board for HMT-/HMS- Inverters
+* auch LCD Displays 
+
+verwenden für den Anschluss einen "SPI Bus". 
+
+Der SPI unterstützt zwar prinzipiell mehrere SPI Clients an einem Bus, das muss dann aber auch in der SW entsprechend codiert sein. 
+
+Aktuell sind in OpenDTU aber einige Module "hart" und exklusiv auf einen der SPI Busse codiert:
+
+Der MCP2515 ist auf den SPI 2 festgelegt, siehe https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#mcp2515-can-bus-module
+> Currently the SPI bus host is hardcoded to number 2. This may change in future. 
+> Please note: Using the Huawei AC charger in combination with the CMT2300A radio board is not supported at the moment.
+
+Auch der CMT2300A ist auf einen SPI fixiert, siehe https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#cmt2300a-radio-board--see-inverter-table-above-for-supported-inverters
+> The CMT2300A uses 3-Wire half duplex SPI communication. 
+> Due to this fact it currently requires a separate SPI bus. 
+> If you want to run the CMT2300A module on the same ESP32 as a NRF24L01+ module or a PCD8544 display, make sure you get a ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. This may change in future.  
+
