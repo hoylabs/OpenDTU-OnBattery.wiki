@@ -210,16 +210,16 @@ Actually, in most cases it actually is... however, do not expect you can add all
 CaCu15 gives some background explanations:
 
 SPI Bus (Serial Peripheral Interface bus) A four-line, synchronous, serial bus from Motorola that is widely used to connect a microcontroller to peripheral chips on a circuit board.
-(Text to be translated later in English)
-Der ESP32 hat 2 frei verfügbare SPI Busse.
 
-Mehrere der vom OpenDTU verwendeten Adapter
-* der MCP2515 CAN bus module for the Huawei AC charger 
-* der LRF24L01 Radio Board for HM- Inverters
-* der CMT2300A Radio Board for HMT-/HMS- Inverters
-* auch LCD Displays 
+The ESP32 has 2 SPI buses available.
 
-verwenden für den Anschluss einen "SPI Bus". 
+Several of the adapters used by the OpenDTU, for example 
+* MCP2515 CAN bus module for the Huawei AC charger 
+* LRF24L01 Radio Board for HM- Inverters
+* CMT2300A Radio Board for HMT-/HMS- Inverters
+* various LCD Displays 
+
+use "SPI bus" for the connection.
 
 Der SPI unterstützt zwar prinzipiell mehrere SPI Clients an einem Bus, das muss dann aber auch in der SW entsprechend codiert sein. 
 
