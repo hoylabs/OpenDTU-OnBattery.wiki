@@ -235,3 +235,13 @@ Auch der CMT2300A ist auf einen SPI fixiert, siehe https://github.com/helgeerbe/
 > If you want to run the CMT2300A module on the same ESP32 as a NRF24L01+ module or a PCD8544 display, make sure you get a ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. This may change in future.  
 
 Kurz gesagt, manche Kombinationen von Controllern/Displays werden also im Moment einfach nicht unterstützt.
+
+
+### Input Only / Output Only Pins
+Eigentlich kann man die ESP32 PINs auswaehlen wie man will, man muss nur beachten, die reinen INPUT PORTS nicht fuer Output zu benutzen 
+(es sind nur die Ports GPIO34/35/36/39, siehe Bild)
+
+U0 TX/RX and U2 TX/RX may require some attention, too.
+
+U0 TX might be used as output PIN for example but, during Boot, there is debug output on the PIN. 
+Subsequently, an Add-On connected to that PIN may receive unwanted erroneous commands during boot. Just a word of caution.
