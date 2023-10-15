@@ -234,3 +234,4 @@ Auch der CMT2300A ist auf einen SPI fixiert, siehe https://github.com/helgeerbe/
 > Due to this fact it currently requires a separate SPI bus. 
 > If you want to run the CMT2300A module on the same ESP32 as a NRF24L01+ module or a PCD8544 display, make sure you get a ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. This may change in future.  
 
+Kurz gesagt, manche Kombinationen von Controllern/Displays werden also im Moment einfach nicht unterstützt.
