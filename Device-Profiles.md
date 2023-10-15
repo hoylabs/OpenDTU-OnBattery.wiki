@@ -213,7 +213,7 @@ SPI Bus (Serial Peripheral Interface bus) A four-line, synchronous, serial bus f
 
 The ESP32 has 2 SPI buses available.
 
-Several of the adapters used by the OpenDTU, for example 
+Several modules used by the OpenDTU, for example 
 * MCP2515 CAN bus module for the Huawei AC charger 
 * LRF24L01 Radio Board for HM- Inverters
 * CMT2300A Radio Board for HMT-/HMS- Inverters
@@ -221,25 +221,28 @@ Several of the adapters used by the OpenDTU, for example
 
 use "SPI bus" for the connection.
 
-Der SPI unterstützt zwar prinzipiell mehrere SPI Clients an einem Bus, das muss dann aber auch in der SW entsprechend codiert sein. 
+The SPI supports in principle several SPI clients on the same bus, but this must be coded accordingly in the Software.
 
-Aktuell sind in OpenDTU aber einige Module "hart" und exklusiv auf einen der SPI Busse codiert:
+Currently, there are modules are "hardcoded" to one of the SPI buses:
 
-Der MCP2515 ist auf den SPI 2 festgelegt, siehe https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#mcp2515-can-bus-module
+
+The MCP2515 is hardcoded to SPI 2, see https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#mcp2515-can-bus-module
 > Currently the SPI bus host is hardcoded to number 2. This may change in future. 
 > Please note: Using the Huawei AC charger in combination with the CMT2300A radio board is not supported at the moment.
 
-Auch der CMT2300A ist auf einen SPI fixiert, siehe https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#cmt2300a-radio-board--see-inverter-table-above-for-supported-inverters
+The CMT2300A is also fixed to an SPI, see https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#cmt2300a-radio-board--see-inverter-table-above-for-supported-inverters
 > The CMT2300A uses 3-Wire half duplex SPI communication. 
 > Due to this fact it currently requires a separate SPI bus. 
 > If you want to run the CMT2300A module on the same ESP32 as a NRF24L01+ module or a PCD8544 display, make sure you get a ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. This may change in future.  
 
-Kurz gesagt, manche Kombinationen von Controllern/Displays werden also im Moment einfach nicht unterstützt.
+In short, some combinations of controllers and displays are not supported at the moment.
 
 
 ### Input Only / Output Only Pins
-Eigentlich kann man die ESP32 PINs auswaehlen wie man will, man muss nur beachten, die reinen INPUT PORTS nicht fuer Output zu benutzen 
-(es sind nur die Ports GPIO34/35/36/39, siehe Bild)
+You can choose which ESP32 PINs you want to use as you like. 
+
+Please be aware however, you have to take care not to use the pure INPUT ports for OUTPUT tasks.
+ (only Output ports are: GPIO34/35/36/39, see picture)
 
 U0 TX/RX and U2 TX/RX may require some attention, too.
 
