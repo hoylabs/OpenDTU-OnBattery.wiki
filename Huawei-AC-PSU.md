@@ -131,6 +131,7 @@ This behavior is controlled by a jumper at many relays - in the pictures above, 
 * When disconnecting from AC power, the PSU will spin the fan at full speed for several seconds. Don't be afraid!
 * When CAN communication is lost, the warning LED on the front flashes and the PSU will use customizable fallback ("offline") output values, so if you set these to 0 amps, it will stop charging altogether
 * Even if AC power is lost, the CAN communication will be fed from DC if a power source is connected there. This is nice if additional control is present, e.g. using a Tasmota switch to shutdown the PSU during no load scenarios (helps with idle consumption and fan noise at night)
+* Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is not supported at the moment https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
 
 
 ## Blog / Forum references:
