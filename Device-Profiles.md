@@ -203,7 +203,7 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 
 ## Other Information
 
-###SPI Bus
+### SPI Bus
 Using an ESP32 board is not a "free card" to add any and every Add-On, without previous consideration.
 Actually, in most cases it actually is... however, do not expect you can add all modules at the same time.
 
