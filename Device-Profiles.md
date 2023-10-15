@@ -163,7 +163,7 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 ## Example configuration with most options
 ![Wiring_ESP32_Symbol - with Victron   Pylontech   Huawei   Relais](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/3b79af2d-72ac-4435-b7f6-ec6799d3ac22)
 
-`{
+```{
         "name": "Fuhrmann rx22tx21 HUAWEI NodeMCU 38 pin",
         "nrf24": {
             "miso": 19,
@@ -198,4 +198,4 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
             "type": -1,
             "clk_mode": -1
         }
-    },`
+    },```
