@@ -161,7 +161,8 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 
 
 ## Example configuration with most options
-![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/2c780ffc-b5e6-4c07-b0d8-89c62509d5ac)
+![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300upd](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/61aebe4e-2379-4a11-8315-250567a345cc)
+
 
 
 ```{
