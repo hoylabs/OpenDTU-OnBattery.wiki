@@ -241,7 +241,7 @@ In short, some combinations of controllers and displays are not supported at the
 
 ### Input Only / Output Only Pins
 The picture above and the Pinout examples are illustrative.
-**You can choose which ESP32 PINs you want to use as you like. **
+**You can choose which ESP32 PINs you want to use as you like.**
 
 Please be aware however, you have to take care not to use the pure INPUT ports for OUTPUT tasks.
  (ESP32 "Only Output" ports are: GPIO34/35/36/39, see picture)
