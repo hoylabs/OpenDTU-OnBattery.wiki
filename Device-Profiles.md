@@ -243,8 +243,7 @@ In short, some combinations of controllers and displays are not supported at the
 The picture above and the Pinout examples are illustrative.
 **You can choose which ESP32 PINs you want to use as you like.**
 
-Please be aware however, you have to take care not to use the pure INPUT ports for OUTPUT tasks.
- (ESP32 "Only Output" ports are: GPIO34/35/36/39, see picture)
+Please be aware, however, that you have to take care not to use the input-only pins for output tasks (ESP32 "input-only" pins are: GPIO 34/35/36/39, see picture).
 
 U0 TX/RX and U2 TX/RX may require some attention, too.
 
