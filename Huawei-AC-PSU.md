@@ -87,7 +87,19 @@ Note that huawei.power needs to be set to an unused GPIO pin, otherwise communic
 Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. 
 The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
 
-![Wiring_ESP32_HUWAI ONLY](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/d917af3d-63c8-4ac0-b2a1-10db13f28936)
+![Wiring_ESP32_HUWAI ONLY - 5V3 3V](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/269bf79f-cf27-46a4-995b-f2ee15c0f93e)
+
+As mentioned previously the Joy-IT SBC-CAN01 has two power inputs, VCC1 and VCC
+The manual shows a voltage differentiation when connecting the board to a RaspberryPi vs Arduino
+
+![Difference Arduino Raspberry - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c3e5e38b-e026-4365-bc43-578ed1f7688b)
+
+* VCC1 is the power of the board and the CAN controller (always 5V). 
+* VCC is Input/Output power of the Boards. 
+
+1. Since the RaspberryPi uses a 3.3V-basierter SoC, it should handle only 3.3V on its Pins (MISO, MOSI, etc.). 
+2. Arduino-Boards on the other side, work with 5V logic.
+3. Subsequently, the ESP32 board should imitate the RaspberryPi configuration. Tests have show that, temporarily VCC can work with 5V. 
 
 
 
