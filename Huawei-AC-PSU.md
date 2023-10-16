@@ -99,7 +99,7 @@ The manual shows a voltage differentiation when connecting the board to a Raspbe
 
 1. Since the RaspberryPi uses a 3.3V-basierter SoC, it should handle only 3.3V on its Pins (MISO, MOSI, etc.). 
 2. Arduino-Boards on the other side, work with 5V logic.
-3. Subsequently, the ESP32 board should imitate the RaspberryPi configuration. Tests have show that, temporarily VCC can work with 5V. 
+3. Subsequently, the ESP32 board should imitate the RaspberryPi configuration. Tests have shown that, temporarily VCC can work with 5V, althouhg it is not advisable long term. 
 
 
 
@@ -135,7 +135,8 @@ This decides how the relay establishes a connection:
 * If you connect the SlotDetect to NO (normally open), then it is the other way round: If there is no voltage at the SignalPIN, then there is no connection between COM (-48V) and the SlotDetects. Only if the ESP applies a voltage at the SignalPIN, then the relay switches and establishes a connection.
 
 This behavior is controlled by a jumper at many relays - in the pictures above, this is the case for the red relay. The jumper "High//Low Level Trigger Selection" controls when the relay closes. "High" means that the relay closes (i.e. makes a connection from COM to NC) when there is a voltage difference between signal and GND/Minus.
-![Wiring_ESP32_Symbol - with Victron   Pylontech   Huawei   Relais](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/d07169b7-ecb3-4945-a1b5-f452031e9fc4)
+![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300upd](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/abe08cd6-4d12-41c6-b670-bded6aa9dac3)
+
 
 
 
