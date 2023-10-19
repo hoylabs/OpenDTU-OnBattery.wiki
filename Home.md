@@ -53,7 +53,7 @@ With Battery and DV charging with Victron MPPT and (optional) Victron SmartShunt
 
 ![Schematic02 - eBay how to charge a System with VICTRON+Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/402f3fc5-ea4d-4469-9c1b-c8428bb6ea6f)
 
-With Pylontech Battery and DV charging with Victron MPPT
+With Pylontech Battery and DC charging with Victron MPPT
 
 ![Schematic03 - eBay how to charge a System with VICTRON+PYLONTECH ](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/48123826-1988-42f9-a702-91db203729f4)
 
