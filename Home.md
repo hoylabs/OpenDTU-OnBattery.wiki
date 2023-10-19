@@ -49,7 +49,7 @@ zero feed-in ("Nulleinspeisung")
 
 ![Schematic01 Nulleinspeisung](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0a8ff327-a3b9-4ce1-85fa-5c28a90e2d2a)
 
-With Battery and DV charging with Victron MPPT and (optional) Victron SmartShunt
+With Battery and DC charging with Victron MPPT and (optional) Victron SmartShunt
 
 ![Schematic02 - eBay how to charge a System with VICTRON+Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/402f3fc5-ea4d-4469-9c1b-c8428bb6ea6f)
 
