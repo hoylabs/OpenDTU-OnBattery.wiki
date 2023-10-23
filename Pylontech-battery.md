@@ -104,7 +104,7 @@ Then change to the directory where you have the two files
 pylon_can.py & pylon_CAN_210124.dbc
 
 run the pylon_can.py script with the command:
-**python pylon_can0.py**
+**python pylon_can.py**
 
 
  
