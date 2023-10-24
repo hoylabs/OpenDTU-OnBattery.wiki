@@ -86,6 +86,8 @@ A user with Victron 100/20 has reported that [strange behaviour Victron 100/20 w
 **Often it manages to recover at the next 10min interval. But sometimes it takes much longer...** which is really annoying!
 What leads to success much faster is to deactivate the charger in the APP and activate it again.
 
+![277123432-dffe565f-a35a-4916-ba61-843cd4cb46fe (1)](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/773443a0-de94-4b50-96db-f9c806fa0895)
+
 > The behavior from your lower diagram is not normal - I also have this on my 100/20 and am almost desperate. I have also already contacted Victron support - but there no one really took me seriously and they said that I should buy a Cerbo GX to it (bullshit).
 My charge controller is also not defective - I have already replaced it and the new one shows exactly the same behavior.
 I have tried forever around and could not solve the problem directly.
