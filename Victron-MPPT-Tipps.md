@@ -1,4 +1,4 @@
----------------------------------
+
 ### Level Shifter - Optocoupler  
 To protect your ESP32 input, you should use an isolated level shifter 
 [[Wiring Methods-safest-most-preferred](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface#wiring-methods)])
@@ -7,7 +7,9 @@ Die "galvanische Trennung" **ADUM1201** zwischen ESP32 und Victron zu installier
 https://youtu.be/slAlCC5aIq4?t=310
 
 
----------------------------------
+
+***
+
 ### Bulk - Absortion - Floating
 ![Bulk Absorption Float](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/ea0c71fd-b4ff-47a6-98f6-251ef9dded81)
 
@@ -21,7 +23,9 @@ Im **Absorption** Zustand stellt sich der Strom von selbst ein, weil die Spannun
 
 Wenn der Strom dann klein geworden ist, geht es in den Zustand **Floating**. Dazu muss der Laderegler nichts über die Batterie wissen außer der Zielspannung.
 
----------------------------------
+
+***
+
 ### Victron VE.Direct emulator for Linux
 
 > Hello everybody,
@@ -64,9 +68,15 @@ _returns Command 'ascii' not found, it can be installed with: **sudo apt install
 ***THIS IS WORKING on the RASPI2*****
 cd VICTRON/
 ./victron_emulator.sh /dev/serial0
-*************************************
+
+
+***
+
 
 ![Raspi Serial Port](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/00c503ce-90da-44d1-8a82-fa59686ea357)
 
 
+***
+
+### strange behaviour Victron 100/20 with variable cloudiness
 
