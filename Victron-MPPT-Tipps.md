@@ -78,7 +78,7 @@ cd VICTRON/
 
 ***
 
-### strange behaviour Victron 100/20 with variable cloudiness
+### Strange Behaviour Victron 100/20 with variable cloudiness
 
 A user with Victron 100/20 has reported that [strange behaviour Victron 100/20 with variable cloudiness](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/513#discussioncomment-7366510)
 > It seems to be a well-known phenomenon that the Victron 100/20s go down once every 10 minutes and the voltage drops (The behavior every 10 min is normal - that is the MPPT looking for the new maximum power point).
