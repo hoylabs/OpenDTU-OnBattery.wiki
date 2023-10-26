@@ -34,6 +34,8 @@ https://drive.google.com/file/d/1lUzZQ18o50LrRG40BxqsT1ZDRSwxh7zN/view?usp=shari
 
 Here are some pictures of my second PCB Version and the pin mapping.
 
+![IMG_20231003_211457](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/313384e5-878f-45bc-a13d-486318352db7)
+![IMG_20231003_211528](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/4d45dd23-de8d-4fcf-8422-e83905d125d2)
 ![Schematic_OpenDTU-onBattery-V4 0_2023-09-24](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/73faa797-aaff-483d-baad-19aec38fa2e8)
 
 
