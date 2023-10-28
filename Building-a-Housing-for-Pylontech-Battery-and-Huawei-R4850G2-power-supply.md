@@ -1,4 +1,4 @@
-Phantomias2006's original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520#discussioncomment-7402878)
+Phantomias2006's original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520)
 
 go there to see updates (in German). I post here the english translation for redundancy reasons only:
 
@@ -25,7 +25,7 @@ If you wish, I will add the files and links of the used parts here bit by bit. I
 
 ### Parts list (not complete!) 
 
-Always look at original post for updates of the components original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520#discussioncomment-7402878)
+Always look at original post for updates of the components original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520)
 
 Amazon:
 
