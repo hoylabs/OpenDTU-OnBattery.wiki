@@ -9,4 +9,4 @@ This section lists working examples of battery backed solar installations. All e
 
 [Huawei R4850G2 power supply solution](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Huawei-R4850G2-power-supply-solution-(Example))
 
-[Building a Housing for Pylontech Battery and Huawei R4850G2 power supply](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520#discussioncomment-7402878)
+[Building a Housing for Pylontech Battery and Huawei R4850G2 power supply](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Building-a-Housing-for-Pylontech-Battery-and-Huawei-R4850G2-power-supply)
