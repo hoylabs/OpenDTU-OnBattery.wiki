@@ -1,6 +1,4 @@
-**Phantomias2006's** original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520)
-
-go there to see updates (in German). I post here the english translation for redundancy reasons only:
+**Phantomias2006's** original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520) go there to follow updates (in German). I post here the english translation for redundancy reasons only:
 
 During the last weeks I was busy drawing, milling and building a housing for the battery and electronic components.
 
