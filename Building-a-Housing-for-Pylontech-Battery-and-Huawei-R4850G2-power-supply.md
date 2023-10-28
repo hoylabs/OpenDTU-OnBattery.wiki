@@ -1,4 +1,4 @@
-Phantomias2006's original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520)
+**Phantomias2006's** original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520)
 
 go there to see updates (in German). I post here the english translation for redundancy reasons only:
 
