@@ -1,6 +1,6 @@
 Phantomias2006's original post is under [Gehäuse für Pylontech Speicher](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520#discussioncomment-7402878)
 
-go there to see updates (in German). I post here the english translation for redundancy reasons only.
+go there to see updates (in German). I post here the english translation for redundancy reasons only:
 
 During the last weeks I was busy drawing, milling and building a housing for the battery and electronic components.
 
@@ -30,44 +30,71 @@ Always look at original post for updates of the components original post is unde
 Amazon:
 
 [Pylontech US 3000C](https://www.amazon.de/gp/product/B08S6T63Q4/?tag=wlanthermo-21)
+
 [Hoymiles HM-600](https://www.amazon.de/gp/product/B08KR76QG5/?tag=wlanthermo-21)
+
 [ESP32 Breakout Board](https://www.amazon.de/dp/B0B7L6617P/?tag=wlanthermo-21)
+
 [MEAN WELL Netzteil 5V](https://www.amazon.de/dp/B06XWQSJGW/?tag=wlanthermo-21)
+
 [MEAN WELL Netzteil 12V](https://www.amazon.de/dp/B06XWSYRCF/?tag=wlanthermo-21)
+
 [Batteriekabel](https://www.amazon.de/dp/B09BQD1M1S/?tag=wlanthermo-21)
+
 [Möbelrollen](https://www.amazon.de/dp/B0B83T6G8P/?tag=wlanthermo-21)
+
 [5V Relais](https://www.amazon.de/dp/B07VYX5GK4/?tag=wlanthermo-21)
+
 [Waveshare SN65HVD230 CAN Board](https://www.amazon.de/SN65HVD230-Board-Connecting-Communication-Development/dp/B00KM6XMXO/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=VSBVOVM6FTUX&keywords=Waveshare%2BSN65HVD230&qid=1698392048&sprefix=waveshare%2Bsn65hvd230%2B%2Caps%2C126&sr=8-3&th=1)
-NodeMCU?
+
+NodeMCU
+
 MCP2515 CAN Modul
+
 [2x 120mm Gehäuselüfter 12V](https://www.amazon.de/dp/B01L6QQJ88/?tag=wlanthermo-21)
+
 [1x 120mm Gehäuselüfter Staubabdeckung](https://www.amazon.de/dp/B0989BMYV8/?tag=wlanthermo-21)
 
 Reichelt:
 
 [1x LAN Einbaubuchse](https://www.reichelt.de/at/de/rj45-adapter-frontplattenmontage-cat-5e-ft-serie-cliff-cp30220x-p227537.html?&trstct=pos_0&nbc=1)
+
 [2x MC4 Kupplungsbuchse](https://www.reichelt.de/at/de/mc4-evo2-kupplungsbuchse-mc4-pv-kbt4-evo-p337269.html?&trstct=pos_0&nbc=1)
+
 [2x MC4 Kupplungsstecker](https://www.reichelt.de/at/de/mc4-evo2-kupplungsstecker-mc4-pv-kst4-evo-p337270.html?&trstct=pos_2&nbc=1)
+
 [1x WAGO Befestigungsadapter Blau](https://www.reichelt.at/at/de/befestigungsadapter-fuer-2-3-5-leiter-verbindungkl-4-mm--wago-221-506-p310154.html?r=1)
+
 [1x WAGO Befestigungsadapter Dunkelgrau-Gelb](https://www.reichelt.at/at/de/befestigungsadapter-fuer-2-3-5-leiter-verbindungkl-4mm--wago-221-5053-p310155.html?&trstct=vrt_pdn&nbc=1)
+
 [1x WAGO Befestigungsadapter Orange](https://www.reichelt.at/at/de/befestigungsadapter-221-fuer-2-3-5-leiter-verbindungskl-ora-wago-221-500-p182323.html?&nbc=1&trstct=lsbght_sldr::310155)
+
 [1x Verdrahtungskanal 37.5x50 mm](https://www.reichelt.at/at/de/verdrahtungskanal-37-5x50-mm-1000-mm-din37-5-50-p338244.html?&trstct=pol_2&nbc=1)
+
 [1x Verdrahtungskanal 25x25 mm](https://www.reichelt.at/at/de/verdrahtungskanal-25x25-mm-1000-mm-din25-25-p338241.html?&trstct=pol_6&nbc=1)
+
 [1x BETTERI BC01F Buchse](https://www.reichelt.at/at/de/betteri-bc01-buchse-female-ac-3-polig-ip67-betteri-bc01f-p331499.html?&trstct=pos_0&nbc=1)
+
 [1x Wieland Steckverbinder RST20I3S S1 YR1 V SW](https://www.reichelt.de/at/de/steckerteil-mit-kabelverschraubung-6-10mm-schraubanschluss-rst20i3-ks2-90-p333667.html?&trstct=pos_5&nbc=1)
+
 [1x Wieland RST20 PV DOSE AP](https://www.reichelt.de/at/de/index.html?ACTION=446&LA=446&nbc=1&q=rst20%20pv%20dose%20ap)
+
 [1x USB-C Stromkabel](https://www.reichelt.de/at/de/usb-c-stecker-auf-freie-enden-sw-50-cm-usb-c-awg22-50-p292506.html?&trstct=pos_1&nbc=1)
 
 Distrelec:
 
 [1x Ringkabelschuhe 6,4mm 16mm2](https://www.distrelec.at/de/ringkabelschuh-nicht-isoliert-4mm-16mm-kupfer-packung-10-stueck-rnd-connect-rnd-465-01076/p/30176831?trackQuery=kabelschuhe&pos=133&origPos=33&page=3&pageSize=50&origPageSize=50&track=true)
+
 [1-2x Amphenol SLPRATPSB Schwarz](https://www.distrelec.at/de/7mm-anschluss-stecker-schwarz-120a-pole-amphenol-industrial-slpratpsb/p/30215321)
+
 [1-2x Amphenol SLPRATPSR ROT](https://www.distrelec.at/de/7mm-anschluss-stecker-rot-120a-pole-amphenol-industrial-slpratpsr/p/30215323)
+
 [1x Hutschiene](https://www.distrelec.at/de/hutschiene-35x7-5mm-stahl-250mm-phoenix-contact-1207639/p/14808915?trackQuery=hutschiene&pos=5&origPos=5&origPageSize=50&track=true)
 
 Other Shops:
 
 Huawei R4850G2
+
 Anschlusskabel Huawei R4850G2
 
 ### The housing as STEP file:
