@@ -8,3 +8,5 @@ This section lists working examples of battery backed solar installations. All e
 [1x 150|35 MPPT | 6x 405Wp | Pylontech 4,8kWh 48V | HM‐600](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/1x-150-35-MPPT-%7C-6x-405Wp-%7C-Pylontech-4,8kWh-48V-%7C-HM%E2%80%90600)
 
 [Huawei R4850G2 power supply solution](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Huawei-R4850G2-power-supply-solution-(Example))
+
+[Building a Housing for Pylontech Battery and Huawei R4850G2 power supply](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/520#discussioncomment-7402878)
