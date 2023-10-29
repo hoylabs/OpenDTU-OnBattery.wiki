@@ -74,6 +74,8 @@ Bug reports, comments, feature requests and fixes are most welcome!
 
 To find out what's new or improved have a look at the [changelog](https://github.com/helgeerbe/OpenDTU-OnBattery/releases).
 
+A documentation how to install the software on an ESP32 can be found in the [Code documentation](https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md)
+
 ## Acknowledgment
 
 A special Thank to Thomas Basler (tbnobody) the author of the original [OpenDTU](https://github.com/tbnobody/OpenDTU) project. You are doing a great job!
