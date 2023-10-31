@@ -2,6 +2,11 @@
 
 During the last weeks I was busy drawing, milling and building a housing for the battery and electronic components.
 
+I have 4 PV modules on the roof which hang on the HM-1500 (downgraded to 600W). This is also installed on the roof and I come directly with 230V into the house.
+So I have no Victron charge controller installed and can only charge my storage via the 230V. 
+For this reason, I bought a Huawei R4850G2 power supply with CAN connection. This charges the US3000C Pylontech battery with the surplus which otherwise would go into the grid.
+In addition, a HM-600 inverter is installed which feeds into the grid when needed.
+
 Theoretically, two US3000C Pylontech batteries can be installed. 
 
 I have only one and will use the lower slot for emergency power (voltage converter).
