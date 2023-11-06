@@ -101,11 +101,7 @@ WICHTIG! YOU MUST CHANGE THE CAN0 bitrate before starting the program. Type foll
 
 **sudo ip link set can0 up type can bitrate 500000**
 
-Then change to the directory where you have the two files 
-
-pylon_can.py & pylon_CAN_210124.dbc
-
-run the pylon_can.py script with the command:
+Then change to the directory where you have the two files pylon_can.py & pylon_CAN_210124.dbc and run the pylon_can.py script with the command:
 
 **python pylon_can.py**
 
