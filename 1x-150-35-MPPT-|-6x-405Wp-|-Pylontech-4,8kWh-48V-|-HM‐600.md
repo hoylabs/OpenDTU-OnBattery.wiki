@@ -19,7 +19,6 @@ The system works with the json from the Hichi, this means I only use the power w
 Here are some pictures of my Installation so far:
 ![openDTU-onBattery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/b1f894e9-85df-4de3-b56c-c327f2eecf92)
 
-![WhatsApp Image 2023-09-15 at 17 46 17](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/08222578-be00-42d2-a5b3-f93dadbd6bf4)
 ![WhatsApp Image 2023-09-15 at 17 46 18 (1)](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/c423bf1c-8b15-4f89-9da6-e7da479e0515)
 ![WhatsApp Image 2023-09-15 at 17 46 18](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/4e342adb-3c02-44ac-a1b4-7a58a5f85685)
 
