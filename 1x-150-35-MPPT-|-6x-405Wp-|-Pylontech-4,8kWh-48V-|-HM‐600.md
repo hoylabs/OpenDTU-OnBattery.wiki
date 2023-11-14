@@ -56,3 +56,6 @@ TX is connected to the middle right Pin of the Victron, as following picture sho
 ![500px-Victron_cable_unit_pinout](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/9bb560cc-59ec-40ea-a6f1-1c1829bffa71)
 
 
+Feel free to contact me.
+https://instagram.com/lukas_prints3d?igshid=MTk0NTkyODZkYg==
+
