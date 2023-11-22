@@ -37,7 +37,7 @@ Since the ESP generally operates at 3.3V power level, these boards also need to 
 **IMPORTANT UPDATE:** There are two versions of the Joy-IT SBC-CAN01 on the market. One has 8MHz clock and the other 16MHz clock.
 
 [Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported it is not working with  OpenDTU-OnBattery. OpenDTUonBattery versions before November 2023 are only working with 8MHz versions.
-As of November 2023, the updated OpenDTU Versions work with both 8MHz/16MHz (you have to manually select the MHz speed in the setup menu). 
+A beta version has been tested and working, in the future there will be an updated OpenDTU Version which works with both 8MHz/16MHz (you have to manually select the MHz speed in the setup menu). 
 
 Why does it make a difference whether it clocks at 16 instead of 8MHz? It directly affects the baud rate. The MCP2515 chip only knows relative timing, i.e., its input clock. If that clock doubles while all else is the same, then it "speaks" at double the speed. The prescaler needs to be adjusted (doubled) for the 16MHz model. Probably the CAN driver can already be configured (be told what the quarz frequency is) such that the correct prescaler is set. Probably 8MHz is hardcoded somewhere in OpenDTU-OnBattery.
 
