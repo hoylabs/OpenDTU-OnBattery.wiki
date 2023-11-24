@@ -38,6 +38,14 @@ Note that the power pin of the Victron device must not be used to power high loa
 
 The pin header is an off-the-shelf JST PH 2.0 4-pin header, often called "4Pin MiniMicro JST 2.0 PH". After some research you may be able to source just the plug. It might be easier to buy an original VE.Direct cable, slice the cable, and wire its individual wires up to the ESP32. In case you order an original VE.Direct cable, beware that the wire colors may be misleading: Red might be GND, black might be VCC, and the other two may change their meaning on one end of the cable versus the other end, as the cable might be a "cross-over" cable. Test each wire and confirm to which pin it connects, e.g., using a multimeter.
 
+The wire is a "crossover" cable. This means:
+* TX from the first side, leads to RX on the other side
+* RX froom the first side, leads to TX on the other side
+
+![VE Direct-documentation - Crossed](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8319572c-58f1-4a19-940b-8ccac625c9c1)
+
+For OpenDTUonBattery, you need to ensure that TX from Victron MPPT (Pin 3) is connected to a GPIO Pin on the ESP32. You also need GND and, if you are using an ADUM or Levelshifter (explained below), you also need to connect Power (Pin 4))
+
 ## Wiring Methods
 
 There are multiple options to wire the ESP32 running OpenDUT-OnBattery to a VE.Direct data producer. The wiring is not straight-forward as many Victron devices use 5V logic levels, while the ESP32 uses 3.3V logic levels.
