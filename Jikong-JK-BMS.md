@@ -1,14 +1,30 @@
 # Work In Progress
 
-This feature is nearly mature, but still work in progress, see the respective [pull request](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/319).
+This feature is mature, but still a work in progress.
 
 # JK (Jikong) BMS support
 
 This project supports communication with the JK BMS using a wired medium. Parameters are polled at customizable intervals and displayed in the Web UI. The main benefit is usage of the battery State of Charge (SoC) value to control the Dynamic Power Limiter.
 
+## RS485-TTL Jack
+
+This is the pinout of the communication jack on a JK BMS (4 Pin, JST 1.25mm pitch):
+
+```
+┌───  ─────  ────┐
+│                │
+│ O   O   O   O  │
+│GND  RX  TX VBAT│
+└────────────────┘
+  │   │   │   | VBAT is full battery voltage, e.g., 51.2V (do not connect)
+  │   │   └──── ESP32 GPIO (RX pin)
+  │   └──────── ESP32 GPIO (TX pin)
+  └──────────── GND
+```
+
 ## Wiring
 
-Multiple wiring methods are supported. The `battery.rx` and `battery.tx` pins must be defined in the pin mapping for all methods. When using the "RS-485 Transceiver on MCU" interface type, `battery.rxen` and `battery.txen` pins must also be defined. See the [device profile documentation](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles) for more details.
+Multiple wiring methods are supported. The `battery.rx` and `battery.tx` pins must be defined in the pin mapping for all methods. When using the `RS-485 Transceiver on MCU` interface type, `battery.rxen` and `battery.txen` pins must also be defined. See the [device profile documentation](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles) for more details.
 
 ### UART-TTL
 
@@ -28,7 +44,7 @@ Use this setup only over short distances as it is not robust against interferenc
 └────────┘         └───────┘
 ```
 
-Use the "TTL-UART on MCU" interface type in the OpenDTU-OnBattery settings for this setup.
+Use the `TTL-UART on MCU` interface type in the OpenDTU-OnBattery settings for this setup.
 
 ### Untested: RS485 with Transceiver and UART-TTL
 
@@ -46,7 +62,7 @@ This setup also works over long distances for the RS485 lines.
 └────────┘         └───────────┘       └────────┘         └───────┘
 ```
 
-Use the "TTL-UART on MCU" interface type in the OpenDTU-OnBattery settings for this setup. The ESP32 will talk UART to the converter board. The RS485 transceiver is transparent to the ESP32. That also means it has no explicit control over the transmitter or receiver. That in turn might cause the ESP32 to read its own data. If that's the case, you will see errors in the message output (web console, serial interface), but the communication should still work. This is still to be tested.
+Use the `TTL-UART on MCU` interface type in the OpenDTU-OnBattery settings for this setup. The ESP32 will talk UART to the converter board. The RS485 transceiver is transparent to the ESP32. That also means it has no explicit control over the transmitter or receiver. That in turn might cause the ESP32 to read its own data. If that's the case, you will see errors in the message output (web console, serial interface), but the communication should still work. This is still to be tested.
 
 ### RS485 with Transceiver only
 
@@ -67,4 +83,4 @@ This setup requires four pins on the ESP32: Two for data (one input, one output)
                                     └──────────────────────────────┘
 ```
 
-Use the "RS485-Transceiver on MCU" interface type in the OpenDTU-OnBattery settings for this setup.
+Use the `RS485-Transceiver on MCU` interface type in the OpenDTU-OnBattery settings for this setup.
