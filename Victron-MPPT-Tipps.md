@@ -78,6 +78,8 @@ cd VICTRON/
 
 ***
 
+**IMPORTANT UPDATE #1** If you are using a Levelshifter or ADUM, *you must* also connect the 5V cable from the Victron. Connecting only GND will not be sufficient. 
+
 ### Strange Behaviour Victron 100/20 with variable cloudiness
 
 A user with Victron 100/20 has reported that [strange behaviour Victron 100/20 with variable cloudiness](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/513#discussioncomment-7366510)
