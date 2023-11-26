@@ -1,44 +1,62 @@
-DC Voltage - Load correction factor is a very important option in the Dynamic Power Limiter menu IF your system's battery does not deliver SOC (State OF Charge) Data to OpenDTU
+# Introduction
 
-OpenDTUonBattery normaly uses the SOC data to monitor and report the charge state % of the battery.
-This requires that you have a battery that supports it (Pylontech) or a compatible BMS (Jikong JK BMS) or use Victron SmartShunt.
-If you have neither of the above, OpenDTUonBattery has an alternative: It monitors the battery voltage and controls the battery accordingly. 
+The `DC Voltage - Load correction factor` is a powerful option in the Dynamic Power Limiter (DPL) menu in case your system's battery does not deliver SoC (State of Charge) data to OpenDTU-OnBattery.
 
-LiFePo4 Batteries are great. They have minimal variances to their Voltage compared to Lead batteries [see Cell Voltage](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps#cell-voltage)
-Typically, your LiFePo4 battery will have a table to show you how you can deduct the charge state % percent of your battery, according to its voltage.
+The DPL in OpenDTU-onBattery prefers using the battery's SoC to control the inverter. This requires a battery that supports communicating its SoC. Currently supported: Pylontech using CAN, Jikong JK BMS, or Victron SmartShunt. Alternatively, OpenDTU-OnBattery uses the battery voltage (as measured by the inverter) to control the inverter.
 
-Here is an example of a 25V LiFePo4 battery:
+The battery's profile enables deduction of the battery SoC from its voltage. Example for a 24V LiFePo4 battery:
 
-![PowerQueen Capacity-Voltage - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/31a9e8a1-a6f1-4017-a1b0-e4f1d4088301)
+![PowerQueen Capacity-Voltage](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/31a9e8a1-a6f1-4017-a1b0-e4f1d4088301)
 
+## Loading the Battery
 
-Battery Voltage is in most cases reported while battery is "stand alone" i.e. does not deliver energy.
-When the battery delivers energy however, Voltage drops.
-Example: A battery has a voltage of 25,6V. When connected to an inverter delivering 1000W, the battery's voltage drops to 24,3V.
-If the inverter stops drawing power, the battery's voltage will return to 25,6V.
+The correlation between battery voltage and SoC is only valid while the battery is idle, i.e., while it does not deliver energy.
+When the battery delivers energy, its voltage drops.
 
-In order for the OpenDTUonBattery to be able to provide accurate data, it has an ingenious solution: The Load correction factor
-> Hint: When the power output is higher, the voltage is usually decreasing. In order to not stop the inverter too early (Stop treshold), a power factor can be specified here to correct this. Corrected voltage = DC Voltage + (Current power * correction factor).
+The voltage drop increases with increasing load. Example for a single LiFePo4 cell:
 
-Finding the correct load correction factor is easy, here is an example using an HM-1500:
+![LiFePo4 Cell discharge curve](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/1facfe01-05a2-460e-82e9-54a0824ac292)
 
-1. Note the battery voltage profile (at X voltage, Y% battery capacity) from above. 
-For example, at 10% capacity, the voltage is 25.6V.
-Let's assume that 10% (25,6V) is the minimum Battery level we want to have.
-2. Bring battery % to lowest target (e.g. 10%) with HM-1500 OFF
-3. Switch on HM-1500 and set it to high power (for example, 1000W)
-4. Note battery voltage under 1000W load (e.g. 24,3V)
-(you can see the battery voltage value under Voltage of String1, String2, String3, String4 Live Data of the inverter)
+Example: A battery has a voltage of 25.6V while idle. When the inverter starts producing 1000W of AC power, the battery's voltage drops to 24.8V. If the inverter shortly after stops drawing power, i.e., very little energy was actually drawn from the battery, the battery voltage will return to 25.6V.
 
-So then, we have our key data:
-* Voltage 25,6V (without load)
-* Load (actual power) 1000W
-* Corrected voltage 24,3V (under 1000W load)
+## Parasitic Resistance
 
-The calculation of Load correction factor is as follows:
-* Corrected voltage = DC voltage+ (Current power (W) x Load correction factor)
-* i.e. Load correction factor = (Corrected Voltage - DC Voltage) / Current Power (W)
-* Using our data from above, we have **0.0013 = (24.3V - 25.6V) / 1000(W)**
-(take the absolute factor, without minus)
+The cables and connections between the battery and inverter introduce resistance. Even though the total resistance is small, the voltage drop between the battery terminals and the inverter can be significant. That is due to high currents that need to flow to produce AC power in the Kilo-Watt range from a DC battery. This effect is greater (relative to the battery voltage) with smaller battery voltage, since the currents are higher, while the resistance is static. Again, the voltage drop increases with increasing load.
 
-**So, if I use a DC voltage - Load correction factor of 0.0013 for this battery, I can be sure that my OpenDTU, with or without inverter load, will be able to calculate the exact moment when my battery reaches the minimum charge level (in the example 10% capacity) before stopping.**
+Example: The battery voltage measured at its terminals is 25.6V while the inverter is stopped. The inverter also measures 25.6V since close to no current flows from the battery to the inverter, so there is no significant voltage drop. When the inverter starts producing 1000W of AC power, the battery voltage drops to 24.8V. The inverter, however, only measures 24.3V.
+
+## Consequences
+
+The DPL will stop the inverter too early: While producing a high amount of AC power, the battery voltage as measured by the inverter is significantly lower than the battery idle voltage. This can lead to switching the inverter off and on repeatedly, since the battery voltage jumps over the start threshold as soon as the inverter is off, and drops below the stop threshold as soon as the inverter is enabled again, while little to no energy was actually used.
+
+## Countermeasure: Load Correction Factor
+
+The load correction factor is used to calculate a "corrected voltage". That corrected voltage is supposed to match the expected battery's idle voltage at any given time. The DPL uses said corrected voltage to determine whether or not the stop threshold is reached, rather than the DC voltage measured at the inverter's input(s).
+
+Since the amplitude of both effects discussed above (battery voltage drop and cable voltage drop) scales with the power being produced, the following formula is applied to calculate the corrected voltage.
+
+```Corrected Voltage = Inverter DC Voltage + (Current Power (W) x Load Correction Factor).```
+
+## Calculating the Factor
+
+An appropriate load correction factor is best determined by an experiment using the actual components:
+
+1. Consult the battery voltage profile of your battery, e.g., at 10% capacity the battery's idle voltage is 25.6V. Let's assume that 10% is the desired minimum battery SoC.
+2. Setup this voltage (25.6V) as the DPL stop threshold.
+2. Discharge the battery close to the target SoC, e.g. 11%.
+3. Switch on the inverter and set it to high power output, e.g., 1000W.
+4. Note the battery voltage as measured by the inverter under 1000W load and with cable losses, e.g., 24.3V (you can see the battery voltage as measured by the inverter next to `Voltage` of any of the `String`'s Live Data of the inverter).
+
+Values:
+* Battery idle voltage at desired lowest SoC: 25.6V
+* Load: 1000W
+* Battery voltage measured by the inverter under load: 24.3V
+
+The calculation of the Load Correction Factor is as follows:
+* `Corrected Voltage = Inverter DC Voltage + (Current Power (W) x Load Correction Factor)`
+* => `Load Correction Factor = (Corrected Voltage - Inverter DC Voltage) / Current Power (W)`
+* Using our data from above, we have **(25.6V - 24.3V) / 1000W = 0.0013**
+
+# Conclusion
+
+The Load Correction Factor ensures that OpenDTU-OnBattery is able to calculate a reasonable estimate for the battery idle voltage, i.e., the expected battery voltage if the inverter was stopped, compensating voltage drops (battery and cabling) under high loads.
