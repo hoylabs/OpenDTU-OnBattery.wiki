@@ -30,6 +30,7 @@ The higher the production (above 500Watt), the worst is the performance of the H
 You can only notice this by monitoring the Amperes the 24V battery delivers.
 
 Thus, the above leave the 48V as the only sensible option (for significant power generation e.g. above 300W)
+A very lengthy (german) discussion about this is here: [Nach 6 Monaten Trial & Learnings - Meine 51,2V / 100Ah / HM-1500 onBattery Anlage](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/352)
 
 ***
 
