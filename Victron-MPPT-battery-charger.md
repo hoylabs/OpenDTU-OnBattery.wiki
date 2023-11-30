@@ -45,11 +45,10 @@ entering the key values into the MPPT-Calulator and selecting max/min outside te
 
 ![3S2P 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/41be39da-ba82-485a-ac77-2e7b79d2bf76)
 
-We result to this answer: 
-At a temperature of minus 20 C, your 3 series/2 parallel configuration will achieve max 140V
-At a temperature of plus 65 C (your panel temperature in summer) the same configuration will achieve max 88,2V
-Both are within the limit of a Victron MPPT 150
-The max delivered power A will be 35A (limit of MPPT 150/35) and the power delivered by your 3 series/2 parallel configuration will be upto 123% percent higher than the 35A limit of the MPPT 150/35 (which is acceptable)
+Will result to this answer(s): 
+* At a temperature of minus 20 C, your 3 series/2 parallel configuration will achieve max 140V (within the limit of a Victron MPPT 150)
+* At a temperature of plus 65 C (your panel temperature in summer) the same configuration will achieve max 88,2V
+* The max delivered power A will be 35A (limit of MPPT 150/35) and the power delivered by your 3 series/2 parallel configuration will be upto 123% percent higher than the 35A limit of the MPPT 150/35 (which is acceptable)
 
 ![3S2P 02](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/012d98df-8cb1-4357-86e1-3343b8647fad)
 
