@@ -7,3 +7,59 @@
 ![Victron 100-20 bis 150-35 Max Limits PV input](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/aee85520-d34f-4658-ae89-f5fa554ec34e)
 
 
+# How many Panels can I connect to one Victron MPPT? #
+
+Welcome to the 100EUR question.
+
+Let's do first some basics. You can connect solar panels between them either
+* in serial order like
+ 
+![Series](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/4641c352-9cfe-4c1b-b3e6-62c41f01247b)
+* in parallel order like
+
+![Parallel](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8a419817-7ef8-4e89-a271-6d00ebdd4fa1)
+* in combination of both like
+
+![String Serial+paralel](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0dd908b8-fed5-4b11-a388-a482e5dab886)
+
+When this happens, each series of panels is called "a string"
+
+Important rule #1
+
+![Learning](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a5e7a8c8-ab2c-4b4e-a851-76d785fac337)
+
+Important rule #2
+
+Ambient temperature impacts voltage. The lower the temprature, the higher the voltage and vice versa. Thus, a system that has working fine during the summer months, may break down on on a very cold (sub zero temperatures) sunny winter day!
+
+## Victron MPPT Calculator Tool
+
+Victron has developped a very good tool to help you ensure your selected configuaration is within safety limits:
+[https://www.victronenergy.com/mppt-calculator](https://www.victronenergy.com/mppt-calculator)
+
+For example, let us suppose these are the specs of your panels:
+
+![EckDaten](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a0867b2f-3f86-4bad-912b-5010199eea87)
+
+entering the key values into the MPPT-Calulator and selecting max/min outside temperature as well as the combination of series/parallel panels as below:
+
+![3S2P 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/41be39da-ba82-485a-ac77-2e7b79d2bf76)
+
+We result to this answer: 
+At a temperature of minus 20 C, your 3 series/2 parallel configuration will achieve max 140V
+At a temperature of plus 65 C (your panel temperature in summer) the same configuration will achieve max 88,2V
+Both are within the limit of a Victron MPPT 150
+The max delivered power A will be 35A (limit of MPPT 150/35) and the power delivered by your 3 series/2 parallel configuration will be upto 123% percent higher than the 35A limit of the MPPT 150/35 (which is acceptable)
+
+![3S2P 02](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/012d98df-8cb1-4357-86e1-3343b8647fad)
+
+and this is the yield to expect 
+
+![Yield](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b63ba9de-a998-422b-ac58-b351ce38ad31)
+
+
+You can change the parameters yourself using the link to the above example:
+
+[Simulation Example](https://mppt.victronenergy.com#djU7U0NDMDIwMDM1MDAwO2V5SnplWE4wWlcwaU9qUTRMQ0ppWVhSMFpYSjVJam8xTkgwPTtleUpzWVhRaU9qVXdMamN6TnpRekxDSnNibWNpT2pjdU1EazRNakEyT0N3aWJtRnRaU0k2SWtKdmJtNHNJRWRsY20xaGJua2lmUT09O2V5Sm1aV0YwZFhKbGN5STZXMTBzSW5SbGNtMXBibUZzSWpwMGNuVmxMQ0poYkd4dmQwOTJaWEp6YVhwbFpDSTZkSEoxWlgwPTtXM3NpYlc5a2RXeGxJanA3SW5SNWNHVWlPaUpqZFhOMGIyMGlMQ0poY25ScFkyeGxUblZ0WW1WeUlqcHVkV3hzTENKcFRYQndJam94TVM0NE5Dd2lhVlJsYlhCRGIyVm1aaUk2TUM0d05EZ3NJbWx6WXlJNk1USXVOREVzSW0xaGJuVm1ZV04wZFhKbGNpSTZJaUlzSW5CdmQyVnlJam8wTVRBc0luWk5jSEFpT2pNMExqWXNJblpVWlcxd1EyOWxabVlpT2kwd0xqSTNMQ0oyYjJNaU9qUXhMallzSW1sa0lqcHVkV3hzZlN3aVkzVnpkRzl0VFc5a2RXeGxJanB1ZFd4c0xDSnpaWEpwWlhNaU9qTXNJbkJoY21Gc2JHVnNJam95TENKaVlYUjBaWEo1Um14dllYUldiMngwWVdkbElqbzFOQ3dpYldsdVZHVnRjR1Z5WVhSMWNtVWlPaTB5TUN3aWJXRjRWR1Z0Y0dWeVlYUjFjbVVpT2pZMUxDSjJiMngwWVdkbElqb3lOQ3dpWTJGaWJHVk1aVzVuZEdnaU9qRTFMQ0pqWVdKc1pVTnliM056VTJWamRHbHZiaUk2Tm4xZA==)
+
+
