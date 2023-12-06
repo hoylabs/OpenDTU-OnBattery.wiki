@@ -19,6 +19,7 @@
 * [[Pylontech battery|Pylontech battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[Jikong JK BMS|Jikong JK BMS]]
+* [[HOYMILES|HOYMILES]]
 
 ## Software
 
