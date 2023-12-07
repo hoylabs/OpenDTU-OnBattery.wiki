@@ -20,6 +20,8 @@
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[Jikong JK BMS|Jikong JK BMS]]
 * [[HOYMILES|HOYMILES]]
+* [[Hardware Purchase Tipp|Hardware Purchase Tipp]]
+
 
 ## Software
 
