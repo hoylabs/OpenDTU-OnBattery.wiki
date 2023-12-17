@@ -40,7 +40,7 @@ The pin header is an off-the-shelf JST PH 2.0 4-pin header, often called "4Pin M
 
 The wire is a "crossover" cable. This means:
 * TX from the first side, leads to RX on the other side
-* RX froom the first side, leads to TX on the other side
+* RX from the first side, leads to TX on the other side
 
 ![VE Direct-documentation - Crossed](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8319572c-58f1-4a19-940b-8ccac625c9c1)
 
