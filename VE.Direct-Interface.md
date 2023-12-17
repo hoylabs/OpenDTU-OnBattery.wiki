@@ -52,7 +52,7 @@ There are multiple options to wire the ESP32 running OpenDUT-OnBattery to a VE.D
 
 The following setups were confirmed to be working.
 
-### ADUM1201 (safest, most preferred)
+### Method 1: ADUM1201 (safest, most preferred)
 
 The safest and most reliable option is to use a breakout board with an Analog Devices ADUM1201 chip on it. That chip is a digital isolator, which internally uses magnetic coupling to transfer information from one voltage domain to the other.
 
@@ -66,13 +66,13 @@ Connect `VDD2` and `GND2` to the ESP32 3.3V supply ("right" voltage domain of th
 
 Even if the voltage domains turn out to be the same, this chip will protect the devices from one another, in case a higher voltage than expected is encountered on any of the pins.
 
-### Level-Shifter (safe)
+### Method 2: Level-Shifter (safe)
 
 Using a MOSFET and its parasitic diode, a [level-shifter](https://www.digikey.de/en/blog/logic-level-shifting-basics) can be assembled. This solution is less integrated and the respective boards usually take up more space, especially if they provide four or more channels. Also, these level-shifters will only work with the higher voltage domain on the correct "side" of the circuit. They might fail to work reliably if the voltage domains are the same.
 
 The wiring setup depends on your particular breakout board. Connect the VE.Direct `TX` pin through the level-shifter with one of the ESP32 pins. Remember to wire `GND` as well as the positive supply voltage of the VE.Direct data producer and the ESP32, both at the respective "side" of the circuit.
 
-### Direct (simplest, least preferred)
+### Method 3: Direct (simplest, least preferred)
 
 * Connect VE.Direct `TX` to an unused ESP32 GPIO pin. This may be an input-only pin. Configure it in the pin mapping as (Victron or Battery) `RX`.
 * Connect `GND` between the two devices.
