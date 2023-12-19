@@ -15,6 +15,7 @@
 
 * [[Victron MPPT battery charger|Victron MPPT battery charger]]
 * [[Victron MPPT Tipps|Victron MPPT Tipps]]
+* [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
 * [[VE.Direct|VE.Direct Interface]]
 * [[Pylontech battery|Pylontech battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
