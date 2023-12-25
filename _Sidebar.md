@@ -22,6 +22,7 @@
 * [[Jikong JK BMS|Jikong JK BMS]]
 * [[HOYMILES|HOYMILES]]
 * [[Hardware Purchase Tipp|Hardware Purchase Tipp]]
+* [[Einschaltstrombegrenzung für Balkonkraftwerke - Inrush current limiter|Einschaltstrombegrenzung-für-Balkonkraftwerke-‐-Inrush-current-limiter]]
 
 
 ## Software
