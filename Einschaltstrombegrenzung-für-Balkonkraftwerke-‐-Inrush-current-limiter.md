@@ -21,7 +21,7 @@ I have collected below some opinions I found over time, consider them just as "f
 
 * > Die Eingangskondesatoren lade ich vorher mit einem schwach beschienenen PV Modul auf und schalte dann die Batterie zu, sie bleibt dann permanent angeschlossen. Ein und ausgeschaltet wird dann nur noch die AC Seite des Wechselrichters! (I charge the input capacitors beforehand with a slightly-illuminated PV module and then switch on the battery, which then remains permanently connected. Only the AC side of the inverter is then switched on and off!)
 
-* A very interesting (german) Discussion ist here #528
+* A very interesting (german) Discussion ist here [Stromeinschaltbegrenzer? - Hoymiles HMS 1600 4T - 24V/100Ah LiFePo4 #528](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/528)
 
 * A (german) company offers a PCB solution for "Einschaltstrombegrenzung für Balkonkraftwerke mit Speicher" for 25V Batteries. 
 A YouTube Video shows the spikes when connecting the battery: [Balkonkraftwerk mit Speicher - Wechselrichter zerstören](https://youtu.be/HkYCdSUWFxE) 
