@@ -34,16 +34,16 @@ A very lengthy (german) discussion about this is here: [Nach 6 Monaten Trial & L
 
 ***
 
-### Wie viele Dunkelheitsstunden pro Tag?
-Die kürzeste Nacht hat ca. 6,5 Stunden Dunkelheit, ca 22:30h -   5:00h.
+### How many "dark hours" does a day have?
+The shortest night has approx. 6,5 hours with no light, ca 22:30h -   5:00h.
 
-Die längste Nacht dauert ca. 15,5 Stunden Dunkelheit, ca 17:00h - 8:30h. 
+The longest night has approx. 15,5 hours with no light, ca 17:00h - 8:30h. 
 
-Da das ganze   "Verschieben" der Sonnenauf- bzw. untergänge gleitend ist, kann man ungefähr so rechnen:
-6,5 Std + 15,5 Std = 22 Std.   
-Geteilt durch 2 ergibt eine _durchschnittliche Dunkelzeit_ von 11 Std.
+You can calculate the "average" hours with no light:
+6,5 hrs + 15,5 hrs = 22 hrs / 2 = 11 hours on average day
 
-Detaillierter sieht es aber anders aus:
+...which is of limited use.
+A better average is the monthly one:
 
 ![NachtStunden](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/74bcc340-e837-4209-a80c-83622f3d966f)
 
