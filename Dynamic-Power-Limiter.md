@@ -1,10 +1,19 @@
 Note: You can activate/deactivate the Dynamic Power Limiter by sending a command ("0", "1" or "2") from your Home Automation System, using MQTT.
-Read the complete information at [MQTT power-limiter-topics](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/MQTT#power-limiter-topics)
+Read the complete information and details at [MQTT power-limiter-topics](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/MQTT#power-limiter-topics)
 
 In Short:
 > The topic is "powerlimiter/cmd/mode". If the value is "1", the DPL will be disabled (and the inverter will be shut down), as if you disabled the DPL from the OpenDTU-OnBattery WebUI. If the value is "0", the DPL will operate as setup using the OpenDTU-OnBattery WebUI.
 
 > Make the toggle switch write "0" if enabled, and make it write "1" if disabled. 
+
+> Three modes are implemented:
+
+> 0 - Normal operation: The Power Limiter works as configured through the web application.
+
+> 1 - Fully disable: The inverter is shut down and the Power Limiter stops operating, as if it was disabled in the web application.
+
+> 2 - Unconditional Solar Passthrough: The power limit is set such that all solar power (adjusted for efficiency) is fed into the home. This is done irrespective of grid consumption and without consuming energy from the battery, which is the key difference to the regular Power Limiter Solar Passthrouh feature. Essentially, the inverter mimics the behavior of a traditional, non-smart inverter. This can be particularly useful in scenarios where solar power is better stored elsewhere, such as in an electric car.
+
 
 ***
 
