@@ -1,6 +1,6 @@
-Note: You can activate/deactivate the Dynamic Power Limiter by sending a command (0, 1 or 2) from your Home Automation System, using MQTT.
+Note: You can activate/deactivate the Dynamic Power Limiter by sending a command ("0", "1" or "2") from your Home Automation System, using MQTT.
 Read the complete information at [MQTT power-limiter-topics](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/MQTT#power-limiter-topics)
-In Summary:
+In Short:
 > The topic is "powerlimiter/cmd/mode". If the value is "1", the DPL will be disabled (and the inverter will be shut down), as if you disabled the DPL from the OpenDTU-OnBattery WebUI. If the value is "0", the DPL will operate as setup using the OpenDTU-OnBattery WebUI.
 
 > Make the toggle switch write "0" if enabled, and make it write "1" if disabled. 
