@@ -5,6 +5,7 @@ In Summary:
 
 > Make the toggle switch write "0" if enabled, and make it write "1" if disabled. 
 
+***
 
 **Zero feed throttle (Nulleinspeisung)** – [without Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%28Nulleinspeisung%29-%E2%80%93-OHNE-BATTERIE) 
 
