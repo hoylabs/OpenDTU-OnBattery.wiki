@@ -7,12 +7,17 @@ Solar Passthrough is a very clever system that, when activated, ensures that any
 
 ### Solar Passthrough is off
 When using this strategy, the inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for. 
-This is done as long as the battery charge state is above the limit set by the stop threshold. 
-The inverter is turned off if the battery reaches the limit and is only re-enabled if the battery charge state reaches the limit set by start threshold.
+
+This is done as long as the battery charge state is **higher** the limit set by the **stop** _threshold_. 
+
+The inverter is turned off if the battery reaches the **stop** _threshold_ limit and is only re-enabled if the battery charge state reaches the limit set by **start** _threshold_.
 
 ### Solar Passthrough is on and the Battery Drain Strategy is empty when full
 This case applies the same strategy as the strategy above. 
-In addition, Solar Power will be used to compensate for the currently used energy in cases where the battery discharge is disabled. In this case the inverter power limit is constrained to the input solar power and the power meter value so that battery discharge is avoided.
+
+In addition, Solar Power will be used to compensate for the currently used energy in cases where the battery discharge is disabled. 
+
+In this case, the inverter power limit is constrained to the input solar power and the power meter value so that battery discharge is avoided.
 
 ### Solar Passthrough is on and the Battery Drain Strategy is empty at night
 When using this strategy, the inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for. 
