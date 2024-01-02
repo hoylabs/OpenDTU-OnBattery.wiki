@@ -15,8 +15,15 @@ This case applies the same strategy as the strategy above.
 In addition, Solar Power will be used to compensate for the currently used energy in cases where the battery discharge is disabled. In this case the inverter power limit is constrained to the input solar power and the power meter value so that battery discharge is avoided.
 
 ### Solar Passthrough is on and the Battery Drain Strategy is empty at night
-When using this strategy, the inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for. During daytime: energy is taken from solar and from the battery, if the battery level is above the start threshold. 
-At night: battery power is used until the battery level reaches the stop threshold. When operating on solar power only (i.e. without using the battery) the inverter power limit is constrained to the input solar power and the power meter value so that battery discharge is avoided. The daytime / nighttime switch is based on the Victron MPPT Solar Charger power and 20W input are required in this case.
+When using this strategy, the inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for. 
+
+**During daytime:** energy is taken from solar **and from the battery, if the _battery level is above the **start** threshold._** 
+
+**At night:** battery power is used until the battery level reaches the **stop** _threshold_. 
+
+When operating on solar power only (i.e. without using the battery) the inverter power limit is constrained to the input solar power and the power meter value so that battery discharge is avoided. 
+
+The daytime / nighttime switch is based on the Victron MPPT Solar Charger power and 20W input are required in this case.
 
 
 ### ---------------------
