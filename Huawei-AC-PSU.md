@@ -21,7 +21,15 @@ This power supply can output over 50A at most voltages, which will most definite
 
 This being said, the Huawei unit itself was meant to work in network environments 24/7 for many many years, so it features high quality internal components, many internal monitoring circuits and several official certifications. In my opinion, this makes it a way better and safer option than most, if not any of the generic china-made power supplies available.
 
+### Operation modes
 
+openDTU-onBattery supports three operation modes for the Huawei PSU:
+
+1. Fully manual - In this mode the PSU needs to be turned on/off externally using MQTT and voltage and current limits need to be provided. See [MQTT Documentation](docs/MQTT_Topics.md) for details on these commands
+
+2. Manual with auto power on / off - In this mode the PSU is turned on when a current limit > 1A is set. If the current limit is < 1A for some time the PSU is turned off. Current and voltage limits need to be provided externally using MQTT. See [MQTT Documentation](docs/MQTT_Topics.md) for details on these commands.
+
+3. Automatic - In this mode the PSU power is controlled by the Power Meter and information provided in the web-interface. If excess power is present the PSU is turned on. The voltage limit is set as per web-interface and the current limit is set so that the maximum PSU output power equals the Power Meter value. Minium and maximum PSU power levels as configured in the web-interface are respected in this process. The PSU is turned off if the output current is limited and the output power drops below the minium power level. This will disable automatic mode until the battery is discharged below the start voltage level (set in the web-interface). This mode can be enabled using the web-interface and MQTT. See [MQTT Documentation](docs/MQTT_Topics.md)
 
 ## CANbus communication with OpenDTU
 
