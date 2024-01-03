@@ -1,38 +1,42 @@
-The dynamic power limiter is responsible for automatic inverter power adjustment. 
-It will take the Power Meter (i.e. currently consumed power), the solar power and the battery charge state into account. 
-The dynamic power limiter supports a few different strategies that can be configured from the user interface:
+The dynamic power limiter is responsible for automatic inverter power limit adjustment. 
+It will take the power meter (i.e. currently consumed power), the solar power, and the battery charge state into account.
+The inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for as well as possible.
 
-### Solar Passthrough
-Solar Passthrough is a very clever system that, when activated, ensures that any available Solar Power from the sun is first used to cover the needs of the household. Any unused Solar Power remaining, will be used to charge the battery. 
+Solar Passthrough is a feature that, if activated, ensures that any available solar power is first used to cover the needs of the household. Only surplus solar power will charge the battery.
 
-### Solar Passthrough is off
-When using this strategy, the inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for. 
+## Definitions
 
-This is done as long as the battery charge state is **higher** the limit set by the **stop** _threshold_. 
+* Battery _charge_ cycle: A battery charge cycle is started when the battery SoC or voltage falls below the respective stop threshold. The charge cycle completes when the battery SoC or voltage reaches the respective start threshold.
+* Battery _discharge_ cycle: The battery is or was charged to or beyond the start threshold. The discharge cycle ends when the battery SoC or voltage reaches the respective stop threshold.
 
-The inverter is turned off if the battery reaches the **stop** _threshold_ limit and is only re-enabled if the battery charge state reaches the limit set by **start** _threshold_.
+Note: After a reboot the battery is assumed to be in a charge cycle unless the SoC or voltage is found to be above the respective start threshold.
 
-### Solar Passthrough is on and the Battery Drain Strategy is empty when full
-This case applies the same strategy as the strategy above. 
+## Solar Passthrough is off
 
-In addition, Solar Power will be used to compensate for the currently used energy in cases where the battery discharge is disabled. 
+The inverter is disabled during a battery charge cycle. All solar power will charge the battery. The inverter is enabled during a battery discharge cycle. The inverter will use as much power as is needed to compensate the household consumption. Depending on the current consumption and the available solar power, the battery is drained.
 
-In this case, the inverter power limit is constrained to the input solar power and the power meter value so that battery discharge is avoided.
+## Solar Passthrough is on and the Battery Drain Strategy is "empty when full"
 
-### Solar Passthrough is on and the Battery Drain Strategy is empty at night
-When using this strategy, the inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for. 
+As without Solar Passthrough, in general the inverter is disabled during a battery charge cycle and it is enabled during a battery discharge cycle.
 
-**During daytime:** energy is taken from solar **and from the battery, if the _battery level is above the **start** threshold._** 
+In addition, the available solar power will be used to compensate for the currently used energy _instead_ of charging the battery. This means the inverter may be on even if the battery is in a charge cycle.
 
-**At night:** battery power is used until the battery level reaches the **stop** _threshold_. 
+In this case, the inverter power limit is constrained to the solar power output, so that discharging the battery is avoided. Since the inverter is still also constrained to the power meter value, surplus solar energy will charge the battery.
 
-When operating on solar power only (i.e. without using the battery) the inverter power limit is constrained to the input solar power and the power meter value so that battery discharge is avoided. 
+## Solar Passthrough is on and the Battery Drain Strategy is "empty at night"
 
-The daytime / nighttime switch is based on the Victron MPPT Solar Charger power and 20W input are required in this case.
+**During daytime:** Behaves as if the Battery Drain Strategy was "empty when full".
 
+**At night:** battery power is used until the battery level reaches the stop threshold. This means the battery switches to a discharge cycle even if the charge cycle did not complete.
 
-### ---------------------
+The switch between daytime and nighttime operation is based on the Victron MPPT Solar Charger power. An output of 20W or more is interpreted as daytime.
+
+## Full Solar Passthrough
+
+There is an additional battery SoC/voltage threshold, which activates **Full** Solar Passthrough. While the battery is charged to or beyond this threshold, the inverter's limit is set to match the solar power output regardless of the power meter value. This means surplus solar power is fed into the grid.
+
 ## Some Tips
+
 ### Solar Passthrough Start/Stop
 You can define the state of battery after which, Solar Passthrough will become active, in two ways:
 - **Akku SOC - Start Solar-Passthrough** defining the % SOC (State of Charge) of your battery _(provided your Battery's CAN-Bus is recognised by the OpenDTU)_
@@ -43,6 +47,3 @@ You can define the state of battery after which, Solar Passthrough will become a
 Similarly, you can define the state of battery after which, Solar Passthrough will stop, in two ways:
 - **Akku SOC - Stop Solar-Passthrough**
 - **DC Spannung- Stop Solar-Passthrough**
-
-
-
