@@ -35,6 +35,16 @@ The switch between daytime and nighttime operation is based on the Victron MPPT 
 
 There is an additional battery SoC/voltage threshold, which activates **Full** Solar Passthrough. While the battery is charged to or beyond this threshold, the inverter's limit is set to match the solar power output regardless of the power meter value. This means surplus solar power is fed into the grid.
 
+## Example Graphs
+
+https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/336#discussioncomment-6542116
+
+![](https://user-images.githubusercontent.com/59169507/255962116-bc10101e-139f-4465-9fb9-b6d6fbea0777.png)
+
+https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/367
+
+![](https://user-images.githubusercontent.com/91614910/259005314-b08eb544-71e1-4cf1-bb95-f5d1e3b3aec5.png)
+
 ## Some Tips
 
 ### Solar Passthrough Start/Stop
