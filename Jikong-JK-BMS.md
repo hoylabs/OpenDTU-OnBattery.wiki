@@ -1,10 +1,6 @@
-# Work In Progress
-
-This feature is mature, but still a work in progress.
-
 # JK (Jikong) BMS support
 
-This project supports communication with the JK BMS using a wired medium. Parameters are polled at customizable intervals and displayed in the Web UI. The main benefit is usage of the battery State of Charge (SoC) value to control the Dynamic Power Limiter.
+This project supports communication with a JK BMS using a wired medium. Parameters are polled at customizable intervals and displayed in the Web UI. The main benefit is usage of the battery State of Charge (SoC) value to control the Dynamic Power Limiter.
 
 ## RS485-TTL Jack
 
