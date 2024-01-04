@@ -1,21 +1,34 @@
 # JK (Jikong) BMS support
 
-This project supports communication with a JK BMS using a wired medium. Parameters are polled at customizable intervals and displayed in the Web UI. The main benefit is usage of the battery State of Charge (SoC) value to control the Dynamic Power Limiter.
+This project supports communication with a JK BMS using a wired medium. Parameters are polled at customizable intervals and displayed in the Web UI as well as published to the MQTT broker. The main benefit is usage of the battery State of Charge (SoC) value to control the Dynamic Power Limiter.
 
-## RS485-TTL Jack
+## Supported Devices
 
-This is the pinout of the communication jack on a JK BMS (4 Pin, JST 1.25mm pitch):
+This feature was tested against a JK-B1A24S15P model. It is assumed that all JK BMS implement the same protocol on their UART interface. The following models are listed in a manual that includes the tested model:
 
 ```
-┌───  ─────  ────┐
-│                │
-│ O   O   O   O  │
-│GND  RX  TX VBAT│
-└────────────────┘
-  │   │   │   | VBAT is full battery voltage, e.g., 51.2V (do not connect)
-  │   │   └──── ESP32 GPIO (RX pin)
-  │   └──────── ESP32 GPIO (TX pin)
-  └──────────── GND
+JK-BD6AxxS-6P  / JK-BD6AxxS-8P
+JK-BD6AxxS-10P / JK-BD6AxxS-15P
+JK-BD6AxxS-20P / JK-B1AxxS-15P
+JK-B2AxxS-15P  / JK-B2AxxS-20P
+```
+
+Notice that buying the BMS with the CAN interface or the GPS feature might conflict with the UART interface.
+
+## RS485-TTL (UART) Jack
+
+This is the pinout of the communication jack on a JK BMS (4 Pin, JST SH 1.25mm pitch):
+
+```
+┌────  ─────  ────┐
+│                 │
+│  O   O   O   O  │
+│ GND  RX  TX VBAT│
+└─────────────────┘
+   │   │   │   └── VBAT is full battery voltage, e.g., 51.2V (do not connect)
+   │   │   └────── ESP32 GPIO (RX pin)
+   │   └────────── ESP32 GPIO (TX pin)
+   └────────────── GND
 ```
 
 ## Wiring
@@ -26,7 +39,7 @@ Multiple wiring methods are supported. The `battery.rx` and `battery.tx` pins mu
 
 The BMS may be connected directly to two ESP32 pins. For the UART receive pin on the ESP32 an input-only pin may be used.
 
-**NOTE**: Do **NOT** connect the fourth pin (VBAT) of the JK BMS, as it pushes the unregulated full battery voltage.
+**NOTE**: Do **NOT** connect the fourth pin (VBAT) of the JK BMS, as it drives the unregulated full battery voltage.
 
 Use this setup only over short distances as it is not robust against interference.
 
