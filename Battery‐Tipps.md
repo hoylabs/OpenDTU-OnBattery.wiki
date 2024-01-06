@@ -25,6 +25,7 @@ I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25
 then it works until Voltage drops below 16V (Betriebsspannungsbereich)
 ![](https://user-images.githubusercontent.com/129660360/241055695-cfda26dc-9230-47f6-b3be-7c358d915d28.JPG)
 ![HO_HMT-22506T Ampere](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/599a50cc-0ea9-4d7c-91bc-054ac6d8cca3)
+![HMS Amperes](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0011b31f-3dca-4838-b298-fb88a2b07576)
 
 **The HOYMILES has poor performance at 24V**
 The higher the production (above 500Watt), the worst is the performance of the Hoymiles at 24V.
