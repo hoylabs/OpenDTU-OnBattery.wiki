@@ -39,3 +39,6 @@
 * [[Battery-Tipps|Battery‐Tipps]]
 * [[AC Charger|AC Charger]]
 
+## Other
+
+* [[XXL Balkonkraftwerk 1500 Watt und mehr! Worauf Ihr achten solltet!|XXL-Balkonkraftwerk-1500-Watt-und-mehr!-Worauf-Ihr-achten-solltet!]]
