@@ -5,3 +5,7 @@ Thanks to [Somtom](https://github.com/Somtom) and [meisterlampe](https://github.
 
 [Pylontech in Home Assistant Energy Dashboard #523](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/523)
 
+---------------
+
+
+
