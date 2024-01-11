@@ -125,3 +125,7 @@ which will look like this:
  
 ![temp](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e9c28f7f-fbc3-4f1e-8644-d19401a1d40e)
 
+## Home Assistant
+
+[Home Assistant Relevant Information](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Home-Assistant)
+
