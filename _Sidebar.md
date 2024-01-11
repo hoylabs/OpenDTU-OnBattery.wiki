@@ -40,5 +40,5 @@
 * [[AC Charger|AC Charger]]
 
 ## Other
-
+* [[Home Assistant|Home-Assistant]]
 * [[XXL Balkonkraftwerk 1500 Watt und mehr! Worauf Ihr achten solltet!|XXL-Balkonkraftwerk-1500-Watt-und-mehr!-Worauf-Ihr-achten-solltet!]]
