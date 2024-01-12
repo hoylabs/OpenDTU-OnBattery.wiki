@@ -42,3 +42,4 @@
 ## Other
 * [[Home Assistant|Home-Assistant]]
 * [[XXL Balkonkraftwerk 1500 Watt und mehr! Worauf Ihr achten solltet!|XXL-Balkonkraftwerk-1500-Watt-und-mehr!-Worauf-Ihr-achten-solltet!]]
+* [[Compile your own Firmware with Visual Studio Code|Compile-your-own-Firmware-with-Visual-Studio-Code]]
