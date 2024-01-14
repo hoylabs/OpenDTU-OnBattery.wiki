@@ -19,7 +19,7 @@ look at "Produktdatenblatt / Downloads" beside the description ("Beschreibung")
 
 Deep link: https://www.panda-solar.de/images/BatteryView_us2000b_series_3-0-2-28_2.zip
 
-### Firmware
+## Pylontech Battery Firmware Update
 
 Information about firmware problems: https://community.victronenergy.com/questions/182659/pylontech-us3000c-us5000-internal-failure-problem.html
 
