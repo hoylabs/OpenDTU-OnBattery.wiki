@@ -27,7 +27,7 @@ Information about firmware problems: https://community.victronenergy.com/questio
 
 Update-Program and Firmware: https://www.effekta.com/download/firmwareupdate-for-us2000c-3000c/
 
-Here is a good example of somebody using the console port to do the firmware update
+Here is a good video example of somebody using the console port to do the firmware update
 [Pylontech US2000C auslesen und Firmware Update via RS232](https://www.youtube.com/watch?v=izZphGWnwn8)
 
 
@@ -146,7 +146,7 @@ which will look like this:
 **connect Pin4 (+5~+12V) with Pin5 (GND) for wake up
 Wake up signal must be ≥0.5Sec, current must be between 5~15mA.** 
 
-Here is a good example of somebody using the console port to do the firmware update, it provides information about the communication by Terminal.
+Here is a good video example of somebody using the console port to do the firmware update, it provides information about the communication by Terminal.
 [Pylontech US2000C auslesen und Firmware Update via RS232](https://www.youtube.com/watch?v=izZphGWnwn8)
 
 Here is somebody explaining (in German) how he remote controls the powering up of the battery:
