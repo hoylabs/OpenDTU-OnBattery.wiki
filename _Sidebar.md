@@ -6,7 +6,7 @@
 
 ## Advanced
 
-* [[Device Profiles|Device Profiles]]
+* [[Device Profiles - Pin Connections|Device Profiles]]
 * [[MQTT|MQTT]]
 * [[Web API|Web API]]
 * [[Debugging|Debugging]]
