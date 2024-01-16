@@ -21,7 +21,6 @@
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[Jikong JK BMS|Jikong JK BMS]]
 * [[HOYMILES|HOYMILES]]
-* [[Hardware Purchase Tipp|Hardware Purchase Tipp]]
 * [[Einschaltstrombegrenzung für Balkonkraftwerke - Inrush current limiter|Einschaltstrombegrenzung-für-Balkonkraftwerke-‐-Inrush-current-limiter]]
 
 
@@ -43,3 +42,4 @@
 * [[Home Assistant|Home-Assistant]]
 * [[XXL Balkonkraftwerk 1500 Watt und mehr! Worauf Ihr achten solltet!|XXL-Balkonkraftwerk-1500-Watt-und-mehr!-Worauf-Ihr-achten-solltet!]]
 * [[Compile your own Firmware with Visual Studio Code|Compile-your-own-Firmware-with-Visual-Studio-Code]]
+* [[Hardware Purchase Tipp|Hardware Purchase Tipp]]
