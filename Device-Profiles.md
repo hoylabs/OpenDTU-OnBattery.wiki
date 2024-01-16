@@ -161,6 +161,11 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 
 
 ## Example configuration with most options
+
+Be aware that some combinations are not possible (more Information below)
+
+VE.Direct cable connection (red/white cables) is shown as "Direct" cable, instead of "Crossover" cable (for more information look Wiki under [VE.Direct](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface) )
+
 ![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300upd](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/61aebe4e-2379-4a11-8315-250567a345cc)
 
 
