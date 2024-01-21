@@ -15,4 +15,6 @@ I post one below, only because it is one of the cheapest easily programmable sol
 ![Settings](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/2de3dc2f-78dc-4385-aca0-2e84e59e8e1f)
 
 
+This is just an example to give some ideas and help you with the search. There is a myriad of examples if you know the key words to search for. 
+
 
