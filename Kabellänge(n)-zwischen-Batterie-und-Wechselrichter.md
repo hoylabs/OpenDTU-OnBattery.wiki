@@ -8,7 +8,13 @@ oder
 oder
 * "Alle DC+ & DC- Kabel" sollen die gleiche Länge haben?
 
-SW-Niko was kind enough to write some explanations:
+SW-Niko hat ein paar Erklärungen für uns:
+
+Als erstes: Unterschiedliche Längen = unterschiedliche Verluste. 
+
+Daher ist es sinnvoll, dass alle DC- Kabel die gleiche Länge haben sollen. Genauso, sollen alle DC+ Kabel die gleiche Länge haben.
+
+Aber es gibt ein viel wichtiger Grund, warum die Kabel Länge bei DC- gleich sein soll:
 
 ###  Die gemeinsame interne Masse (DCminus) der Eingänge bei einem Hoymiles ist das Problem
 
@@ -24,4 +30,4 @@ In einem Fehlerfall (Untere Leitung hochohmig oder unterbrochen könnte der gesa
 
 Das wird die externe Leitung verkraften aber ob das auch die interne Verbindung schafft ist fraglich.
 
-Mehr oder weniger, das ist der Grund, warum eine galvanische Trennung fuer die Masse des VE.Direkt Kabels so wichtig ist [level shifter - optocoupler](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-Tipps#level-shifter---optocoupler)
+Mehr oder weniger, das ist der Grund, warum eine galvanische Trennung für die Masse des VE.Direkt Kabels so wichtig ist [level shifter - optocoupler](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-Tipps#level-shifter---optocoupler)
