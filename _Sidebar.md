@@ -44,3 +44,6 @@
 * [[Compile your own Firmware with Visual Studio Code|Compile-your-own-Firmware-with-Visual-Studio-Code]]
 * [[Hardware Purchase Tipp|Hardware Purchase Tipp]]
 * [[Fan speed controller ‐ add temperature sensing to any fan|Fan-speed-controller-How-to-add-temperature-sensing-to-any-fan]]
+* [[Cable length(s) between battery and inverter|Cable-length(s)-between-battery-and-inverter]]
+* [[Kabellänge(n) zwischen Batterie und Wechselrichter|Kabellänge(n)-zwischen-Batterie-und-Wechselrichter]]
+
