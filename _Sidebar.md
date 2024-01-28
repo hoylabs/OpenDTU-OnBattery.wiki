@@ -3,6 +3,7 @@
 * [[Home|Home]]
 * [[FAQ|FAQ]]
 * [[Builds & Examples|Builds & Examples]]
+* [[Upgrade from OpenDTU to OpenDTU-OnBattery|Upgrade-from-OpenDTU-to-OpenDTUonBattery]]
 
 ## Advanced
 
