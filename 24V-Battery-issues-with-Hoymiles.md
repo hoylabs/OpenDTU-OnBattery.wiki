@@ -1,0 +1,31 @@
+### The HOYMILES has poor performance at 24V ?????
+
+This is UNCLEAR. Below you will find some links discussing about the findings of forum members.
+
+There is a lot of confusing data delivered from the HOYMILES when using 24V Batteries:
+The higher the production (above 500Watt), the worst is the performance of the Hoymiles at 24V.
+You can only notice this by monitoring the Amperes the 24V battery delivers.
+
+A very lengthy (german) discussion about this is here: [Nach 6 Monaten Trial & Learnings - Meine 51,2V / 100Ah / HM-1500 onBattery Anlage](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/352)
+
+And here is another lengthy discussion with sursprising findings:
+[LifePO4 25,6V Leistungsanzeige (Watt) inkorrekt ](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/613)
+
+> [Joe6899](https://github.com/Joe6899) commented [3 days ago](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/613#issuecomment-1910235092)
+> I have also observed the same behavior for dual 300W inverter inputs on 600W inverter.
+
+> I believe the reason why the output power appears to be limited to 500W is due to the way the input DC current sensor is designed.
+Basically at an input current >~10A it reaches a saturation point. No matter ho much more current is drawn, the measured input current value stays the same.
+
+> The DC input current is measured using a LS shunt resistor. The shunt resistor has been set to provide maximum accuracy over the intended operating range. Intended operating range is 35V PV panel. So this means that when peak output power is delivered, the maximum DC input current will always be less than 10A. This is also true at low light conditions - low input PV voltage is seen at low power.
+
+> When using a 24V battery the peak output power results in DC input current more than 10A. The input DC current reading is no longer correct. But importantly the control loop on the output power stage still limits it to the max rated output power - 600W.
+> You really do achieve the max rated power even at 24V.
+> The problem now is that if you used the "measured" input current together with the actual output power, you would get the magical situation of a an efficiency level or more than 100%. To counter this, I believe the software guys at hoymiles have been a bit clever. They cannot know the actual input current for currents >10A. But to make the efficiency seem plausible, they have limited the declared output power with 10A current based on an efficiency of ~95.5%.
+
+> On the discussion on whether it is better to use 24V or 48V.
+24V clearly will cause measurement issues at max power, but I think it does have some reliability advantages.
+
+> The input electrolytic capacitors on the hoymiles inverters are rated to 65V. Electrolytic capacitor lifetime is strongly affected by voltage. Rule of thumb - half the voltage doubles the lifetime.
+> The next issue is the max transient input voltage. e.g assume inverter is running at max power and BMS/switch/ or relay is opened. In this instance inductive kick will result in far higher voltage. It is plausible to vastly exceed the 65V rating.
+So if 48V is used I would be careful not to disconnect the input voltage when under output load.
