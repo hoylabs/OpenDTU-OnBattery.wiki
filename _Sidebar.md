@@ -36,6 +36,7 @@
 * [[DC Voltage ‐ Load correction factor|DC Voltage ‐ Load correction factor]]
 * [[Battery|Battery]]
 * [[Battery-Tipps|Battery‐Tipps]]
+* [[24V Battery issues with Hoymiles|24V-Battery-issues-with-Hoymiles]]
 * [[AC Charger|AC Charger]]
 
 ## Other
