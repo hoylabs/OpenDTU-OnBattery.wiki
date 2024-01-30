@@ -8,7 +8,7 @@ or
 or
 * "All DC+ & DC- cables" should have the same length?
 
-SW-Niko was kind enough to write some explanations:
+SW-Niko and spcqike were kind enough to write some explanations:
 
 First of all, different length of cables = different losses. 
 
@@ -32,7 +32,9 @@ The external line can cope with this, but whether the internal connection can do
 
 This is not the first time that Ground (DC-) is so important: This is the reason why galvanic isolation for the earth of the VE.Direkt cable is so important [level shifter - optocoupler](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-Tipps#level-shifter---optocoupler)
 
-**Answer: Better have same length DC- cables** 👍 
+A quick check on a HMS-2000 showed that **all DC- lines are connected internally**. No problem with galvanically isolated power sources (= solar panels), but if all inputs are connected to one source (= battery).... Yes!!!!
+
+**Summary: Better have same length DC- cables** 👍 
 
 ### The length of DC+ (DCplus) cables is less cause for concern
 Most probably, differences in length of the DC+ cables is less of concern as the electronic limiter of the Hoymiles should offer enough protection
