@@ -1,6 +1,6 @@
 # MQTT Topics
 
-Only OpenDTU-OnBattery specific topics are documented here. Refer to [MQTT_Topics.md](https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/MQTT_Topics.md) for documentation of topics that are part of the upstream OpenDTU project and therefore are also part of OpenDTU-OnBattery.
+Only OpenDTU-OnBattery specific topics are documented here. Refer to [the upstream documentation](https://www.opendtu.solar/firmware/mqtt_topics/) for documentation of topics that are part of the upstream OpenDTU project and therefore are also part of OpenDTU-OnBattery.
 
 ## Victron MPPT topics
 
