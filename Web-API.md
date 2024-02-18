@@ -46,7 +46,7 @@ This list may be incomplete
 | Get      | no  | /api/batterylivedata/status |
 | Get      | no  | /api/battery/status |
 | Get      | no  | /api/powerlimiter/status |
-
+| Get+Post | yes | /api/powerlimiter/config |
 ## Examples of Use
 
 ### Important notes
