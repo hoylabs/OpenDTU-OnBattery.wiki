@@ -1,4 +1,4 @@
-Alle Hoymiles Eingänge sollten mit der Batterie angeschlossen sein und gleiche Kabellängen haben. Der Grund hierfür liegt in der gemeinsamen internen Masse (DCminus). Ganz grundsätzlich stellen unterschiedliche Kabellängen einen unterschiedlichen Widerstand für den Strom dar und Strom wird, entsprechend dem Ohmschen Gesetz, sich dann nicht gleichmäßig verteilen. Es gibt zwei verschiedene Gründe die Leitungslängen gleich zu halten:
+Alle Hoymiles Eingänge sollten mit der Batterie verbunden sein und gleiche Kabellängen haben. Der Grund hierfür liegt in der gemeinsamen internen Masse (DCminus). Ganz grundsätzlich stellen unterschiedliche Kabellängen einen unterschiedlichen Widerstand für den Strom dar und Strom wird, entsprechend dem Ohmschen Gesetz, sich dann nicht gleichmäßig verteilen. Es gibt zwei verschiedene Gründe die Leitungslängen gleich zu halten:
 
 ## Wechselrichter mit mehreren Eingängen pro MPPT 
 
