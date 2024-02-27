@@ -103,9 +103,8 @@ off in that case.
 When using the web application to change DPL settings, the DPL mode will be reset to *normal operation*.
 
 Three modes are implemented:
-* **0** - Normal operation: The Power Limiter works as configured through the
-  web application.
-* **1** - Fully disable: The inverter is shut down and afterwards the Power Limiter stops operating, as if it was disabled in the web application.
+* **0** - Normal operation: The Power Limiter works as configured through the web application.
+* **1** - Fully disable with inverter shut down: The inverter is shut down and afterwards the Power Limiter stops operating, as if it was disabled in the web application. Note that this means that the inverter can start producing power if the web application or an MQTT topic is used to control it.
 * **2** - Unconditional Solar Passthrough: The power limit is set such that all
   solar power (adjusted for efficiency) is fed into the home. This is done
   irrespective of grid consumption and without consuming energy from the
