@@ -17,7 +17,7 @@ Notice that buying the BMS with the CAN interface or the GPS feature might confl
 
 ## RS485-TTL (UART) Jack
 
-This is the pinout of the communication jack on a JK BMS (4 Pin, JST SH 1.25mm pitch):
+This is the pinout of the RS485-TTL (UART) communication jack on a JK BMS (4 Pin, JST SH 1.25mm pitch), which is labeled "GPS":
 
 ```
 ┌────  ─────  ────┐
@@ -33,7 +33,9 @@ This is the pinout of the communication jack on a JK BMS (4 Pin, JST SH 1.25mm p
 
 ![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/eded79fc-4191-4339-8303-6df605389e86)
 
-**NOTICE** that on the JK-B*A8S20P models (possibly others?) the connector is soldered on the PCB top side rather than the bottom side, so the pin-out above is to be read upside-down! Be cautious with the connector's orientation on your particular model!
+**NOTICE** that on the JK-B1A8S10P/B1A8S20P/B2A8S10P models (possibly others?) the connector is soldered on the PCB top side rather than the bottom side, so the pin-out above is to be read upside-down! Be cautious with the connector's orientation on your particular model!
+
+![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/3698f871-e538-48fe-a98c-87c64bea292c)
 
 ## Wiring
 
