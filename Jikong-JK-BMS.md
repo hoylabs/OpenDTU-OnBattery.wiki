@@ -31,11 +31,9 @@ This is the pinout of the communication jack on a JK BMS (4 Pin, JST SH 1.25mm p
    └────────────── GND
 ```
 
-This is the underside of a JK-B1A24S15PH and the respective port is connected with an RS485 converter (JK accessory):
+![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/eded79fc-4191-4339-8303-6df605389e86)
 
-![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/e49b469b-4384-48fb-99a1-646fb1219a59)
-
-The orientation of the pin-out above matches this style of JK BMS. **NOTICE** that on these black JK BMS this port is soldered on the PCB's bottom side. On other JK BMS, e.g., the ones with a bare aluminum chassis, the connector is soldered on the top side, so the pin-out is to be read upside-down!
+**NOTICE** that on the JK-B*A8S20P models (possibly others?) the connector is soldered on the PCB top side rather than the bottom side, so the pin-out above is to be read upside-down! Be cautious with the connector's orientation on your particular model!
 
 ## Wiring
 
