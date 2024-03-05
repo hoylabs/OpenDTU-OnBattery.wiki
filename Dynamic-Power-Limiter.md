@@ -31,3 +31,8 @@ In Short:
 
 ![OpenDTU-onBattery Dynamic Power Limiter EN -](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/89347ed5-a80d-40db-889a-cadc4224462a)
 
+
+
+And if (since) you are going to ask, "can Dynamic Power Limiter control more than one inverter?", have a look here:
+
+https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/FAQ#can-opendtu-onbattery-dynamic-power-limiter-control-more-than-one-inverter
