@@ -24,7 +24,9 @@ At 54.0V the overvoltage protection is triggered and at 44.5V the undervoltage p
 
 Deep discharging or overcharging can lead to cell imbalance and subsequent balancing (1-2A charging current) can take several days.
 
-To ensure that the battery system is optimally charged and discharged, a communication (RS485 or CAN) with the charger/inverter is recommended and the **charging voltage should not be set above 52.5V without communication**.
+To ensure that the battery system is optimally charged and discharged, a communication (RS485 or CAN) with the charger/inverter is recommended.
+
+The **charging voltage should not be set above 52.5V without RS485 or CAN communication**.
 
 
 ### Cell Voltage
