@@ -10,6 +10,16 @@ With two Pylontech batteries, you should not exceed 2 x 25A x 48V = 2400W with 9
 
 and so forth....
 
+### Usefull comments about Pylontech Batteries
+The maximum charge voltage of 53.5V (15 cells) and the maximum peak current of the system must not be exceeded. 
+
+At 54.0V the overvoltage protection is triggered and at 44.5V the undervoltage protection. 
+
+Deep discharging or overcharging can lead to cell imbalance and subsequent balancing (1-2A charging current) can take several days.
+
+To ensure that the battery system is optimally charged and discharged, a communication (RS485 or CAN) with the charger/inverter is recommended and the **charging voltage should not be set above 52.5V without communication**.
+
+
 ### Cell Voltage
 I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25V, 48V, 51V batteries and battery Lead vs LiFePo4 cells:
 
