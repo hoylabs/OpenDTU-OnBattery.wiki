@@ -12,7 +12,9 @@ With two Pylontech batteries, you should not exceed 2 x 25A x 48V = 2400W with 9
 and so forth....
 
 Accordingly,
+
 US3000C: Charge/Discharge Current: 37 A (recommend), 74 A max
+
 US5000C: Charge/Discharge Current: 50 A (recommend), 100 A max
 
 ### Usefull comments about Pylontech Batteries
