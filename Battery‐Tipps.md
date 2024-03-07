@@ -1,4 +1,15 @@
 
+### The maximum charge and discharge current is limited to 25A, but the Pylontech data sheet tells me the maximum is 100A
+The maximum current is limited to keep the battery healthy and reach the 10 year guarantee. 
+
+In off-grid, the inverter can draw more than the 25A limit to run the loads, **make sure you have sufficient batteries installed to keep the load per battery around this limit.**
+
+So, if you want to keep the 10year warranty of your Pylontech Battery, with one battery you should not exceed 25A x 48V = 1200W with 96% Efficiency = 1152W Limit of your inverter 😇
+
+With two Pylontech batteries, you should not exceed 2 x 25A x 48V = 2400W with 96% Efficiency = 2304W Limit of your inverter 😇
+
+and so forth....
+
 ### Cell Voltage
 I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25V, 48V, 51V batteries and battery Lead vs LiFePo4 cells:
 
