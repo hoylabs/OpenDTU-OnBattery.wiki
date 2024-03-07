@@ -67,7 +67,7 @@ People often ask whether they need separate Victron MPPTs when they have Solar P
 
 In summary: You could but, you do not need to!
 
-A quick and poor explanation: 
+A quick (and dirty) explanation: 
 * Victron MPPTs expect the Solar Panels to have the same Voltage
 * Solar Panels have the same Voltage quickly, even if they hardly produce any power (Amps)
 * Having East & West Panels together, both sides will very quickly achieve the same Voltage, one side will be delivering power (high Amps) whereas the other will have low power (low Amps)
