@@ -13,7 +13,7 @@ and so forth....
 
 Accordingly,
 US3000C: Charge/Discharge Current: 37 A (recommend), 74 A max
-US5000C: 
+US5000C: Charge/Discharge Current: 50 A (recommend), 100 A max
 
 ### Usefull comments about Pylontech Batteries
 The maximum charge voltage of 53.5V (15 cells) and the maximum peak current of the system must not be exceeded. 
