@@ -2,6 +2,7 @@
 ### The maximum charge and discharge current is limited to 25A, but the Pylontech data sheet tells me the maximum is 100A
 The maximum current is limited to keep the battery healthy and reach the 10 year guarantee. 
 
+**US2000C: **Charge/Discharge Current: 25 A (recommend), 50 A max
 In off-grid, the inverter can draw more than the 25A limit to run the loads, **make sure you have sufficient batteries installed to keep the load per battery around this limit.**
 
 So, if you want to keep the 10year warranty of your Pylontech Battery, with one battery you should not exceed 25A x 48V = 1200W with 96% Efficiency = 1152W Limit of your inverter 😇
@@ -9,6 +10,10 @@ So, if you want to keep the 10year warranty of your Pylontech Battery, with one 
 With two Pylontech batteries, you should not exceed 2 x 25A x 48V = 2400W with 96% Efficiency = 2304W Limit of your inverter 😇
 
 and so forth....
+
+Accordingly,
+US3000C: Charge/Discharge Current: 37 A (recommend), 74 A max
+US5000C: 
 
 ### Usefull comments about Pylontech Batteries
 The maximum charge voltage of 53.5V (15 cells) and the maximum peak current of the system must not be exceeded. 
