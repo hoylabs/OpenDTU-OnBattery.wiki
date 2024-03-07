@@ -159,3 +159,7 @@ Here is somebody explaining (in German) how he remote controls the powering up o
 Just in case it is of use for somebody.
 
 -----------------
+
+Have also a look there:
+https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps
+
