@@ -62,3 +62,30 @@ You can change the parameters yourself using the link to the above example:
 [Simulation Example](https://mppt.victronenergy.com#djU7U0NDMDIwMDM1MDAwO2V5SnplWE4wWlcwaU9qUTRMQ0ppWVhSMFpYSjVJam8xTkgwPTtleUpzWVhRaU9qVXdMamN6TnpRekxDSnNibWNpT2pjdU1EazRNakEyT0N3aWJtRnRaU0k2SWtKdmJtNHNJRWRsY20xaGJua2lmUT09O2V5Sm1aV0YwZFhKbGN5STZXMTBzSW5SbGNtMXBibUZzSWpwMGNuVmxMQ0poYkd4dmQwOTJaWEp6YVhwbFpDSTZkSEoxWlgwPTtXM3NpYlc5a2RXeGxJanA3SW5SNWNHVWlPaUpqZFhOMGIyMGlMQ0poY25ScFkyeGxUblZ0WW1WeUlqcHVkV3hzTENKcFRYQndJam94TVM0NE5Dd2lhVlJsYlhCRGIyVm1aaUk2TUM0d05EZ3NJbWx6WXlJNk1USXVOREVzSW0xaGJuVm1ZV04wZFhKbGNpSTZJaUlzSW5CdmQyVnlJam8wTVRBc0luWk5jSEFpT2pNMExqWXNJblpVWlcxd1EyOWxabVlpT2kwd0xqSTNMQ0oyYjJNaU9qUXhMallzSW1sa0lqcHVkV3hzZlN3aVkzVnpkRzl0VFc5a2RXeGxJanB1ZFd4c0xDSnpaWEpwWlhNaU9qTXNJbkJoY21Gc2JHVnNJam95TENKaVlYUjBaWEo1Um14dllYUldiMngwWVdkbElqbzFOQ3dpYldsdVZHVnRjR1Z5WVhSMWNtVWlPaTB5TUN3aWJXRjRWR1Z0Y0dWeVlYUjFjbVVpT2pZMUxDSjJiMngwWVdkbElqb3lOQ3dpWTJGaWJHVk1aVzVuZEdnaU9qRTFMQ0pqWVdKc1pVTnliM056VTJWamRHbHZiaUk2Tm4xZA==)
 
 
+## East- /West- Panels with one Victron
+People often ask whether they need separate Victron MPPTs when they have Solar Panels at different orientations.
+
+In summary: You could but, you do not need to!
+
+A quick and poor explanation: 
+* Victron MPPTs expect the Solar Panels to have the same Voltage
+* Solar Panels have the same Voltage quickly, even if they hardly produce any power (Amps)
+* Having East & West Panels together, both sides will very quickly achieve the same Voltage, one side will be delivering power (high Amps) whereas the other will have low power (low Amps)
+* The Victron does not care (since the Voltage is the same on all panels) and will take the power from the panels that can deliver
+* There will be ineficiencies early morning/late evening when the one side Panels will have so little sun that they can not even deliver sufficient Voltage
+* Despite the small inneficiencies, the savings on the extra Victron (and fuses etc etc) make such setups a good decision
+* Side Effect, it keeps the total Voltage lower than if having the Panels connected to separate Victrons (see Voltage and Power on the right side of picture below, parallel connection)
+
+![Placing DIFFERENT PV modules in Series or Parallel](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/9e6a9059-0514-48d7-9f87-58f55b9bb6ce)
+
+For more Information:
+
+[#249](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/249#discussioncomment-6100464)
+
+see also here:
+https://www.ikz.de/detail/news/detail/deutliche-kostenreduzierung-bei-minimalen-ertragsverlusten-ostwest-ausgerichtete-pv-anlagen-mit-n/
+> No disadvantages
+The tests on the two PV systems have shown that mismatching losses occur in an east/west aligned PV system with a common inverter for the east and west generators. As expected, however, these losses are very low and are partially compensated for by the fact that the common inverter usually operates in a higher efficiency range. The minimal yield losses are offset by significant cost reductions in other areas: Firstly, the number of inverters can be reduced, and secondly, the nominal output of the common inverter can be reduced by up to 35% - depending on the angle of inclination of the installed solar modules. In addition, the installation costs can also be minimized.
+
+
+
