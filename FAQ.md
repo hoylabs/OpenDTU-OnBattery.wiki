@@ -39,3 +39,12 @@ Ich habe allerdings bei mir jeweils eine DTU auf L1 und L2, (diese 2 Phasen mach
 
 
 ***
+## Can OpenDTU-onBattery handle the information of multiple Victron MPPTs?
+and 
+## Do I need separate Victron MPPTs if I place my Solar Panels in different directions?
+No. And you do not need (to have separate Victron MPPTs for each direction).
+
+For more information:
+https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-battery-charger#east--west--panels-with-only-one-victron
+
+***
