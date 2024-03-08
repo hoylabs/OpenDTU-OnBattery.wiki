@@ -24,6 +24,9 @@ Let's do first some basics. You can connect solar panels between them either
 
 When this happens, each series of panels is called "a string"
 
+Also, mixing different Panels is possible (causes power losses)
+![Placing DIFFERENT PV modules in Series or Parallel](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/9e6a9059-0514-48d7-9f87-58f55b9bb6ce)
+
 Important rule #1
 
 ![Learning](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a5e7a8c8-ab2c-4b4e-a851-76d785fac337)
@@ -74,9 +77,6 @@ A quick (and dirty) explanation:
 * The Victron does not care (since the Voltage is the same on all panels) and will take the power from the panels that can deliver
 * There will be ineficiencies early morning/late evening when the one side Panels will have so little sun that they can not even deliver sufficient Voltage
 * Despite the small inneficiencies, the savings on the extra Victron (and fuses etc etc) make such setups a good decision
-* Side Effect, it keeps the total Voltage lower than if having the Panels connected to separate Victrons (see Voltage and Power on the right side of picture below, parallel connection)
-
-![Placing DIFFERENT PV modules in Series or Parallel](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/9e6a9059-0514-48d7-9f87-58f55b9bb6ce)
 
 For more Information:
 
