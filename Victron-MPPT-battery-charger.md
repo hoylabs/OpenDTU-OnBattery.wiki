@@ -53,8 +53,13 @@ As one Forum member writes:
 > Kann ich so bestätigen. Bei mir wären die beiden strings identisch mit identischen Modulen.
 In meinen Influxdaten gehen die quasi exakt zeitgleich an und aus und tagsüber sind die Spannungen wirklich nur minimalst auseinander für wenige Minuten. Das rechtfertigt nie und nimmer einen zweiten Laderegler und die ganze Absicherung 2x finanziell, die paar % spielt man nie wieder rein.
 
-The graph from the above member shows, the Voltage difference between Osten and Westen is minimal, during the sun's full circle across the horizon
-![VoltageEast-West04 Good Example](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/661c4dca-d069-4abe-9b1a-46d9c1ba1711)
+The graph from the above member shows, the Voltage difference between Osten and Westen is minimal, during the sun's full circle across the horizon. You will need to zoom-in and look closely in order to see a difference:
+![Voltage East West newer](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e95f4caa-b91e-475c-abf1-8b523977009a)
+
+The picture below shows six solar panels of a test installation, spread in different positions and orientations.
+The upper row is currently under the sun, while the lower row in completely in the shade.
+You will notice that all panels have approx. the same Voltage, although the lower row is not producing ( < 1 Amperes)
+![All Panels](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/52a42f15-bbe8-4afb-8166-7af260261c26)
 
 
 For more Information:
