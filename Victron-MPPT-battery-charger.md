@@ -65,10 +65,10 @@ You can change the parameters yourself using the link to the above example:
 [Simulation Example](https://mppt.victronenergy.com#djU7U0NDMDIwMDM1MDAwO2V5SnplWE4wWlcwaU9qUTRMQ0ppWVhSMFpYSjVJam8xTkgwPTtleUpzWVhRaU9qVXdMamN6TnpRekxDSnNibWNpT2pjdU1EazRNakEyT0N3aWJtRnRaU0k2SWtKdmJtNHNJRWRsY20xaGJua2lmUT09O2V5Sm1aV0YwZFhKbGN5STZXMTBzSW5SbGNtMXBibUZzSWpwMGNuVmxMQ0poYkd4dmQwOTJaWEp6YVhwbFpDSTZkSEoxWlgwPTtXM3NpYlc5a2RXeGxJanA3SW5SNWNHVWlPaUpqZFhOMGIyMGlMQ0poY25ScFkyeGxUblZ0WW1WeUlqcHVkV3hzTENKcFRYQndJam94TVM0NE5Dd2lhVlJsYlhCRGIyVm1aaUk2TUM0d05EZ3NJbWx6WXlJNk1USXVOREVzSW0xaGJuVm1ZV04wZFhKbGNpSTZJaUlzSW5CdmQyVnlJam8wTVRBc0luWk5jSEFpT2pNMExqWXNJblpVWlcxd1EyOWxabVlpT2kwd0xqSTNMQ0oyYjJNaU9qUXhMallzSW1sa0lqcHVkV3hzZlN3aVkzVnpkRzl0VFc5a2RXeGxJanB1ZFd4c0xDSnpaWEpwWlhNaU9qTXNJbkJoY21Gc2JHVnNJam95TENKaVlYUjBaWEo1Um14dllYUldiMngwWVdkbElqbzFOQ3dpYldsdVZHVnRjR1Z5WVhSMWNtVWlPaTB5TUN3aWJXRjRWR1Z0Y0dWeVlYUjFjbVVpT2pZMUxDSjJiMngwWVdkbElqb3lOQ3dpWTJGaWJHVk1aVzVuZEdnaU9qRTFMQ0pqWVdKc1pVTnliM056VTJWamRHbHZiaUk2Tm4xZA==)
 
 
-## East- /West- Panels with one Victron
-People often ask whether they need separate Victron MPPTs when they have Solar Panels at different orientations.
+## East- /West- Panels with only one Victron
+People often ask whether they need separate Victron MPPTs if they install Solar Panels at different orientations.
 
-In summary: You could but, you do not need to!
+In summary: You could but, **you do not need to!**
 
 A quick (and dirty) explanation: 
 * Victron MPPTs expect the Solar Panels to have the same Voltage
@@ -77,6 +77,11 @@ A quick (and dirty) explanation:
 * The Victron does not care (since the Voltage is the same on all panels) and will take the power from the panels that can deliver
 * There will be ineficiencies early morning/late evening when the one side Panels will have so little sun that they can not even deliver sufficient Voltage
 * Despite the small inneficiencies, the savings on the extra Victron (and fuses etc etc) make such setups a good decision
+
+As one Forum member writes:
+> Kann ich so bestätigen. Bei mir wären die beiden strings identisch mit identischen Modulen.
+In meinen Influxdaten gehen die quasi exakt zeitgleich an und aus und tagsüber sind die Spannungen wirklich nur minimalst auseinander für wenige Minuten. Das rechtfertigt nie und nimmer einen zweiten Laderegler und die ganze Absicherung 2x finanziell, die paar % spielt man nie wieder rein.
+
 
 For more Information:
 
