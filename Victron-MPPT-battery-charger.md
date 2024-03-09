@@ -62,7 +62,8 @@ You will notice that all panels have approx. the same Voltage, although the lowe
 ![All Panels](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/52a42f15-bbe8-4afb-8166-7af260261c26)
 
 Another example: Two panels connected to the same MPPT. One almost fully in the shade, the other full under the sun. **Both have the same Voltage**, although the shaded panel does not deliver any energy (0,61A)
-![TwoPanelsShadingGarten](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/469ff49e-37c5-4789-87c6-babd171a85ef)
+![TwoPanelsShadingGarten](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fd13c3ea-1ae2-4a3f-97f4-719a001c562e)
+
 
 
 For more Information:
