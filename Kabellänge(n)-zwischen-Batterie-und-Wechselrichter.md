@@ -11,6 +11,6 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/HOYMILES
 
 Konkret bedeutet dies dass **alle DC- Kabel die gleiche Länge haben sollen**. 
 
-Genauso,** sollen alle DC+ Kabel die gleiche Länge haben** wobei hier unklarer ist ob das einen Einfluss hat.
+Genauso, **sollen alle DC+ Kabel die gleiche Länge haben** wobei hier unklarer ist ob das einen Einfluss hat.
 
 Auch zu empfehlen, man sollte für die Masseleitungen (DC-) zwischen Batterie und Inverter keine einzelnen Sicherungen oder Trennschalter verbauen. Also wenn .... dann erst alle Leitungen zusammenführen und dann eine Sicherung und/oder Trennschalter.
