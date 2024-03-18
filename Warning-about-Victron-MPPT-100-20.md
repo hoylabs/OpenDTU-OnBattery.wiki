@@ -1,5 +1,8 @@
 ### **Warning about Victron MPPT 100/20 Strange Behaviour with variable cloudiness**
 
+`**UPDATE 18 March 2024: There is a Firmware update for Victron MPPT 100/20 We will keep you posted on whether this solved the problem.**`
+
+
 Many users with Victron 100/20 report that [strange behaviour Victron 100/20 with variable cloudiness](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/513#discussioncomment-7366510)
 > It seems to be a well-known phenomenon that the Victron 100/20s go down once every 10 minutes and the voltage drops (The behavior every 10 min is normal - that is the MPPT looking for the new maximum power point).
 > If this happens at a moment when the cloud cover is changing rapidly (April weather), the Victron hangs at 3-4W charging power.
