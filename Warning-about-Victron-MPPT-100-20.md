@@ -1,6 +1,6 @@
 ### **Warning about Victron MPPT 100/20 Strange Behaviour with variable cloudiness**
 
-`**UPDATE 18 March 2024: There is a Firmware update for Victron MPPT 100/20 We will keep you posted on whether this solved the problem.**`
+`**UPDATE 18 March 2024: There is a Firmware update for Victron MPPT 100/20 We will keep you posted on whether this solved the problem (a great man thanks to all forum members that contributed to the identification, reporting and resolution!)**`
 
 
 Many users with Victron 100/20 report that [strange behaviour Victron 100/20 with variable cloudiness](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/513#discussioncomment-7366510)
