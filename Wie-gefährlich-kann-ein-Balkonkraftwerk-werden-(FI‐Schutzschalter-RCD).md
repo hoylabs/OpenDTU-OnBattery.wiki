@@ -1,6 +1,6 @@
 Man hört nicht auf, die Straße zu überqueren, weil man befürchtet, von einem Auto angefahren zu werden. 
 Man ist sich einfach bewusst, dass ein Risiko besteht.
-Mit der gleichen Denkweise solltet ihr euch bewusst sein, dass ein gewisses Risiko bei der Nutzung der Balkonkraftwerke besteht (und wie man es minimieren kann).
+Mit der gleichen Denkweise solltet ihr euch bewusst sein, dass ein gewisses Risiko bei der Nutzung der Balkonkraftwerke besteht (und wie man dieses Risiko minimieren kann).
 
 Kann ein Balkonkraftwerk zu einer Gefahr werden? 
 Was ist dran an den Warnungen vor der Außerkraftsetzung des FI-Schutzschalters (RCD)? 
