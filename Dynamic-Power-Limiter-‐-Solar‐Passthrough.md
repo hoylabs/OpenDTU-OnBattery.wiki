@@ -1,21 +1,14 @@
-The dynamic power limiter is responsible for automatic inverter power limit adjustment. 
-It will take the power meter (i.e. currently consumed power), the solar power, and the battery charge state into account.
-The inverter is steered such that the currently consumed power (as provided by the power meter) is compensated for as good as possible.
+# Introduction
 
 Solar-Passthrough is a feature that, if activated, ensures that any available solar power is first used to cover the needs of the household. Only surplus solar power will charge the battery.
 
-## Definitions
+See [definitions in parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter#definitions) to understand the battery charge and discharge cycle.
 
-* Battery _charge_ cycle: A battery charge cycle is started when the battery SoC or voltage falls below the respective stop threshold. The charge cycle completes when the battery SoC or voltage reaches the respective start threshold.
-* Battery _discharge_ cycle: The battery is or was charged to or beyond the start threshold. The discharge cycle ends when the battery SoC or voltage reaches the respective stop threshold.
-
-Note: After a reboot the battery is assumed to be in a charge cycle unless the SoC or voltage is found to be above the respective start threshold.
-
-## Solar-Passthrough is off
+# Solar-Passthrough off
 
 The inverter is disabled during a battery charge cycle. All solar power will charge the battery. The inverter is enabled during a battery discharge cycle. The inverter will use as much power as is needed to compensate the household consumption. Depending on the current consumption and the available solar power, the battery is drained.
 
-## Solar-Passthrough is on
+# Solar-Passthrough on
 
 As without Solar-Passthrough, in general the inverter is disabled during a battery charge cycle and it is enabled during a battery discharge cycle.
 
@@ -23,7 +16,7 @@ In addition, the available solar power will be used to compensate for the curren
 
 In this case, the inverter power limit is constrained to the solar power output, so that discharging the battery is avoided. Since the inverter is still also constrained to the power meter value, surplus solar energy will charge the battery.
 
-### Using the battery at night
+## Using the battery at night
 
 You can enable the switch "Use battery at night even if only partially charged". Enabling this means the battery switches to a discharge cycle at night even if the charge cycle did not complete.
 
@@ -53,9 +46,8 @@ Define the voltage of the battery at which to start and stop Full Solar-Passthro
 
 In order to prevent feeding into the grid when your battery is full, Full Solar-Passthrough needs to be disabled. Perform the following:
 
-* If you have a battery interface configured, set the Full Solar-Passthrough SoC threshold (Battery SoC - Start threshold for full solar passthrough) to **0 %**. The DPL will then ignore this setting to determine whether to start Full Solar-Passthrough.
-* Set the Full Solar-Passthrough start voltage threshold (DC Voltage - Start threshold for full solar passthrough) to **0 V**.
-* Set the Full Solar-Passthrough stop voltage threshold (DC Voltage - Stop threshold for full solar passthrough) to a value your system will never reach, e.g., **100V**.
+* If you have a battery interface configured, set the Full Solar-Passthrough Start SoC threshold to 0 (zero). The DPL will then ignore this setting to determine whether to start Full Solar-Passthrough.
+* Set both the Full Solar-Passthrough Start **and** Stop voltage thresholds to a value your system will never reach, e.g., 60V.
 
 These settings make sure that Full Solar-Passthrough is effectively never activated (and is disabled in case it is currently active while you are adjusting these settings to disable it).
 
