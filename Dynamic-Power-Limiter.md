@@ -2,18 +2,26 @@
 * [without Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%28Nulleinspeisung%29-%E2%80%93-OHNE-BATTERIE) 
 * [with Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%28Nulleinspeisung%29-%E2%80%93-MIT-BATTERIE)
 
-## (Full) Solar Passthrough
-See [separate Wiki page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough).
-
 ## Settings
 
-* The inverter ID configures the inverter that is controlled by the power limiter. The power limiter can only control a single inverter at this point in time.
-* Channel ID is the inverter input channel ID that is used for battery voltage readings.
-* Target power consumption specifies the power to be either consumed from the grid (when set to a positive value) or fed back into the grid (when set to a negative value).
-* The hysteresis value helps optimize communication with the inverter by skipping unnecessary power limit updates. An update is only sent if the absolute difference between the newly computed power limit and the previously set limit matches or exceeds the hysteresis value. This approach can conserve both airtime and CPU resources.
-* Power limits control the min / max limits of the inverter. IMPORTANT regarding Minimum Limit: Das untere Leistungslimit von zum Beispiel 300W bedeutet, dass der Wechselrichter **erst ab einer angefragten Leistung** von 300W gestartet wird.
+* Target grid consumption specifies the power to be either consumed from the grid (when set to a positive value) or to be fed back into the grid (when set to a negative value). The DPL steers the inverter such that this value is achieved at the power meter.
+* The hysteresis value helps optimize communication with the inverter by skipping unnecessary power limit updates. An update is only sent if the absolute difference between the newly computed power limit and the limit reported by the inverter matches or exceeds the hysteresis value. This approach can conserve both airtime and CPU resources.
+* The target inverter is the one that will be controlled by the power limiter. The power limiter can only control a single inverter at this point in time.
+* The lower power limit value is setup prior to shutting down the inverter for any reason. If the calculated target limit value is less than the lower power limit, the inverter will also be shut down, **unless** the inverter is setup by the respective switch to be connected to solar panels (rather than a battery).
+* The upper power limit constrains the limit value which may be setup at the inverter. However, a higher limit may be setup if your inverter 
 * Inverter is behind power meter: Select this if your inverter power is measured by the power meter. This is typically the case.
-* Battery start and stop threshold can be configured using voltage and / or state of charge values. Stage of charge values are reported by a compatible battery interface, (Pylontech battery, JK BMS, Victron SmartShunt).
+* Battery start and stop thresholds can be configured using voltage and / or State of Charge (SoC) values. SoC values are reported by a compatible battery interface, (Pylontech battery, JK BMS, Victron SmartShunt, MQTT). SoC values are always preferred, if available, and voltage thresholds are used as a fallback.
+
+### (Full) Solar Passthrough
+See [separate Wiki page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough).
+
+## Voltage Measurements
+
+The DPL will measure the battery voltage at different locations in the system, if possible. It will use the following measurement sources in the order presented:
+
+1. BMS
+2. Victron charge controller battery output
+3. Inverter input
 
 ## HomeAssistant Toggle Switch
 
