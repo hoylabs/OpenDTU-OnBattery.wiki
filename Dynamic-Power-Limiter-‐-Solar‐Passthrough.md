@@ -53,8 +53,9 @@ Define the voltage of the battery at which to start and stop Full Solar-Passthro
 
 In order to prevent feeding into the grid when your battery is full, Full Solar-Passthrough needs to be disabled. Perform the following:
 
-* If you have a battery interface configured, set the Full Solar-Passthrough SoC threshold to 0 (zero). The DPL will then ignore this setting to determine whether to start Full Solar-Passthrough.
-* Set both the Full Solar-Passthrough start **and** stop voltage thresholds to a value your system will never reach, e.g., 60V.
+* If you have a battery interface configured, set the Full Solar-Passthrough SoC threshold (Battery SoC - Start threshold for full solar passthrough) to **0 %**. The DPL will then ignore this setting to determine whether to start Full Solar-Passthrough.
+* Set the Full Solar-Passthrough start voltage threshold (DC Voltage - Start threshold for full solar passthrough) to **0 V**.
+* Set the Full Solar-Passthrough stop voltage threshold (DC Voltage - Stop threshold for full solar passthrough) to a value your system will never reach, e.g., **100V**.
 
 These settings make sure that Full Solar-Passthrough is effectively never activated (and is disabled in case it is currently active while you are adjusting these settings to disable it).
 
