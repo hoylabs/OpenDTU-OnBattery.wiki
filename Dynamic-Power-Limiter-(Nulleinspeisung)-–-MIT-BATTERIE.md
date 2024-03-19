@@ -3,7 +3,7 @@
 Als erstes, aktivieren Sie den Dynamic Power Limiter, und Solar Pass-through.
 
 **Strategie zur Batterieentleerung:** Leeren, wenn voll
-(mehr über Strategie zur Batterieentleerung finden Sie unter [Dynamic Power Limiter ‐ Solar Passthrough](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar-Passthrough))
+(mehr über Strategie zur Batterieentleerung finden Sie unter [Dynamic Power Limiter ‐ Solar Passthrough](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough))
 
 **Wechselrichter ID:** Der Wechselrichter an dem die Batterie hängt. Haben Sie nur einen Wechselrichter, dann hat dieser die ID 00.
 
