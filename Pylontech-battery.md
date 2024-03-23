@@ -159,6 +159,11 @@ Here is somebody explaining (in German) how he remote controls the powering up o
 Just in case it is of use for somebody.
 
 -----------------
+Here is some information about the voltage of the Pylontech US series
+
+![00 Spannungen der Pylontech US-Serie](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e578f86f-eab7-4483-941e-0caf3913754f)
+
+-----------------
 
 Have also a look there:
 https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps
