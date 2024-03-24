@@ -1,3 +1,11 @@
+**IMPORTANT NOTICE:** As of the new Firmware Version 2024.03.23, OpenDTUonBattery can control **two** Victron MPPTs
+
+Each Victron MPPT has to be connected by its own VE.Direct cable (more details below).
+
+You need to define TX,RX Pinout for each of the cables separately:
+
+Analogue to **victron.rx** and **victron.tx** for the first, add **victron.rx2** and **victron.tx2** for the the second MPPT
+
 # Interface Use
 
 OpenDTU-OnBattery supports reading and interpreting unsolicited status messages sent by VE.Direct-compatible devices. This currently includes Victron MPPT charge controllers and Victron SmartShunts. These devices send data in fixed intervals (1s for MPPT charge controllers with recent firmware) using a 5V or 3.3V serial UART.
