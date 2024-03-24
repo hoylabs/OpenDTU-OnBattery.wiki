@@ -55,16 +55,14 @@ Es gibt zwei Möglichkeiten, eine Logdatei zu erstellen:
 2.	Einfacher Weg: Loggen Sie sich in Ihr OpenDTYonBattery ein, aktivieren Sie "Ausführliche Protokollierung" und kopieren Sie die Ergebnisse der Konsole.
 
 Wir beginnen mit dem einfachen Weg:
-### Logdatei mit Hilfe der Konsole erstellen
+### Logdatei mit Hilfe der Web-Konsole erstellen
 
-Melden Sie sich bei Ihrer OpenDTYonBattery an
-- Gehen Sie zu dem Bereich, mit dem Sie Probleme haben, in diesem Beispiel "Dynamischer Leistungsbegrenzer"
-- Der Bereich sollte "Aktiviert" sein
-- Stellen Sie sicher, dass "Ausführliche Protokollierung" nicht aktiviert ist
-- Speichern Sie die Änderung der Einstellungen (Wichtig!)
+- Melden Sie sich bei Ihrer OpenDTU-onBattery Web-Oberfläche an
+- Navigieren Sie zur Einstellungsseite der Funktion, mit der Sie Probleme haben, in diesem Beispiel "Einstellungen" => "Dynamic Power Limiter"
+- Aktivieren Sie "Ausführliche Protokollierung" und speichern Sie die Änderung der Einstellungen durch Klick auf den Button unterhalb des Formulars
+- **De**aktivieren Sie die "Ausführliche Protokollierung" unter "Einstellungen" => "DTU" (Ausnahme: Sie sind sich sicher, dass Ihr Problem mit der Kommunikation zwischen OpenDTU-OnBattery und dem Inverter zusammenhängt) und speichern Sie die Änderung der Einstellungen durch Klick auf den Button unterhalb des Formulars
  
-![DPL 01 - AufuhrProtoklDeaktivieren](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/05309017-af0f-4e63-b0fa-fa38e1ac7618)
-
+![DPL 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/7ba1cd1f-48c0-4c3f-8194-5d1023aa0081)
 
 Gehen Sie nun auf die Info =>Konsole
  
