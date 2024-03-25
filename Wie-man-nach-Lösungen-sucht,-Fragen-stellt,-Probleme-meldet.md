@@ -107,14 +107,12 @@ https://www.putty.org/
 
 ![PuTTY02](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fd09ab22-50ca-4f3f-96f4-e62fa0faa9c0)
 
-6. Starten Sie PuTTY und Sie werden sehen, dass sich ein neues Fenster mit einer Vielzahl von Informationen öffnet
+6. Starten Sie PuTTY und Sie werden sehen, dass sich ein neues Fenster mit einer Vielzahl von Informationen öffnet (siehe Bild unten). Sie koennen den ESP32 sogar Neu-Starten, drücken Sie einfach die EN-Taste auf der Platine des ESP32.
 
 ![PuTTY03](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8656a751-d558-4cf1-80a3-060ae8b935e6)
 
-Um Ihr OpenDTUonBattery neu zu starten, drücken Sie einfach die EN-Taste auf dem ESP32.
-
 7. Nach einigen Minuten schließen Sie PuTTY.
 
-8. Die Logdatei (in diesem Fall putty.log) ist nun bereit, auf **pastebin.org** hochgeladen zu werden. Wie das gemacht wird, haben wir bereits unter #4.2 beschrieben.
+8. Die Logdatei (in diesem Fall putty.log) ist nun bereit, auf **pastebin.org** hochgeladen zu werden. Wie das gemacht wird, haben wir bereits unter #4.1 beschrieben.
 
 
