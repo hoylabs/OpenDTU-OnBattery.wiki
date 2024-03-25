@@ -55,7 +55,7 @@ Es gibt zwei Möglichkeiten, eine Logdatei zu erstellen:
 2.	Einfacher Weg: Loggen Sie sich in Ihr OpenDTYonBattery ein, aktivieren Sie "Ausführliche Protokollierung" und kopieren Sie die Ergebnisse der Konsole.
 
 Wir beginnen mit dem einfachen Weg:
-### Logdatei mit Hilfe der Web-Konsole erstellen
+### #4.1 Logdatei mit Hilfe der Web-Konsole erstellen
 
 - Melden Sie sich bei Ihrer OpenDTU-onBattery Web-Oberfläche an
 - Navigieren Sie zur Einstellungsseite der Funktion, mit der Sie Probleme haben, in diesem Beispiel "Einstellungen" => "Dynamic Power Limiter"
@@ -91,7 +91,7 @@ Wenn alles geklappt hat, sehen Sie eine Bestätigung, dass Ihr Protokoll veröff
 Kopieren Sie den Link (in diesem Fall https://pastebin.com/K5n8dG7K ) an einen sicheren Ort. 
 Jetzt können Sie zurück zu Github gehen, Ihre Frage/Ihr Problem posten UND vergessen Sie nicht, auch den Link zu Ihrer Logdatei anzugeben.
 
-### Logdatei während des Bootvorgangs erstellen 
+### #4.2 Logdatei während des Bootvorgangs erstellen 
 Manchmal reicht das Logfile von OpenDTUonBattery nicht aus. Das Problem, das Sie zu lösen versuchen, kann auf einer tieferen Ebene verborgen sein.
 
 Glücklicherweise haben Sie eine weitere Möglichkeit: Nutzen Sie die Fähigkeit des ESP32, eine Logdatei während des Bootvorgangs zu erstellen:
