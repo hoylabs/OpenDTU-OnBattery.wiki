@@ -104,12 +104,15 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers
 https://www.putty.org/
 4. Schließen Sie Ihre OpenDTU mit dem USB-Kabel an und notieren Sie sich den COM-Port, an den sie angeschlossen ist.
 5. Starten Sie PuTTY und wählen Sie Serielle Kommunikation, geben Sie die COM-Port-Nummer und 115200 als Geschwindigkeit ein
+
 ![PuTTY01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/41dc2538-ad56-4df9-abb4-99aebad928c9)
 
 6. Gehen Sie zu Logging und wählen Sie Printable output, geben Sie einen Dateinamen für Ihre Log-Datei an (in diesem Fall putty.log) und wählen Sie automatic overwrite.
+
 ![PuTTY02](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fd09ab22-50ca-4f3f-96f4-e62fa0faa9c0)
 
 7. Starten Sie PuTTY und Sie werden sehen, dass sich ein neues Fenster mit einer Vielzahl von Informationen öffnet
+
 ![PuTTY03](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8656a751-d558-4cf1-80a3-060ae8b935e6)
 
 Um Ihr OpenDTUonBattery neu zu starten, drücken Sie einfach die EN-Taste auf dem ESP32.
