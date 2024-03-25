@@ -92,5 +92,27 @@ Kopieren Sie den Link (in diesem Fall https://pastebin.com/K5n8dG7K ) an einen s
 Jetzt können Sie zurück zu Github gehen, Ihre Frage/Ihr Problem posten UND vergessen Sie nicht, auch den Link zu Ihrer Logdatei anzugeben.
 
 ### Logdatei während des Bootvorgangs erstellen 
-(folgt...)
+Manchmal reicht das Logfile von OpenDTUonBattery nicht aus. Das Problem, das Sie zu lösen versuchen, kann auf einer tieferen Ebene verborgen sein.
+
+Glücklicherweise haben Sie eine weitere Möglichkeit: Nutzen Sie die Fähigkeit des ESP32, eine Logdatei während des Bootvorgangs zu erstellen:
+1. Schließen Sie Ihre OpenDTUonBattery an und versorgen Sie sie mit Strom, indem Sie das USB-Kabel an Ihren PC anschließen
+2. Sie müssen die USB to Serial Treiber auf Ihrem PC installiert haben
+(die Sie wahrscheinlich schon haben, wenn Sie Ihren ESP32 über Ihren PC geflasht haben)
+CP210x Universeller Windows-Treiber
+https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers
+3. Sie müssen PUTTY (oder ein ähnliches Gerät) installieren
+https://www.putty.org/
+4. Schließen Sie Ihre OpenDTU mit dem USB-Kabel an und notieren Sie sich den COM-Port, an den sie angeschlossen ist.
+5. Starten Sie PuTTY und wählen Sie Serielle Kommunikation, geben Sie die COM-Port-Nummer und 115200 als Geschwindigkeit ein
+![PuTTY01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/41dc2538-ad56-4df9-abb4-99aebad928c9)
+
+6. Gehen Sie zu Logging und wählen Sie Printable output, geben Sie einen Dateinamen für Ihre Log-Datei an (in diesem Fall putty.log) und wählen Sie automatic overwrite.
+![PuTTY02](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fd09ab22-50ca-4f3f-96f4-e62fa0faa9c0)
+
+7. Starten Sie PuTTY und Sie werden sehen, dass sich ein neues Fenster mit einer Vielzahl von Informationen öffnet
+![PuTTY03](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8656a751-d558-4cf1-80a3-060ae8b935e6)
+
+Um Ihr OpenDTUonBattery neu zu starten, drücken Sie einfach die EN-Taste auf dem ESP32.
+8. Nach einigen Minuten schließen Sie PuTTY.
+Die Logdatei (in diesem Fall putty.log) ist nun bereit, mit pastebin.org hochgeladen zu werden, wie in der vorherigen Option beschrieben.
 
