@@ -95,11 +95,8 @@ Jetzt können Sie zurück zu Github gehen, Ihre Frage/Ihr Problem posten UND ver
 Manchmal reicht das Logfile von OpenDTUonBattery nicht aus. Das Problem, das Sie zu lösen versuchen, kann auf einer tieferen Ebene verborgen sein.
 
 Glücklicherweise haben Sie eine weitere Möglichkeit: Nutzen Sie die Fähigkeit des ESP32, eine Logdatei während des Bootvorgangs zu erstellen, indem Sie das USB-Kabel an Ihren PC anschließen und Ihre OpenDTUonBattery damit sie mit Strom versorgen: 
-1. Sie müssen die USB to Serial Treiber auf Ihrem PC installiert haben
-(die Sie wahrscheinlich schon haben, wenn Sie Ihren ESP32 über Ihren PC geflasht haben)
-CP210x Universeller Windows-Treiber
-https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers
-2. Sie müssen PUTTY (oder ein ähnliches Gerät) installieren
+1. Sie müssen die **USB to Serial** Treiber auf Ihrem PC installiert haben (die Sie wahrscheinlich schon haben, wenn Sie Ihren ESP32 über Ihren PC geflasht haben). Hier ein Link zu _CP210x Universeller Windows-Treiber_ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers
+2. Sie müssen PUTTY (oder ähnliche SW) installieren
 https://www.putty.org/
 3. Schließen Sie Ihre OpenDTU mit dem USB-Kabel an und notieren Sie sich den COM-Port, an den sie angeschlossen ist.
 4. Starten Sie PuTTY und wählen Sie Serielle Kommunikation, geben Sie die COM-Port-Nummer und 115200 als Geschwindigkeit ein
