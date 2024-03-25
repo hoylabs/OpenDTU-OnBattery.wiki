@@ -148,6 +148,8 @@ See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Devic
 | ------------- | --------- | ----------- |
 | victron.rx    | integer   | Victron MPPT Charger VE.Direct receive pin  |
 | victron.tx    | integer   | Victron MPPT Charger VE.Direct transmit pin, can be set to -1 for now |
+| victron.rx2   | integer   | Second Victron MPPT Charger VE.Direct receive pin  |
+| victron.tx2   | integer   | Second Victron MPPT Charger VE.Direct transmit pin, can be set to -1 for now |
 | battery.rx    | integer   | Pylontech battery CAN bus receive pin,<br/> JK BMS receive pin or<br/> Victron SmartShunt VE.Direct receive pin |
 | battery.tx    | integer   | Pylontech battery CAN bus transmit pin,<br/> JK BMS transmit pin or<br/> Victron SmartShunt VE.Direct  transmit pin, can be set to -1 for now |
 | battery.rxen  | integer   | JK BMS receive enable pin for RS485 transceiver mode |
