@@ -19,7 +19,7 @@ Note: After a reboot the battery is assumed to be in a charge cycle unless the S
 * Inverter is behind power meter: Select this if your inverter power is measured by the power meter. This is typically the case.
 * Battery start and stop thresholds can be configured using voltage and / or State of Charge (SoC) values. SoC values are reported by a compatible battery interface, (Pylontech battery, JK BMS, Victron SmartShunt, MQTT). SoC values are always preferred, if available, and voltage thresholds are used as a fallback.
 
-(you can see a picture of the settings (in German) at the bottom of this page)
+(you can see a schreenshot of the settings (in German) at the bottom of this page)
 
 ### (Full) Solar Passthrough
 
@@ -83,5 +83,5 @@ Inverters whose MPPTs control more than one Input (e.g. HM-1500 with two MPPTs f
 - Prerequisite #2: Only the Inputs that deliver more than 2W will be taken into account.
 Based on the above conditions, OpenDTUonBattery will scale the limit appropriately.
 
-# Dynamic Power Limiter Screen
+# Dynamic Power Limiter Screenshot
 ![OpenDTU-onBattery Dynamic Power Limiter DE - Bat- NewVersion](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/25dddc6b-10fb-47ae-8725-7ed69ae281cc)
