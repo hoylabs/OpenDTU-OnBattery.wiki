@@ -23,6 +23,8 @@ and
 Have a look here:
 https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Compile-your-own-Firmware-with-Visual-Studio-Code#the-most-often-raised-question
 
+**As of Firmware 2024.03.23 the full number of inverters is supported.**
+
 ***
 
 ## Can OpenDTU-onBattery Dynamic Power Limiter control more than one Inverter?
