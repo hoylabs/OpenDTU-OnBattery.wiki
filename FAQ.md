@@ -23,7 +23,7 @@ and
 Have a look here:
 https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Compile-your-own-Firmware-with-Visual-Studio-Code#the-most-often-raised-question
 
-**As of Firmware 2024.03.23 the full number of inverters is supported.**
+**UPDATE: As of Firmware 2024.03.23 the full number of inverters is supported.**
 
 ***
 
@@ -43,7 +43,7 @@ Ich habe allerdings bei mir jeweils eine DTU auf L1 und L2, (diese 2 Phasen mach
 ***
 ## Can OpenDTU-onBattery handle the information of multiple Victron MPPTs?
 
-Releases after 2024-03-17 will include support for a second Victron MPPT charge controller using the VE.Direct interface.
+As of Firmware 2024.03.23, OpenDTUonBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
 
 ## Do I need separate Victron MPPTs if I place my Solar Panels in different directions? (the infamous East/West Question)
 You do not need to have separate Victron MPPTs for each direction.
