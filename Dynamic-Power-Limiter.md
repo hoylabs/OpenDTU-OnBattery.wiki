@@ -57,7 +57,7 @@ Is it possible to have 2 solar panels directly on the HOYMILES and connect the o
 
 No, combinations are not supported. For example, a 4 Input, two MPPT version like the HM-1500, the HOYMILES in this setup will only "coincidentally" cover your household consumption exactly when the solar panels can provide enough power. 
 
-At night however, this will not work **because only about 50% of the power limit can be reached (two inputs out of four are used). **
+At night however, this will not work **because only about 50% of the power limit can be reached (two inputs out of four are used)**
 
 The set limit to the HOYMILES applies to the sum of all MPPTs (i.e. all inputs). 
 
