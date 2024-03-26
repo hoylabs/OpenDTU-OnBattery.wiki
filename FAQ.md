@@ -13,6 +13,13 @@ The limit is then probably adjust itself and gradually/possibly(?) might still s
 
 Keep in mind, above applies when you connect the two panels to one MPPT, and the battery to the other MPTT (HM-1500 has two MPTTs each handling two inputs).
 
+Actually, OpenDTUonBattery has an embeded algorithm trying to estimate the number of active inputs and "scale" the commands given to the inverter.
+"Scaling" works best for inverters which have one MPTT pro Input (e.g. HM-800 HMS-1600):
+- Prerequisite #1: The total power of the inverter is higher than the number of Inputs times 10. 
+e.g. HM-800 (two MPPTs/two Inputs) 2x10=20W, HMS-1600 (four MPPTs/four Inputs) 4x10=40W
+- Prerequisite #2: Only the Inputs that deliver more than 2W will be taken into account.
+
+Based on the above conditions, OpenDTUonBattery will scale the limit appropriately.
 
 ***
 
