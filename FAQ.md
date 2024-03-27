@@ -38,12 +38,12 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Compile-your-own-Firmware-wi
 
 No ....and Yes, there are solutions:
 
-> I am currently operating two OpenDTUonBattery controllers with activated Dynamic Power Limiter (zero supply) for two 800W balcony power supplies (HM-800) without batteries. So far it's working quite well and the controllers don't oscillate. Only when there are clouds and frequent changes between sun and shade does the regulation go off.
+> I am currently operating two OpenDTUonBattery with Dynamic Power Limiter on two 800W (HM-800) Inverters without batteries. So far it's working quite well and the controllers don't oscillate. Only when there are clouds and frequent changes between sun and shade does the regulation go off.
 
 > Also ich betreibe zwei OpenDTU-OnBattery Steuerungen mit aktiviertem Dynamic Power Limiter (Nulleinspeisung) für zwei 800W Balkonkraftwerte (HM-800) momentan noch ohne Akkus. Das läuft bislang ganz gut und die Regler schwingen sich auch nicht auf. 
 Nur wenn Wolken kommen und oft zwischen Sonne und Schatten wechselt, dann geht die Regelung ab. 
 
-> Each Inverter is controlled by one OpenDTUonBattery. I have one DTU on Phase L1 and one on Phase L2, (these 2 phases make up the lion's share of the continuous load) and only let the respective DTU see this phase in the Shelly3EM (/emeter/0 and /emeter/1), this is a way of preventing unwanted oscillations
+> One Inverter and OpenDTUonBattery for each of the three electricity Phases (L1,L2,L3). Each Inverter is controlled by one OpenDTUonBattery. I have one DTU on Phase L1 and one on Phase L2, (these 2 phases make up the lion's share of the continuous load) and only let the respective DTU see this phase in the Shelly3EM (/emeter/0 and /emeter/1), this is a way of preventing unwanted oscillations
 
 > Jeder WR wird von einer DTU gesteuert. Ich habe allerdings bei mir jeweils eine DTU auf L1 und L2, (diese 2 Phasen machen den Löwenanteil an dauerlast aus) und lasse die jeweilige DTU auch nur diese Phase im Shelly3EM sehen (/emeter/0 und /emeter/1), vielleicht ist das ja eine Moeglichkeit, ungewollte Schwingereien zu unterbinden.
 
