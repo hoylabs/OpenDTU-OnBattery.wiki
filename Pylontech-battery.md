@@ -2,6 +2,12 @@
 
 # Tools for Pylontech US2000c/US3000c/US5000
 
+## Pylontech CANbus Port 
+
+Pylontech Batteries have only one CANbus port. If you have more than one systems that need to be connected with CANbus, you may need to use an RJ45 Splitter
+
+## Pylontech Console Port 
+
 Pylontech Battery BMS can communicate through a RS232 serial communication connection at the "Console" port.
 Please note that this connection needs regular old-school RS232 levels - +/- 3-12V. If you use a USB to serial adapter, those with TTL (5V) or 3,3V levels DO NOT WORK.
 
