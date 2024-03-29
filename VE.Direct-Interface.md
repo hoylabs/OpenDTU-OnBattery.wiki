@@ -58,10 +58,10 @@ The wire is a "crossover" cable. This means:
 
 ![VE Direct-documentation - Crossed](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8319572c-58f1-4a19-940b-8ccac625c9c1)
 
-For OpenDTUonBattery, 
-* **You need to ensure that TX from Victron MPPT (Pin 3) is connected to a GPIO Pin on the ESP32.** 
+For OpenDTUonBattery, if you build a cable yourself it is easier and less costly:
+* **You need the TX from Victron MPPT (Pin 3) to connect to the GPIO Pin on the ESP32 that is defined a RX. In our device profile above, it is the GPIO Pin 22 for the first Victron, GPIO Pin 23 for the second Victron.** 
 * You do not need to connect the RX of Victron MPPT as the Victron does not receive anything from the OpenDTUonBattery.
-* **You need to connect GND.**
+* **You need to connect GND from Victron MPPT (Pin 1) to a GND Pin.**
 * **If you are using an ADUM or Levelshifter (explained below),** you also need to connect Power (Pin 4).
 
 ## Wiring Methods
