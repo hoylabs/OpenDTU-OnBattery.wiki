@@ -38,7 +38,13 @@ The VE.Direct socket on the Victron device is male and is comprised of four pins
 
 The ESP32 on your OpenDTU-OnBattery is a data consumer, and the data producer is the respective Victron device.
 
-Since the Victron device sends the data unsolicited, you can optionally leave the Victron RX pin unconnected. Assign `-1` to the respective TX pin in the pin mapping of your [device profile](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles).
+Since the Victron device sends the data unsolicited, you can optionally leave the Victron RX pin unconnected. Assign `-1` to the respective TX pin in the pin mapping of your [device profile](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles) :
+>        "victron": {
+>            "rx": 22,
+>            "tx": -1,
+>            "rx2": 23,
+>            "tx2": -1,
+>        }
 
 Note that the power pin of the Victron device must not be used to power high loads. It may supply around 10mA on average, according to the [FAQ](https://www.victronenergy.com/live/vedirect_protocol:faq).
 
