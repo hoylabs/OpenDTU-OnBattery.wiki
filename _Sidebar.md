@@ -18,6 +18,7 @@
 
 * [[Victron MPPT battery charger|Victron MPPT battery charger]]
 * [[Victron MPPT Tipps|Victron MPPT Tipps]]
+* [[Victron Smart Battery Sense|Victron Smart Battery Sense]]
 * [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
 * [[VE.Direct|VE.Direct Interface]]
 * [[Pylontech battery|Pylontech battery]]
