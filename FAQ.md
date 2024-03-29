@@ -24,28 +24,12 @@ Based on the above conditions, OpenDTUonBattery will scale the limit appropriate
 ***
 
 ## Why is OpenDTU-onBattery only able to manage five inverters (instead of ten)?
-and
-## How to change the Max Number of Inverters that OpenDTUonBattery can handle (default is 5)
-
-Have a look here:
-https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Compile-your-own-Firmware-with-Visual-Studio-Code#the-most-often-raised-question
 
 **UPDATE: As of Firmware 2024.03.23 the full number of inverters is supported.**
 
-***
-
-## Can OpenDTU-onBattery Dynamic Power Limiter control more than one Inverter?
-
-No ....and Yes, there are solutions:
-
-> I am currently operating two OpenDTUonBattery with Dynamic Power Limiter on two 800W (HM-800) Inverters without batteries. So far it's working quite well and the controllers don't oscillate. Only when there are clouds and frequent changes between sun and shade does the regulation go off.
-
-> Also ich betreibe zwei OpenDTU-OnBattery Steuerungen mit aktiviertem Dynamic Power Limiter (Nulleinspeisung) für zwei 800W Balkonkraftwerte (HM-800) momentan noch ohne Akkus. Das läuft bislang ganz gut und die Regler schwingen sich auch nicht auf. 
-Nur wenn Wolken kommen und oft zwischen Sonne und Schatten wechselt, dann geht die Regelung ab. 
-
-> One Inverter and OpenDTUonBattery for each of the three electricity Phases (L1,L2,L3). Each Inverter is controlled by one OpenDTUonBattery. I have one DTU on Phase L1 and one on Phase L2, (these 2 phases make up the lion's share of the continuous load) and only let the respective DTU see this phase in the Shelly3EM (/emeter/0 and /emeter/1), this is a way of preventing unwanted oscillations
-
-> Jeder WR wird von einer DTU gesteuert. Ich habe allerdings bei mir jeweils eine DTU auf L1 und L2, (diese 2 Phasen machen den Löwenanteil an dauerlast aus) und lasse die jeweilige DTU auch nur diese Phase im Shelly3EM sehen (/emeter/0 und /emeter/1), vielleicht ist das ja eine Moeglichkeit, ungewollte Schwingereien zu unterbinden.
+If you are using a Firmware Version older than 2024.03.23, you are limited to 5 inverters. 
+You can change that however, for more information look here:
+https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Compile-your-own-Firmware-with-Visual-Studio-Code#the-most-often-raised-question
 
 
 ***
@@ -63,5 +47,36 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-battery-charger
 ## Huawei AC charger RG4850 with CMT2300A radio board (for HMT- HMS- Series Inverters) 
 
 Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is not supported at the moment https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
+
+***
+## Can OpenDTU-onBattery handle the information of multiple Victron MPPTs?
+
+As of Firmware 2024.03.23, OpenDTUonBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
+***
+## Do I need separate Victron MPPTs if I place my Solar Panels in different directions? (the infamous East/West Question)
+You do not need to have separate Victron MPPTs for each direction.
+
+For more information:
+https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-battery-charger#east--west--panels-with-only-one-victron
+
+***
+## Huawei AC charger RG4850 with CMT2300A radio board (for HMT- HMS- Series Inverters) 
+
+Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is not supported at the moment https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
+
+***
+
+## Can OpenDTU-onBattery Dynamic Power Limiter control more than one Inverter?
+
+No ....and Yes, there are solutions:
+
+> I am currently operating two OpenDTUonBattery with Dynamic Power Limiter on two 800W (HM-800) Inverters without batteries. So far it's working quite well and the controllers don't oscillate. Only when there are clouds and frequent changes between sun and shade does the regulation go off.
+
+> Also ich betreibe zwei OpenDTU-OnBattery Steuerungen mit aktiviertem Dynamic Power Limiter (Nulleinspeisung) für zwei 800W Balkonkraftwerte (HM-800) momentan noch ohne Akkus. Das läuft bislang ganz gut und die Regler schwingen sich auch nicht auf. 
+Nur wenn Wolken kommen und oft zwischen Sonne und Schatten wechselt, dann geht die Regelung ab. 
+
+> One Inverter and OpenDTUonBattery for each of the three electricity Phases (L1,L2,L3). Each Inverter is controlled by one OpenDTUonBattery. I have one DTU on Phase L1 and one on Phase L2, (these 2 phases make up the lion's share of the continuous load) and only let the respective DTU see this phase in the Shelly3EM (/emeter/0 and /emeter/1), this is a way of preventing unwanted oscillations
+
+> Jeder WR wird von einer DTU gesteuert. Ich habe allerdings bei mir jeweils eine DTU auf L1 und L2, (diese 2 Phasen machen den Löwenanteil an dauerlast aus) und lasse die jeweilige DTU auch nur diese Phase im Shelly3EM sehen (/emeter/0 und /emeter/1), vielleicht ist das ja eine Moeglichkeit, ungewollte Schwingereien zu unterbinden.
 
 ***
