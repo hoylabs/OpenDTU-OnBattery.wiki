@@ -1,15 +1,11 @@
 Power Meter supports 5 different modes
 
-* MQTT
 * SDM 1 phase (SDM120/220/230)
 * SDM 3 phase (SDM72/630)
 * HTTP(S)+JSON
 * SML (OBIS 16.7.0)
 * SMA HomeManager 2.0
-
-### Examples for MQTT:
-* Tasmota and MQTT, push seperate values with rules [#344](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/344#discussioncomment-6592363)
-
+* MQTT
 
 ### Examples for HTTP(S) + JSON: 
 
@@ -71,4 +67,41 @@ Subsequently the JSON Pfad you need to enter is:
 **StatusSNS/Wohnung/aktuelle_Wirkleistung**
 
 ![Power Meter Tasmota 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/9c8d0e33-ee42-41d2-9dd3-d5208da1f489)
+
+### Examples for MQTT:
+* Tasmota and MQTT, push seperate values with rules [#344](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/344#discussioncomment-6592363)
+
+Power Meter uses the same MQTT Server you have defined under Settings-> MQTT Settings
+
+Then, go to Settings -> Power Meter and you can define up to three topics. 
+
+There is an example in every line but keep in mind, these are **inactive**. If you need exactly the same, you have to re-type it yourself.
+![Capture](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/52a39d0b-29d3-45bd-bdf7-4c82371f3513)
+
+Important: _For the time being_, the MQTT Functionality **is not as advanced** as with HTTP(s)+JSON
+
+The Topic you choose, must deliver a **single value**. No JSON Objects, no Strings can be used.
+
+If you are not sure what Data your MQTT Server receives, monitor his log for a while. For example:
+
+**None** of these Topics (List from MQTT Server) will work:
+![Capture](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/5fd3734e-0842-44dd-b557-5bd3b95dae04)
+
+The **first three** Topics below will work:
+![Untitled](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/3ae37faa-0d06-4c1c-9a21-96b6bbf133ec)
+
+IF you have problems seeing the data you expect in Live View, it is useful to go to Info-> Console
+
+Messages like this imply that your MQTT Server refused the connection
+> 17:35:55.099  Connecting to MQTT..
+
+> 17:35:56.209  PowerMeterClass: TotalPower: 0.00
+
+> 17:35:58.109  Disconnected from MQTT.
+
+> 17:35:58.168  Disconnect reason:TCP_DISCONNECTED
+
+
+
+
 
