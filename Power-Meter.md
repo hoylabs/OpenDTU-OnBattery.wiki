@@ -83,7 +83,7 @@ Important: _For the time being_, the MQTT Functionality **is not as advanced** a
 
 The Topic you choose, must deliver a **single value**. No JSON Objects, no Strings can be used.
 
-If you are not sure what Data your MQTT Server receives, monitor his log for a while. For example:
+If you are not sure what Data your MQTT Server receives, monitor its log for a while. For example:
 
 **None** of these Topics (List from MQTT Server) will work:
 ![Capture](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/5fd3734e-0842-44dd-b557-5bd3b95dae04)
