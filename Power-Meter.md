@@ -76,6 +76,7 @@ Power Meter uses the same MQTT Server you have defined under Settings-> MQTT Set
 Then, go to Settings -> Power Meter and you can define up to three topics. 
 
 There is an example in every line but keep in mind, these are **inactive**. If you need exactly the same, you have to re-type it yourself.
+
 ![Capture](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/52a39d0b-29d3-45bd-bdf7-4c82371f3513)
 
 Important: _For the time being_, the MQTT Functionality **is not as advanced** as with HTTP(s)+JSON
