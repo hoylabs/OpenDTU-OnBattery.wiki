@@ -17,7 +17,7 @@ US3000C: Charge/Discharge Current: 37 A (recommend), 74 A max
 
 US5000C: Charge/Discharge Current: 50 A (recommend), 100 A max
 
-### Usefull comments about Pylontech Batteries
+### Useful comments about Pylontech Batteries
 The maximum charge voltage of 53.5V (15 cells) and the maximum peak current of the system must not be exceeded. 
 
 At 54.0V the overvoltage protection is triggered and at 44.5V the undervoltage protection. 
@@ -27,6 +27,9 @@ Deep discharging or overcharging can lead to cell imbalance and subsequent balan
 To ensure that the battery system is optimally charged and discharged, a communication (RS485 or CAN) with the charger/inverter is recommended.
 
 The **charging voltage should not be set above 52.5V without RS485 or CAN communication**.
+
+More Details under: https://www.victronenergy.com/live/battery_compatibility:pylontech_phantom
+(especially 9. FAQ and Known Issues, My system only charges the battery to 52.4V )
 
 
 ### Cell Voltage
