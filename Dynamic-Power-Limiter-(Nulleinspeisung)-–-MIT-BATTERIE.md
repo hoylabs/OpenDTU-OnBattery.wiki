@@ -1,3 +1,6 @@
+Note: This page has not yet been updated with the new settings as of Firmware Version 2024.03.23 Please have a look first at https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter
+
+
 ![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/9ef810f4-67c5-45d8-8db6-668a9b770c3b)
 
 Als erstes, aktivieren Sie den Dynamic Power Limiter, und Solar Pass-through.
