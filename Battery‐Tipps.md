@@ -49,7 +49,7 @@ I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25
 >
 > **A single LiFePo4 cell** has a nominal voltage of 3.2V, a minimal voltage of 3V and a maximum voltage of 3.4-3.45V. 
 >
-> - So you need either 4, 8 or 16 cells to get a 12/24/48V battery. 
+> - So you need either 4, 8, 15 or 16 cells to get a 12.8/25.6/48/51.2V battery. 
 > - In case of 16 cells you get a voltage range from 48V-55.2V with a nominal voltage of your mentioned 51.2V.
 > - So, _**a „51.2V“ lifepo has a lower (maximum) voltage than a 48V lead acid battery.**_ 
 > **And in terms of 12/24/48V, it’s a 48V battery. Not a 51.2V one.**
