@@ -32,6 +32,9 @@ More Details under: https://www.victronenergy.com/live/battery_compatibility:pyl
 (especially 9. FAQ and Known Issues, My system only charges the battery to 52.4V )
 
 
+![00 Spannungen der Pylontech US-Serie](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/59069f2a-e0a9-4fde-aea7-b85c72d9cb6f)
+
+
 ### Cell Voltage
 I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25V, 48V, 51V batteries and battery Lead vs LiFePo4 cells:
 
