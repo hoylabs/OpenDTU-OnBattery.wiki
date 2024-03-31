@@ -21,15 +21,31 @@ As with Solar-Passthrough OFF, in general the inverter is disabled during a batt
 * The inverter power limit is constrained to the **solar power output** thus, discharging of the battery is avoided. 
 * Any surplus solar power remaining after covering the needs of the household will be used to charge the battery
 
-## Using the battery at night
+## Use battery at night even if only partially charged
 
-You can enable the switch "Use battery at night even if only partially charged". Enabling this means the battery switches to a discharge cycle at night even if the charge cycle did not complete.
+You can enable the switch "Use battery at night even if only partially charged". 
 
-The switch between daytime and nighttime operation is based on the Victron MPPT charger controller(s) power. An output of 20W or more is interpreted as daytime.
+* The battery switches to a discharge cycle at night even if the charge cycle did not complete 
+  * Start Threshold for Battery Discharging % is not taken into account
+  * Start Threshold for Battery Discharging V is not taken into account
+
+"At Night": The switch between daytime and nighttime operation is based on the Victron MPPT charger controller(s) power. **An output of 20W or more is interpreted as daytime.**
 
 ## Full Solar-Passthrough
 
-There is an additional battery SoC/voltage threshold, which activates **Full** Solar-Passthrough. While the battery is charged to or beyond this threshold, the inverter's limit is set to match the solar power output regardless of the power meter value. This means surplus solar power is fed into the grid.
+There is an additional battery SoC/voltage threshold, which activates **Full** Solar-Passthrough. 
+
+During the battery charging cycle, when the battery reached or is above this threshold:
+* The inverter is enabled during the battery CHARGE cycle
+* The inverter's limit is set to match the total solar power output (regardless of the power meter value)
+
+This means surplus solar power is fed into the grid.
+
+The aim of Full Solar-Passthrough is to prevent your battery from being charged beyond a certain threshold. There maybe conditions where your prefer charging your battery to max 90% for example, instead of charging it full every time.
+
+Full Solar-Passthrough is effective only if your inverter is capable of absoring as much energy as your Victron MPPT can provide.
+* If your HM-600 Inverter absorbs max 600W but, your Victron MPPT produces 1000W, then 600W will be produced and the remaining 400W (1000W-400W) will be used to charge the batterie further.
+* The Power Meter values are diregarded during Full Solar-Passthrough. There is no "Zero Feed" (Nulleispeisung). 
 
 ### Settings
 
