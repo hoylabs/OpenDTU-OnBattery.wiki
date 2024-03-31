@@ -4,17 +4,22 @@ Solar-Passthrough is a feature that, if activated, ensures that any available so
 
 See [definitions in parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter#definitions) to understand the battery charge and discharge cycle.
 
-# Solar-Passthrough off
+# Solar-Passthrough is OFF
 
-The inverter is disabled during a battery charge cycle. All solar power will charge the battery. The inverter is enabled during a battery discharge cycle. The inverter will use as much power as is needed to compensate the household consumption. Depending on the current consumption and the available solar power, the battery is drained.
+* The inverter is disabled during the battery CHARGE cycle
+* All solar power will be used to charge the battery
+* The inverter is enabled during a battery DISCHARGE cycle
+   * The inverter will use as much power as is needed to compensate the household consumption
+   * Depending on the current consumption and the available solar power, the battery is drained.
 
-# Solar-Passthrough on
+# Solar-Passthrough is ON
 
-As without Solar-Passthrough, in general the inverter is disabled during a battery charge cycle and it is enabled during a battery discharge cycle.
+As with Solar-Passthrough OFF, in general the inverter is disabled during a battery CHARGE cycle and it is enabled during a battery DISCHARGE cycle.
 
-In addition, the available solar power will be used to compensate for the currently used energy _instead_ of charging the battery. This means the inverter may be on even if the battery is in a charge cycle.
-
-In this case, the inverter power limit is constrained to the solar power output, so that discharging the battery is avoided. Since the inverter is still also constrained to the power meter value, surplus solar energy will charge the battery.
+* Available solar power will be used with priority cover the needs of the household
+  * The inverter is enabled during the battery CHARGE cycle
+* The inverter power limit is constrained to the **solar power output** thus, discharging of the battery is avoided. 
+* Any surplus solar power remaining after covering the needs of the household will be used to charge the battery
 
 ## Using the battery at night
 
