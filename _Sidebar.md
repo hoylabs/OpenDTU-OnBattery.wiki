@@ -2,10 +2,12 @@
 
 * [[Home|Home]]
 * [[FAQ|FAQ]]
+* [[How to Search for Solutions, Ask Questions, Report Problems|How-to-Search-for-Solutions,-Ask-Questions,-Report-Problems]]
+* [[Wie man nach Lösungen sucht, Fragen stellt, Probleme meldet|Wie-man-nach-Lösungen-sucht,-Fragen-stellt,-Probleme-meldet]]
 * [[Builds & Examples|Builds & Examples]]
 * [[Upgrade from OpenDTU to OpenDTU-OnBattery|Upgrade-from-OpenDTU-to-OpenDTUonBattery]]
-* [[Wie man nach Lösungen sucht, Fragen stellt, Probleme meldet|Wie-man-nach-Lösungen-sucht,-Fragen-stellt,-Probleme-meldet]]
-* [[How to Search for Solutions, Ask Questions, Report Problems|How-to-Search-for-Solutions,-Ask-Questions,-Report-Problems]]
+
+
 
 ## Advanced
 
