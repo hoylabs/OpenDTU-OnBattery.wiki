@@ -25,11 +25,13 @@ As with Solar-Passthrough OFF, in general the inverter is disabled during a batt
 
 You can enable the switch "Use battery at night even if only partially charged". 
 
-* The battery switches to a discharge cycle at night even if the charge cycle did not complete 
+* The battery switches to a discharge cycle "at night", even if the charge cycle did not complete 
   * Start Threshold for Battery Discharging % is not taken into account
   * Start Threshold for Battery Discharging V is not taken into account
 
 "At Night": The switch between daytime and nighttime operation is based on the Victron MPPT charger controller(s) power. **An output of 20W or more is interpreted as daytime.**
+
+This is a particularly useful feature during the dark winter days, when it unlikely that there will be enough solar power to complete the full charge cycle, i.e. charge the battery up to the "Start Threshold for Battery Discharging" % level
 
 ## Full Solar-Passthrough
 
