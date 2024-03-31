@@ -1,6 +1,6 @@
 # Introduction
 
-Solar-Passthrough is a feature that, if activated, ensures that any available solar power is first used to cover the needs of the household. Only surplus solar power will charge the battery.
+Solar-Passthrough is a feature that, if activated, ensures that any available solar power is **first used to cover the needs of the household**. **Is there any surplus solar power left, it will be used to charge the battery.**
 
 See [definitions in parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter#definitions) to understand the battery charge and discharge cycle.
 
