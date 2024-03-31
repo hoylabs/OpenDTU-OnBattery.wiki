@@ -34,6 +34,10 @@ More Details under: https://www.victronenergy.com/live/battery_compatibility:pyl
 
 ![00 Spannungen der Pylontech US-Serie](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/59069f2a-e0a9-4fde-aea7-b85c72d9cb6f)
 
+### Gobel Power 280Ah 15kWh Battery
+
+Feedback from a user who tested a GOBEL GP-SR1-RV150 Battery (2022 model) is that the CANBus (in DEYE Configuration) is working with OpenDTUonBAttery.
+
 
 ### Cell Voltage
 I know it is boring but, it is invaluable: spcqike's comments about 12V, 24V, 25V, 48V, 51V batteries and battery Lead vs LiFePo4 cells:
