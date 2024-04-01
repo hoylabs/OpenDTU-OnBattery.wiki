@@ -34,7 +34,9 @@ This is not the first time that Ground (DC-) is so important: This is the reason
 
 A quick check on a HMS-2000 showed that **all DC- lines are connected internally**. No problem with galvanically isolated power sources (= solar panels), but if all inputs are connected to one source (= battery).... Yes!!!!
 
-**Summary: Better have same length DC- cables** 👍 
+**In Summary: Have same length DC- cables** 👍 
 
-### The length of DC+ (DCplus) cables is less cause for concern
+A more detailed explanation is here: https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/HOYMILES
+
+### The length of DC+ (DCplus) cables is less cause for concern (?)
 Most probably, differences in length of the DC+ cables is less of concern as the electronic limiter of the Hoymiles should offer enough protection
