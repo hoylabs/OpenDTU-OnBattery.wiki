@@ -80,3 +80,57 @@ Nur wenn Wolken kommen und oft zwischen Sonne und Schatten wechselt, dann geht d
 > Jeder WR wird von einer DTU gesteuert. Ich habe allerdings bei mir jeweils eine DTU auf L1 und L2, (diese 2 Phasen machen den Löwenanteil an dauerlast aus) und lasse die jeweilige DTU auch nur diese Phase im Shelly3EM sehen (/emeter/0 und /emeter/1), vielleicht ist das ja eine Moeglichkeit, ungewollte Schwingereien zu unterbinden.
 
 ***
+[genmad] https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/830#discussioncomment-9014179
+
+Also ich habe das "steuern" des Leistungsbedarfs auf verschiedene virtuelle Leistungsmesser ausprobiert und es geht.
+Und hier die Einschränkungen dafür:
+**ShellyPro3EM wird benötigt ( Shelly 3 EM geht nicht)**
+Man lege sich ein Script an so wie dieses was ich auch nur geklaut habe:
+
+function GetPwr(request, response)
+
+{
+
+//print('Executing function open');
+
+let EMpower = Shelly.getComponentStatus("em:0");
+
+response.body = "PWR: " + JSON.stringify(EMpower.total_act_power); // hier noch etwas rechnen wieviel power soll von dieser Instanz benötigt werden, 
+wieviel soll die nächste Instanz liefern ...
+
+response.code = 200;
+
+response.send();
+
+}
+
+HTTPServer.registerEndpoint('pwr1', GetPwr)
+
+function GetPwr(request, response)
+
+{
+
+//print('Executing function open');
+
+let EMpower = Shelly.getComponentStatus("em:0");
+
+response.body = "PWR: " + JSON.stringify(EMpower.total_act_power); // hier noch etwas rechnen wieviel power soll von dieser Instanz benötigt werden, wieviel soll der vorgänger liefern ...
+
+response.code = 200;
+
+response.send();
+
+}
+
+HTTPServer.registerEndpoint('pwr2', GetPwr)
+
+
+hier zwei mal dupliziert und dann kann man den via http://shellypro3em/script/2/pwr1 und http://shellypro3em/script/2/pwr2 abfragen.
+
+Dies ist eine sehr simple Lösung die einfach die Leistung in n PWR Teile aufteilt, so wie man das gerne mache möchte. Alles Gleichmäßig, oder kaskadierend oder ... ( nur die Aufteilung muss man noch schreiben).
+
+Nachteil dieser Lösung ist, dass es nicht die momentane mögliche Erzeugungsleistung der verschiedenen Wechselrichter und der Batterien dahinter betrachtet. Kann man aber auch machen, wird dann nur noch komplizierter, da man dann mittels mqtt die Leitungs von Solar und BAterrie holen muss und entsprechend auswerten muss. Also n nichts für Programmieranfänger.
+
+Vorteil: man kann Phasenbedarfsunabhängig verschiedene WR steuern. Vielleicht ist das für den einen oder anderen schon eine gangbare Lösung.
+
+***
