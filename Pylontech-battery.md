@@ -4,7 +4,7 @@
 
 ## Pylontech CANbus Port 
 
-Pylontech Batteries have only one CANbus port. If you have more than one systems that need to be connected with CANbus, you may need to use an RJ45 Splitter. One user has tested one such Splitter (VERY EXPENSIVE), this one works with a Pylontech and Victron Cerbo-S GX (_Brand Name and shop has been removed in order to avoid advertising of overpriced items_)
+Pylontech Batteries have only one CANbus port. If you have more than one systems that need to be connected with CANbus, you may need to use an RJ45 Splitter. One user has tested one such (at 15EUR, VERY EXPENSIVE!) Splitter: this model works well and connects a Pylontech with OpenDTUonBattery and Victron Cerbo-S GX (_Brand Name and shop has been removed in order to avoid advertising of overpriced items_)
  
 ![Splitter Working with Pylontech Victro Cerbo Canbus Anonymised](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/31c720bf-8a1b-408e-87c5-7524e94043e7)
 
