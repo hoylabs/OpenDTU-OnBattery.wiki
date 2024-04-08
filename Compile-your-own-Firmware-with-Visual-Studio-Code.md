@@ -19,13 +19,15 @@ Please keep in mind, when cloning the Git directory:
 ## The most often raised question
 ### Why is OpenDTU-onBattery only able to manage five inverters (instead of ten)?
 
+`UPDATE: As of Firmware 2024.03.23 the full number of inverters is supported.`
+
 The answer is posted on the main page of OpenDTUonBattery:
 > In contrast to the original openDTU, with release 2023.05.23.post1 openDTU-onBattery supports only 5 inverters. 
 **Otherwise, there is not enough memory for the liveData view.**
 
-Nethertheless, this is an excellent reason to learn to compile the OpenDTUonBAttery Firmware by yourself: If you believe your inverters or your ESP32 is better and will have no problems handling more than five inverters, nothing hinders you compiling your own version.
+Nethertheless, this is an excellent reason to learn to compile the OpenDTUonBAttery Firmware by yourself: If you believe your inverters or your ESP32 is better and will have no problems handling more than five inverters, nothing hinders you compiling your own version:
 
-### How to change the Max Number of Inverters that OpenDTUonBattery can handle (default is 5)
+**How to change the Max Number of Inverters that OpenDTUonBattery can handle (default was 5, until Firmware 2024.03.23)**
 
 Using Microsoft Visual Code, open the file OpenDTU-OnBattery/include/Configuration.h
 
@@ -35,6 +37,7 @@ Go to Line 26 (line as in Version a012d81; In the future it may be at a differen
 
 Compile and load it to your ESP32
 
+`You do not need to do this anymore, as of Firmware 2024.03.23 the full number of inverters is supported.`
 --------------
 
 
