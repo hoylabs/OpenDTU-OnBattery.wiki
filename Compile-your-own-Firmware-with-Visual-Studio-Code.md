@@ -38,6 +38,7 @@ Go to Line 26 (line as in Version a012d81; In the future it may be at a differen
 Compile and load it to your ESP32
 
 `You do not need to do this anymore, as of Firmware 2024.03.23 the full number of inverters is supported.`
+
 --------------
 
 
