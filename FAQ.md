@@ -133,4 +133,27 @@ Nachteil dieser Lösung ist, dass es nicht die momentane mögliche Erzeugungslei
 
 Vorteil: man kann Phasenbedarfsunabhängig verschiedene WR steuern. Vielleicht ist das für den einen oder anderen schon eine gangbare Lösung.
 
+And here: https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/830#discussioncomment-9068160
+
+Ich habe einen Pro3EM, da habe ich erfolgreich folgendes Skript von OpenDTU-OnBattery mittels DPL nutzen lassen:
+
+function GetPwrOffsetted(request, response)
+
+{
+//print('Executing function open');
+
+let EMpower = Shelly.getComponentStatus("em:0");
+
+response.body = "{\"em:0\":{\"total_act_power\":" + JSON.stringify(EMpower.total_act_power - 50) + "}}"; // With the minus sign the power is lowered, as it is in reality
+
+response.code = 200;
+
+response.send();
+
+}
+
+HTTPServer.registerEndpoint('pwr_offsetted', GetPwrOffsetted)
+
+
+
 ***
