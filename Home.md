@@ -17,7 +17,7 @@ This is a fork of the Hoymiles project [OpenDTU](https://github.com/tbnobody/Ope
 
 ## What is OpenDTU-onBattery
 
-OpenDTU-onBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a dynamic power limiter, the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
+OpenDTU-onBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a [dynamic power limiter](../Dynamic-Power-Limiter), the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
 
 ## History of the project
 
@@ -65,7 +65,8 @@ With Battery and AC charging with Huawei Rectifier
   
 ## Documentation
 
-[Full documentation of OpenDTU-onBattery extensions can be found at the project's wiki](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki).
+Full documentation of OpenDTU-onBattery extensions can be found on the sub pages of this wiki &mdash; see the sidebar on the upper right.<br>
+In particular, the dynamic power limiter and its settings are documented [here](../Dynamic-Power-Limiter).
 
 For documentation of OpenDTU core functionality I refer to the original [repo](https://github.com/tbnobody/OpenDTU) and its [wiki](https://github.com/tbnobody/OpenDTU/wiki).
 
@@ -74,7 +75,7 @@ Bug reports, comments, feature requests and fixes are most welcome!
 
 To find out what's new or improved have a look at the [changelog](https://github.com/helgeerbe/OpenDTU-OnBattery/releases).
 
-A documentation how to install the software on an ESP32 can be found in the [Code documentation](https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md)
+A documentation how to install the software on an ESP32 can be found in the [Code documentation](https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md).
 
 ## Acknowledgment
 
