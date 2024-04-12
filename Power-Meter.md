@@ -68,9 +68,13 @@ Subsequently the JSON Pfad you need to enter is:
 
 ![Power Meter Tasmota 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/9c8d0e33-ee42-41d2-9dd3-d5208da1f489)
 
+Some users have mentioned that their Tasmota report spikes from time to time https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/851
+
+There is a solution to it: Changing the descriptor to send with every change of values:
+
 Tasmota Teleperiod is configurable between 10-300 Seconds. As Standart is 300: Tasmota sends every 5 Minutes. You can go as low as 10 Seconds.
 
-If you need faster than 10 Seconds, you have to change the **descriptor**, **the information will be send with every change of values**
+If you need faster than 10 seconds, you have to change the **descriptor**, **the information will be send with every change of values**
 
 1,77070100100700ff@1,P,W,P,**18**  
 the last entry is the number of digits + an optional flag to send the value as fast as possible code = 16 so 16+2 = 18 means 2 digits + fast send
