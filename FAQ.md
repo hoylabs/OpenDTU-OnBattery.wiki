@@ -135,24 +135,8 @@ Vorteil: man kann Phasenbedarfsunabhängig verschiedene WR steuern. Vielleicht i
 
 And here: https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/830#discussioncomment-9068160
 
-Ich habe einen Pro3EM, da habe ich erfolgreich folgendes Skript von OpenDTU-OnBattery mittels DPL nutzen lassen:
+**Member @genmad has created a Test-script to handle many inverters, using a Shelly PRO 3EM (actually any Shelly with API Gen.2 is suitable to run it):** [shellyAPIGen2AndAboveScripts](https://github.com/genmad/shellyAPIGen2AndAboveScripts/blob/master/src/openDTUonBattery/virtualPowerMeters_oDoB.js)
 
-function GetPwrOffsetted(request, response)
-
-{
-//print('Executing function open');
-
-let EMpower = Shelly.getComponentStatus("em:0");
-
-response.body = "{\"em:0\":{\"total_act_power\":" + JSON.stringify(EMpower.total_act_power - 50) + "}}"; // With the minus sign the power is lowered, as it is in reality
-
-response.code = 200;
-
-response.send();
-
-}
-
-HTTPServer.registerEndpoint('pwr_offsetted', GetPwrOffsetted)
 
 
 
