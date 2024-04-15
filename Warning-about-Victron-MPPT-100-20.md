@@ -1,6 +1,6 @@
 ### **Warning about Victron MPPT 100/20 Strange Behaviour with variable cloudiness**
 
-`UPDATE March 2024: There was a Firmware update for Victron MPPT 100/20 this month. Unfortunately, it seems it did not solve the problem. There is however a Beta Firmware available (V1.64) which is supposed to fix the issue. More infos [here] https://community.victronenergy.com/questions/181872/smartsolar-10020-drops-to-10w-intermittently-for-n.html) and [here](https://community.victronenergy.com/questions/158791/de-smartsolar-10020-tracker-hangt-bei-wechselnder.html).
+`UPDATE March 2024: There was a Firmware update for Victron MPPT 100/20 this month. Unfortunately, it seems it did not solve the problem. There is however a Beta Firmware available (V1.64) which is supposed to fix the issue. More infos [here] (https://community.victronenergy.com/questions/181872/smartsolar-10020-drops-to-10w-intermittently-for-n.html) and [here](https://community.victronenergy.com/questions/158791/de-smartsolar-10020-tracker-hangt-bei-wechselnder.html).
 A big Thanks to all forum members that continue to contribute to the identification and reporting of these issues at the Victron Forums.`
 
 
