@@ -170,6 +170,8 @@ Just in case it is of use for somebody.
 -----------------
 Here is some information about the voltage of the Pylontech US series
 
+Users have reported that even with 52,8V charging voltage, max. SOC % reaches 98% so, take the information below as guidance, rather than absolute rule.
+
 ![00 Spannungen der Pylontech US-Serie](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e578f86f-eab7-4483-941e-0caf3913754f)
 
 -----------------
