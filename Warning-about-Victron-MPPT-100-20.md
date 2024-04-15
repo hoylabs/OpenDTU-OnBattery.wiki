@@ -1,8 +1,12 @@
 ### **Warning about Victron MPPT 100/20 Strange Behaviour with variable cloudiness**
 
-`UPDATE March 2024: There was a Firmware update for Victron MPPT 100/20 this month. Unfortunately, it seems it did not solve the problem. There is however a Beta Firmware available (V1.64) which is supposed to fix the issue. More infos `[here](https://community.victronenergy.com/questions/181872/smartsolar-10020-drops-to-10w-intermittently-for-n.html?childToView=272397#comment-272397) and [here](https://community.victronenergy.com/questions/158791/de-smartsolar-10020-tracker-hangt-bei-wechselnder.html)
+`UPDATE March 2024: There was a Firmware update for Victron MPPT 100/20 this month. Unfortunately, it seems it did not solve the problem. There is however a Beta Firmware available (V1.64) which is supposed to fix the issue. More infos`[here](https://community.victronenergy.com/questions/181872/smartsolar-10020-drops-to-10w-intermittently-for-n.html?childToView=272397#comment-272397) and [here](https://community.victronenergy.com/questions/158791/de-smartsolar-10020-tracker-hangt-bei-wechselnder.html)
 `A big Thanks to all forum members that continue to contribute to the identification and reporting of these issues at the Victron Forums.`
 
+![2024_04_15_16_04_20_Window](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/33122175/c48d1b40-cf76-45ab-b899-15af299e6a3f)
+
+
+***
 
 Many users with Victron 100/20 report that [strange behaviour Victron 100/20 with variable cloudiness](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/513#discussioncomment-7366510)
 > It seems to be a well-known phenomenon that the Victron 100/20s go down once every 10 minutes and the voltage drops (The behavior every 10 min is normal - that is the MPPT looking for the new maximum power point).
