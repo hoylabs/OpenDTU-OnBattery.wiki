@@ -99,3 +99,8 @@ This setup requires four pins on the ESP32: Two for data (one input, one output)
 ```
 
 Use the `RS485-Transceiver on MCU` interface type in the OpenDTU-OnBattery settings for this setup.
+
+### JK BMS - how did you wire it?
+
+An example (with photos) is in this diskussion: https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/875
+
