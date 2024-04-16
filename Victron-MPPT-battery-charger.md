@@ -7,7 +7,7 @@
 ![Victron 100-20 bis 150-35 Max Limits PV input](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/aee85520-d34f-4658-ae89-f5fa554ec34e)
 
 
-## How many Panels can I connect to one Victron MPPT?
+## How many panels can I connect to one Victron MPPT? <a name="number">
 
 Welcome to the 100€ question.
 
@@ -36,7 +36,7 @@ Important rule #2
 Ambient temperature impacts voltage. The lower the temperature, the higher the voltage and vice versa. Thus, a PV system that has been working fine during the summer months, may cause damage by over-voltage on a very cold (sub zero temperatures) sunny winter day!
 
 
-## East/West orientation of panels with only one Victron MPPT charger {#MPPT}
+## East/West orientation of panels with only one Victron MPPT charger <a name="MPPT">
 
 
 People often ask whether they need separate Victron MPPTs if they install Solar Panels at different orientations.
@@ -78,7 +78,7 @@ https://www.ikz.de/detail/news/detail/deutliche-kostenreduzierung-bei-minimalen-
 The tests on the two PV systems have shown that mismatching losses occur in an east/west aligned PV system with a common inverter for the east and west modules. As expected, however, these losses are very low and are partially compensated by the fact that the common inverter usually operates in a higher efficiency range. The minimal yield losses are offset by significant cost reductions in other areas: Firstly, the number of MPPTs and inverters can be reduced, and secondly, the nominal output of the common inverter can be reduced by up to 35% --- depending on the angle of inclination of the installed solar modules. In addition, installation costs can also be minimized.
 
 
-## Victron MPPT Calculator tool {#Calculator}
+## Victron MPPT Calculator tool <a name="calculator">
 
 Victron has developed a very good tool to help you ensure your selected configuration is within safety limits:
 [https://www.victronenergy.com/mppt-calculator](https://www.victronenergy.com/mppt-calculator)
