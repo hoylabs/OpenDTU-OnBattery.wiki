@@ -134,5 +134,11 @@ Also, the charging process has some losses. If we take for example a 90% efficie
 (The number of hours with **sufficient** light for your PV Panels is **lower** than the number of daylight hours shown on the table)
 
 
+### Pre-charge before connecting the battery
 
+(I park this comment here before it gets lost...)
+
+> If the BMS cuts the connection to protect the battery, e.g., because of overcharging, you will need to pre-charge, unless your charge controller is still alive and outputs a respective voltage/current to feed the inverter.
+> This is a tricky problem. The consensus is to avoid BMS intervention (for a couple of reasons) whenever possible.
+> I had the BMS reconnect the battery after some problem went away by itself, and the fuse blew. Not ideal.
 
