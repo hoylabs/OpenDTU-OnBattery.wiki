@@ -142,3 +142,6 @@ Also, the charging process has some losses. If we take for example a 90% efficie
 > This is a tricky problem. The consensus is to avoid BMS intervention (for a couple of reasons) whenever possible.
 > I had the BMS reconnect the battery after some problem went away by itself, and the fuse blew. Not ideal.
 
+>Note that you must remove the resistor after pre-charging the capacitors.
+After a disconnect, I use a fuse/switch to connect the inverter to the battery with a resistor (~1Ohm) in series. Pre-charging does not take long (give it two seconds). I then enable another fuse/switch, which establishes the direct connection. The pre-charge-switch must be disconnected afterwards.
+
