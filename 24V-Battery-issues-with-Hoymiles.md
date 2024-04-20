@@ -1,17 +1,22 @@
-### The HOYMILES has poor performance at 24V ?????
+### A Hoymiles inverter provides confusing power and efficiency data on a 24V battery with high input current
 
-This is UNCLEAR. Below you will find some links discussing about the findings of forum members.
+When operated on a 24V battery and with currents of more than 10 A per input line,
+which corresponds to about 240 W per input, the internal current metering gets saturated,
+such that no higher currents are reported.
+So even if the actual input and output power increases, the reported power stays at this level,
+and the efficiency calculation may go wrong.
 
-There is a lot of confusing data delivered from the HOYMILES when using 24V Batteries:
-The higher the production (above 500Watt), the worst is the performance of the Hoymiles at 24V.
-You can only notice this by monitoring the Amperes the 24V battery delivers.
+To obtain realistic data for high load situations, one cannot rely on the DTU
+but needs to use external measurement equipment, such as a Shelly Plus 1PM on the AC connector.
+
+Below you will find some links discussing about the findings of forum members.
 
 A very lengthy (german) discussion about this is here: [Nach 6 Monaten Trial & Learnings - Meine 51,2V / 100Ah / HM-1500 onBattery Anlage](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/352)
 
-And here is another lengthy discussion with sursprising findings:
+And here is another lengthy discussion with surprising findings:
 [LifePO4 25,6V Leistungsanzeige (Watt) inkorrekt ](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/613)
 
-> [Joe6899](https://github.com/Joe6899) commented [3 days ago](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/613#issuecomment-1910235092)
+> [Joe6899](https://github.com/Joe6899) commented [Jan 25, 2024](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/613#issuecomment-1910235092)
 > I have also observed the same behavior for dual 300W inverter inputs on 600W inverter.
 
 > I believe the reason why the output power appears to be limited to 500W is due to the way the input DC current sensor is designed.
