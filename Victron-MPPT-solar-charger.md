@@ -2,7 +2,7 @@ See also [Victron VE.Direct](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki
 
 ## Wiring your Victron MPPT solar charger
 
-When you power up your Victron MPPT for the first time, best do that via the battery connectors using the system voltage with which you plan to operate it. This way the device will automatically recognize and remember whether it is supposed to run on 12, 24, or 48 volts.<br>
+When powering up your Victron MPPT for the first time, best do that via the battery connectors using the system voltage with which you plan to operate it. This way the device will automatically recognize and remember whether it is supposed to run on 12, 24, or 48 volts.<br>
 A new device is allowed to be connected to PV first only if the system voltage is manually set correctly before connecting the battery.
 Later it does not matter whether PV input or battery input is connected or disconnected first.<br>
 You may change the battery voltage any time in the device settings; the special case of 36 V needs to be configured manually this way.<br>
@@ -12,8 +12,8 @@ Though it may be tempting, better not directly connect an inverter to the Victro
 
 When connecting a solar inverter to a battery, depending on the battery voltage, cable resistance, inverter model, etc.,
 it is usually advisable to perform some kind of soft start. This is because an inrush on its input capacitors may cause damage at least in the long run. Two simple ways of achieving this are:
-* When the PV input is connected during the day such that it has at least start-up voltage, connect to the battery connectors at first the inverter in order to pre-charge its capacitors. Then, after at least a few seconds, in addition connect the battery.
-* Independent of the Victron MPPT and its PV and battery inputs, connect the inverter to battery at first via a resistor having around 500 ohms that can handle at least 5 W power for pre-charging the capacitors. Then, after a few seconds, the resistor can be briged using a sufficiently strong switch or circuit breaker, such that the full inverter input power can go over it without loss.
+* When the PV input is connected during the day such that it has at least MPPT start-up voltage, connect to the Victron (via its battery connector) at first only the inverter in order to pre-charge its capacitors from the PV input. Then, after at least a few seconds, in addition connect the battery.
+* Independent of the Victron MPPT and its PV and battery inputs, connect the inverter to battery at first via a resistor having around 500 ohms that can handle at least 5 W power for pre-charging the capacitors. Then, after a few seconds, the resistor can be bridged using a sufficiently strong switch or circuit breaker, such that the full inverter input power can go over it without loss.
 
 ***
 
