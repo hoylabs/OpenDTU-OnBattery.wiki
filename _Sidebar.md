@@ -18,7 +18,7 @@
 
 ## Hardware
 
-* [[Victron MPPT battery charger|Victron MPPT solar charger]]
+* [[Victron MPPT solar charger|Victron MPPT solar charger]]
 * [[Victron MPPT hints|Hints on Victron MPPT and VE.Direct]]
 * [[Victron Smart Battery Sense|Victron Smart Battery Sense]]
 * [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
