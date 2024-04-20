@@ -65,7 +65,8 @@ With Battery and AC charging with Huawei Rectifier
   
 ## Documentation
 
-Full documentation of OpenDTU-onBattery extensions can be found on the sub pages of this wiki &mdash; see the sidebar on the upper right.<br>
+Full documentation of OpenDTU-onBattery extensions can be found on the sub pages of this wiki &mdash;<br>
+see the [pages overview sidebar](#wiki-pages-box), on the upper right in desktop view and near the bottom in mobile view.<br>
 In particular, the dynamic power limiter and its settings are documented [here](../Dynamic-Power-Limiter).
 
 For documentation of OpenDTU core functionality I refer to the original [repo](https://github.com/tbnobody/OpenDTU) and its [wiki](https://github.com/tbnobody/OpenDTU/wiki).
