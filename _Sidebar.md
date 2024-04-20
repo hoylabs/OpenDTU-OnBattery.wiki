@@ -19,10 +19,9 @@
 ## Hardware
 
 * [[Victron MPPT solar charger|Victron MPPT solar charger]]
-* [[Victron MPPT hints|Hints on Victron MPPT and VE.Direct]]
+* [[VE.Direct|VE.Direct Interface]]
 * [[Victron Smart Battery Sense|Victron Smart Battery Sense]]
 * [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
-* [[VE.Direct|VE.Direct Interface]]
 * [[Pylontech battery|Pylontech battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[Jikong JK BMS|Jikong JK BMS]]
