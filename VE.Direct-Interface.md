@@ -1,4 +1,4 @@
-**IMPORTANT NOTICE:** As of the new Firmware Version 2024.03.23, OpenDTUonBattery can control **two** Victron MPPTs
+**IMPORTANT NOTICE:** As of the new Firmware Version 2024.03.23, OpenDTU-OnBattery can control **two** Victron MPPTs
 
 Each Victron MPPT has to be connected by its own VE.Direct cable (more details below).
 
@@ -28,7 +28,7 @@ Victron devices support two protocols: One is the HEX-variant, the other is the 
 
 ## Point-to-Point
 
-VE.Direct uses a point-to-point communication scheme. This means each and every device one wants to communicate with using OpenDTU-OnBattery needs its own communication channel, both regarding the wiring and the need for a seprate pin and UART on the ESP32.
+VE.Direct uses a point-to-point communication scheme. This means each and every device one wants to communicate with using OpenDTU-OnBattery needs its own communication channel, both regarding the wiring and the need for a separate pin and UART on the ESP32.
 
 # VE.Direct Physical Interface
 
@@ -58,15 +58,15 @@ The wire is a "crossover" cable. This means:
 
 ![VE Direct-documentation - Crossed](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8319572c-58f1-4a19-940b-8ccac625c9c1)
 
-For OpenDTUonBattery, if you build a cable yourself it is easier and less costly:
+For OpenDTU-OnBattery, if you build a cable yourself it is easier and less costly:
 * **You need the TX from Victron MPPT (Pin 3) to connect to the GPIO Pin on the ESP32 that is defined a RX. In our device profile above, it is the GPIO Pin 22 for the first Victron, GPIO Pin 23 for the second Victron.** 
-* You do not need to connect the RX of Victron MPPT as the Victron does not receive anything from the OpenDTUonBattery.
+* You do not need to connect the RX of Victron MPPT as the Victron does not receive anything from the OpenDTU-OnBattery.
 * **You need to connect GND from Victron MPPT (Pin 1) to a GND Pin.**
 * **If you are using an ADUM or Levelshifter (explained below),** you also need to connect Power (Pin 4).
 
 ## Wiring Methods
 
-There are multiple options to wire the ESP32 running OpenDUT-OnBattery to a VE.Direct data producer. The wiring is not straight-forward as many Victron devices use 5V logic levels, while the ESP32 uses 3.3V logic levels.
+There are multiple options to wire the ESP32 running OpenDTU-OnBattery to a VE.Direct data producer. The wiring is not straight-forward as many Victron devices use 5V logic levels, while the ESP32 uses 3.3V logic levels.
 
 The following setups were confirmed to be working.
 
@@ -102,7 +102,7 @@ This works even if your VE.Direct data producer uses 5V logic levels since the E
 To protect your ESP32 input, you should use an isolated level shifter 
 [[Wiring Methods-safest-most-preferred](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface#wiring-methods)])
 
-Die "galvanische Trennung" **ADUM1201** zwischen ESP32 und Victron zu installieren ist die bessere Loesung, weil falls eine Sicherung die Erde/Masse des PV-Systems trennt, dann sucht der Victron die "andere verfuegbare Masse" und die wird die deines Ve.Direkt sein.
+Die "galvanische Trennung" **ADUM1201** zwischen ESP32 und Victron zu installieren ist die bessere Lösung, weil falls eine Sicherung die Erde/Masse des PV-Systems trennt, dann sucht der Victron die "andere verfügbare Masse" und die wird die deines VE.Direct sein.
 https://youtu.be/slAlCC5aIq4?t=310
 **IMPORTANT COMMENT** If you are using a Levelshifter or ADUM, *you must* also connect the 5V cable from the Victron. Connecting only GND will not be sufficient. 
 
@@ -121,13 +121,13 @@ https://youtu.be/slAlCC5aIq4?t=310
 > 
 > I created a ve.direct emulator as a small script for Linux.
 > 
-> It does exactly what the BlueSolar 75/15 MPPT controller does, it sends (to serial/usb port, terminal, ...) a data frame every 1s incl. checksum. 
+> It does exactly what the BlueSolar 75/15 MPPT controller does, it sends (to serial/USB port, terminal, ...) a data frame every 1s incl. checksum. 
 > 
 > This might be interesting for people developing a display of some sorts and have no access to a controller, for whatever reason.
 > 
 > Values sent are somewhat randomized (for a good reason) but can be adjusted in the script.
 > 
-> Link to the github repo: 
+> Link to the GitHub repo: 
 > https://github.com/anju0001/ve.direct
 > 
 > I hope it is of some use to people.
@@ -138,7 +138,7 @@ This repo contains a simple BASH script to emulate a Victron BlueSolar 75/15 MPP
 These solar chargers send a text data frame every second with certain values like solar voltage and others.
 For development of a display to show me these values, I needed an emulator because my solar controller was mounted in a shed.
 So this script was born :) You can modify the parameters sent to fit your controller (maybe change the PID then as well). 
-Only a few commandline tools like shuf and stty are needed.
+Only a few command line tools like `shuf` and `stty` are needed.
 The script also calculates the checksum for each frame. Uses the serial interface as parameter, e.g.
 
 ./victron_emulator.sh /dev/ttyUSB1
@@ -159,7 +159,7 @@ cd VICTRON/
 ./victron_emulator.sh /dev/serial0
 
 
-# Toubleshooting
+# Troubleshooting
 
 * Make sure that the VE.Direct socket is not assigned an alternative function. Example: MPPT charge controllers can be configured to output a PWM signal.
 * MPPT charge controllers need to be able to source power from the battery at night, otherwise they are off and will not send messages.
