@@ -8,10 +8,10 @@ Later it does not matter whether PV input or battery input is connected or disco
 You may change the battery voltage any time in the device settings; the special case of 36 V needs to be configured manually this way.<br>
 Beware that the device may get damaged if connected to power having an entirely different voltage (e.g., 48 instead of 24 V).<br>
 
-Though it may be tempting, better not directly connect an inverter to the Victron MPPT load output. Though being short-circuit proof, it may still get damaged by spikes on connect or disconnect. So connect an inverter only indirectly, where the Victron load output could be used to  determine when to automatically switch off the connection on low battery.
+Though it may be tempting, better not directly connect an inverter to the Victron MPPT load output. While being short-circuit proof, it may still get damaged by spikes on connect or disconnect. So connect an inverter only indirectly, where the Victron load output could be used to  determine when to automatically switch off the connection on low battery.
 
 When connecting a solar inverter to a battery, depending on the battery voltage, cable resistance, inverter model, etc.,
-it is usually advisable to perform some kind of soft start. This is because an inrush on its input capacitors may cause damage at least in the long run. Two simple ways of achieving this are:
+it is usually advisable to perform some kind of soft start. This is because a heavy inrush on its input capacitors increases the risk of damage, at least in the long run. Two simple ways of preventing this are:
 * When the PV input is connected during the day such that it has at least MPPT start-up voltage, connect to the Victron (via its battery connector) at first only the inverter in order to pre-charge its capacitors from the PV input. Then, after at least a few seconds, in addition connect the battery.
 * Independent of the Victron MPPT and its PV and battery inputs, connect the inverter to battery at first via a resistor having around 500 ohms that can handle at least 5 W power for pre-charging the capacitors. Then, after a few seconds, the resistor can be bridged using a sufficiently strong switch or circuit breaker, such that the full inverter input power can go over it without loss.
 
