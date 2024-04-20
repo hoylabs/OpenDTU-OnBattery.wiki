@@ -1,5 +1,5 @@
 
-[Victron MPPT charger hints](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-Tipps)
+[Victron MPPT and VE.Direct hints](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-Tipps)
 
 [Victron VE.Direct](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface)
 
