@@ -1,3 +1,18 @@
+### Charging Modes: Bulk - Absortion - Floating
+![Bulk Absorption Float](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/ea0c71fd-b4ff-47a6-98f6-251ef9dded81)
+
+[schlimmchen](https://github.com/schlimmchen) commented [last week](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/470#issuecomment-1741877783)
+
+Im **Bulk** Zustand gibt die Batterie die Spannung vor, die den Strom "schluckt". 
+
+Der Laderegler wechselt von "Alles reinpumpen was geht" (**Bulk**) zu "Regle auf eine feste Spannung" (**Absorption**). 
+
+Im **Absorption** Zustand stellt sich der Strom von selbst ein, weil die Spannung fest ist. 
+
+Wenn der Strom dann klein geworden ist, geht es in den Zustand **Floating**. Dazu muss der Laderegler nichts über die Batterie wissen außer der Zielspannung.
+
+
+***
 
 ### Level Shifter - Optocoupler  
 To protect your ESP32 input, you should use an isolated level shifter 
@@ -10,18 +25,8 @@ https://youtu.be/slAlCC5aIq4?t=310
 
 ***
 
-### Bulk - Absortion - Floating
-![Bulk Absorption Float](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/ea0c71fd-b4ff-47a6-98f6-251ef9dded81)
 
-[schlimmchen](https://github.com/schlimmchen) commented [last week](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/470#issuecomment-1741877783)
-
-Im **Bulk** Zustand gibt die Batterie die Spannung vor, die den Strom "schluckt". 
-
-Der Laderegler wechselt von "Alles reinpumpen was geht" (**Bulk**) zu "Regle auf eine feste Spannung" (**Absorption**). 
-
-Im **Absorption** Zustand stellt sich der Strom von selbst ein, weil die Spannung fest ist. 
-
-Wenn der Strom dann klein geworden ist, geht es in den Zustand **Floating**. Dazu muss der Laderegler nichts über die Batterie wissen außer der Zielspannung.
+![Raspi Serial Port](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/00c503ce-90da-44d1-8a82-fa59686ea357)
 
 
 ***
@@ -68,12 +73,6 @@ _returns Command 'ascii' not found, it can be installed with: **sudo apt install
 ***THIS IS WORKING on the RASPI2*****
 cd VICTRON/
 ./victron_emulator.sh /dev/serial0
-
-
-***
-
-
-![Raspi Serial Port](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/00c503ce-90da-44d1-8a82-fa59686ea357)
 
 
 ***
