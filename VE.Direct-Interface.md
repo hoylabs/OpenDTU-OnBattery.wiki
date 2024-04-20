@@ -1,10 +1,10 @@
-**IMPORTANT NOTICE:** As of the new Firmware Version 2024.03.23, OpenDTU-OnBattery can control **two** Victron MPPTs
+**Note:** Since firmware version 2024.03.23, OpenDTU-OnBattery can control **two** Victron MPPTs.
 
 Each Victron MPPT has to be connected by its own VE.Direct cable (more details below).
 
 You need to define TX,RX Pinout for each of the cables separately:
 
-Analogue to **victron.rx** and **victron.tx** for the first, add **victron.rx2** and **victron.tx2** for the the second MPPT
+Analogue to **victron.rx** and **victron.tx** for the first, add **victron.rx2** and **victron.tx2** for the the second MPPT.
 
 # Interface Use
 
