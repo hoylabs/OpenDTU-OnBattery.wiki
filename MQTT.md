@@ -105,10 +105,6 @@ When using the web application to change DPL settings, the DPL mode will be rese
 Three modes are implemented:
 * **0** - Normal operation: The Power Limiter works as configured through the web application.
 * **1** - Fully disable with inverter shut down: The inverter is shut down and afterwards the Power Limiter stops operating, as if it was disabled in the web application. Note that this means that the inverter can start producing power if the web application or an MQTT topic is used to control it.
-* **2** - Unconditional Solar Passthrough: The power limit is set such that all
-  solar power (adjusted for efficiency) is fed into the home. This is done
-  irrespective of grid consumption and without consuming energy from the
-  battery, which is the key difference to the regular Power Limiter Solar
-  Passthrouh feature. Essentially, the inverter mimics the behavior of a
-  traditional, non-smart inverter. This can be particularly useful in scenarios
-  where solar power is better stored elsewhere, such as in an electric car.
+* **2** - Unconditional Full Solar-Passthrough: The power limit is set such that all available solar power is fed into the home, irrespective of grid consumption. Essentially, the inverter mimics the behavior of a traditional, non-smart inverter. Depending on your configuration, the inverter's limit is set to the following:
+  1. **Inverter is powered by a battery**: The inverter's limit is set to the solar power output (VE.Direct interface), adjusted for efficiency, such that no energy from the battery is consumed. Note that if VE.Direct is disabled or the data is outdated, the inverter is shut down instead. This mode can be particularly useful in scenarios where solar power is better stored elsewhere, such as in an electric car.
+  2. **Inverter is powered by solar modules**: The inverter's limit is set to the upper limit configured in the DPL settings (starting from releases 2024.04.xx).
