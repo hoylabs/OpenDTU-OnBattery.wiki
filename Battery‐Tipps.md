@@ -145,3 +145,72 @@ Also, the charging process has some losses. If we take for example a 90% efficie
 >Note that you must remove the resistor after pre-charging the capacitors.
 After a disconnect, I use a fuse/switch to connect the inverter to the battery with a resistor (~1Ohm) in series. Pre-charging does not take long (give it two seconds). I then enable another fuse/switch, which establishes the direct connection. The pre-charge-switch must be disconnected afterwards.
 
+### Why Pre-charging is so important
+
+rs3hc made some testing and shared his thoughts 
+
+(to be translated into English soon)
+
+Wir sind uns einig, das Problem beim direkten Verbinden des Akkus ist der hohe Ladestrom der Elkos.
+Dieser resultiert aus dem "Innenwiderstand" des Hoymiles, der Kabelverbindung und dem Innenwiderstand der Batterie.
+
+Das einzige was wir halbwegs kennen ist der Kabelwiderstand und der der Batterie.
+
+Eine ordentliche AGM Batterie hat einen Innenwiderstand von 10-30 mOhm. (0,03 Ohm fürs bessere Rechnen)
+bei 4 Akkus (48V) hast du 120 mOhm (0,12 Ohm)
+Bei einem 48V System und voll geladenen Akkus hast du eine Spannung ca 54-56 V.
+
+Jetzt gehen wir mal einem vernünftigen aber kurzen Leitungsweg aus.
+**2m am Plus und 2m am Minus mit gutem 6 qmm.**
+Da hast du einen **Leitungswiderstand von nur 11,3 mOhm (0,0113 Ohm).**
+
+
+
+Den Widerstand vom Lasttrenner oder Sicherung lasse ich jetzt mal gekonnt bei Seite :D .
+
+Das heist, abseits vom Hoymiles haben wir rechnerisch den 54V nur 0,1313 Ohm entgegenzusetzen.
+
+Hier kommen wir zu einem Kurzschlussstrom von 426,5 A !!
+
+**Ich bin mal zu meinem HMS-600-2T gewandert und habe mal die Elkos gemessen --> 11,85 mF**
+
+![01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/4cdd5ef7-1555-475f-93ba-cd171edb84ca)
+
+Dann habe ich mal den Widerstand eines PV-Eingangs gemessen.
+Der Wiederstand steigt mit der Aufladung des Elkos und der Versorgung der Steuerelektronik dahinter.
+
+Den ersten Messwert hatte ich nach ca 0,5s mit 28,54 Ohm und nach einer Sekunde schon über 150 Ohm und nach 3 Sekunden über 380 Ohm.
+
+`Hier muss man aber die Trägheit der Messtechnik mit einbeziehen und das, obwohl ich die Range schon vorgewählt hatte.`
+
+Ich bin mir sicher, dass der Anfangswiderstand um einiges geringer sein wird.
+In den ersten Nano/Milli-Sekunden ist der Widerstand faktisch nahe Null.
+
+Daher denke ich dass der Anfängliche Ladestrom locker über 100A liegen dürfte, dass ich aber ohne Hochstromzange mit Inrush-Messung nicht nachweisen kann.
+
+Das Video dazu habe ich hier in Drive hochgeladen ([Link](https://drive.google.com/file/d/1EhoR98hbUwEHZnEwWGZFv9qPDwi8WLz7/view?usp=sharing))
+
+https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/82733731-b152-4445-9a99-754b6b0f0652
+
+Ich habe im Netz noch ein paar Fotos vom Innenleben samt Elkos des HM-800 gefunden.
+
+![02](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/51876314-fae0-45d3-af7f-e4cb732a237a)
+
+Beim 800er sind je Eingang 4x 2.700 uF für 63V, ergeben 10.800 uF
+Das deckt sich mit dem gemessenen und dem +-20% Rating.
+
+Auf den Fotos sieht man schön, dass nach den Lötstellen der String-Eingänge direkt die Elkos kommen.
+
+Ich denke da ist viel Glück dabei, wenn man die Batterie ohne Vorladung zuschaltet.
+
+Auf jeden Fall geht es sehr auf die Haltbarkeit der Elkos.
+
+**Fazit**
+Bei AGM Akkus würde ich wie folgt vorgehen:
+- Den WR an den Victron MPPT schalten.
+- Die PV Strings am Victrom MPPT zuschalten.
+- Jetzt fährt der MTTP hoch und startet sanft den WR.
+- Bitte in der App des Victron SmartSolar MPPT prüfen welche Systemspannung eingestellt ist!!!
+- nun die Batterie zuschalten
+
+
