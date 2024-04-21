@@ -91,12 +91,33 @@ Only OpenDTU-OnBattery specific topics are documented here. Refer to [the upstre
 
 ## Power Limiter topics
 
+### Battery Thresholds
+
+If the inverter is solar-powered, none of the thresholds are published and publishing to the respective `cmd` topic has no effect.
+
+Note that, depending on your settings, some of the thresholds might have no effect. Refer to the [DPL documentation](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter) to understand the thresholds.
+
+| Topic | Limitation |
+| ----- | ---------- |
+| powerlimiter/status/threshold/voltage/start | |
+| powerlimiter/status/threshold/voltage/stop | |
+| powerlimiter/status/threshold/voltage/full_solar_passthrough_start | Not published if VE.Direct not enabled |
+| powerlimiter/status/threshold/voltage/full_solar_passthrough_stop | Not published if VE.Direct not enabled |
+| powerlimiter/status/threshold/soc/start | Not published if no battery interface configured or SoC is set to be ignored |
+| powerlimiter/status/threshold/soc/stop | Not published if no battery interface configured or SoC is set to be ignored |
+| powerlimiter/status/threshold/soc/full_solar_passthrough | Not published if no battery interface configured or SoC is set to be ignored or VE.Direct not enabled |
+
+All thresholds have respective `cmd` topics (replace `status` with `cmd`), which allow to override the threshold. The overrides are non-persistent, unless the Web API/UI is used to save the DPL settings (the DPL settings will show the override values).
+
+Example: Use topic "powerlimiter/**cmd**/threshold/voltage/start" to override the battery discharge cycle start voltage threshold.
+
+### Mode
 | Topic                                   | R / W | Description                                          | Value                      |
 | --------------------------------------- | ----- | ---------------------------------------------------- | -------------------------- |
 | powerlimiter/cmd/mode                   | W     | Power Limiter operation mode                         | see below                  |
 | powerlimiter/status/mode                | R     | Get Power Limiter operation mode                     | see below                  |
 
-Setting any of these modes through MQTT has *no* effect if the Power Limiter is
+Setting any a mode through MQTT has *no* effect if the Power Limiter is
 disabled by configuration in the web application. The Power Limiter will stay
 off in that case.
 
