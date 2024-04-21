@@ -129,3 +129,9 @@ Three modes are implemented:
 * **2** - Unconditional Full Solar-Passthrough: The power limit is set such that all available solar power is fed into the home, irrespective of grid consumption. Essentially, the inverter mimics the behavior of a traditional, non-smart inverter. Depending on your configuration, the inverter's limit is set to the following:
   1. **Inverter is powered by a battery**: The inverter's limit is set to the solar power output (VE.Direct interface), adjusted for efficiency, such that no energy from the battery is consumed. Note that if VE.Direct is disabled or the data is outdated, the inverter is shut down instead. This mode can be particularly useful in scenarios where solar power is better stored elsewhere, such as in an electric car.
   2. **Inverter is powered by solar modules**: The inverter's limit is set to the upper limit configured in the DPL settings (starting from releases 2024.04.xx).
+
+### Timeout Counter (starting from releases 2024.04.xx)
+
+The DPL counts the amount of times an attempt to configure the inverter to a particular state times out. This counter is used to decide to sent an inverter restart command, hoping to "revive" the inverter. If the counter keeps increasing even after multiple restart commands have been issued, the ESP restarts as a last resort. The thresholds to perform these actions are hard coded to 10 and 20 timeouts, respectively.
+
+Topic `powerlimiter/status/inverter_update_timeouts` can be monitored to be alerted by these timeouts.
