@@ -11,15 +11,7 @@ Note: After a reboot the battery is assumed to be in a charge cycle unless the S
 
 # Settings
 
-* Target grid consumption specifies the power to be either consumed from the grid (when set to a positive value) or to be fed back into the grid (when set to a negative value). The DPL steers the inverter such that this value is achieved at the power meter.
-* The hysteresis value helps optimize communication with the inverter by skipping unnecessary power limit updates. An update is only sent if the absolute difference between the newly computed power limit and the limit reported by the inverter matches or exceeds the hysteresis value. This approach can conserve both airtime and CPU resources.
-* The target inverter is the one that will be controlled by the power limiter. The power limiter can only control a single inverter at this point in time.
-* The lower power limit value is setup prior to shutting down the inverter for any reason. If the calculated target limit value is less than the lower power limit, the inverter will also be shut down, **unless** the inverter is setup by the respective switch to be connected to solar panels (rather than a battery).
-* The upper power limit constrains the limit value which may be setup at the inverter. However, a higher limit may be setup if your inverter 
-* Inverter is behind power meter: Select this if your inverter power is measured by the power meter. This is typically the case.
-* Battery start and stop thresholds can be configured using voltage and / or State of Charge (SoC) values. SoC values are reported by a compatible battery interface, (Pylontech battery, JK BMS, Victron SmartShunt, MQTT). SoC values are always preferred, if available, and voltage thresholds are used as a fallback.
-
-(you can see a schreenshot of the settings (in German) at the bottom of this page)
+A screenshot (in German) is at the end of this page, followed by an English/German description of the settings. 
 
 ### (Full) Solar Passthrough
 
