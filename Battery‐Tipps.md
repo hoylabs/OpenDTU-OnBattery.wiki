@@ -138,6 +138,8 @@ Also, the charging process has some losses. If we take for example a 90% efficie
 
 (I park this comment here before it gets lost...)
 
+If you have a battery that does not have a "Soft-Start" function, it is important ot know this:
+
 > If the BMS cuts the connection to protect the battery, e.g., because of overcharging, you will need to pre-charge, unless your charge controller is still alive and outputs a respective voltage/current to feed the inverter.
 > This is a tricky problem. The consensus is to avoid BMS intervention (for a couple of reasons) whenever possible.
 > I had the BMS reconnect the battery after some problem went away by itself, and the fuse blew. Not ideal.
@@ -213,4 +215,4 @@ Bei AGM Akkus würde ich wie folgt vorgehen:
 - Bitte in der App des Victron SmartSolar MPPT prüfen welche Systemspannung eingestellt ist!!!
 - nun die Batterie zuschalten
 
-
+Note: If you have a battery that has a "Soft-Start" function, you do not need to do the above
