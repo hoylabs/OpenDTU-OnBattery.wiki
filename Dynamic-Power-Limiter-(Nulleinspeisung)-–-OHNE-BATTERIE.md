@@ -6,7 +6,7 @@ Other DPL settings (those that are still presented when this switch is enabled),
 
 ### IMPORTANT NOTE FOR USERS UPDATING THEIR SYSTEM FROM PREVIOUS VERSIONS
 
-If you had already set the parameters for "operation without a battery" with previous Firmaware versions and set the threshold values for battery utilisation to 0 or 1
+If you had already set the parameters for "operation without a battery" with previous Firmware versions and set the threshold values for battery utilisation to 0 or 1
 
 ![temp](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0ded6363-4871-4fd6-951b-af812d269b14)
 
