@@ -68,6 +68,8 @@ Subsequently the JSON Pfad you need to enter is:
 
 ![Power Meter Tasmota 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/9c8d0e33-ee42-41d2-9dd3-d5208da1f489)
 
+### Important for TASMOTA users
+
 Some users have mentioned that their Tasmota report spikes from time to time https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/851
 
 There is a solution to it: Changing the descriptor to send with every change of values:
