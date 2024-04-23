@@ -107,7 +107,7 @@ Sample files for some boards are provided as part of the project's [GIT code rep
         }
     },
     {
-        "name": "OpenDTU FUSION v2 + 2xVictron MPPT + Victron SmartShunt",
+        "name": "OpenDTU FUSION v2 + 2xVictron MPPT + Victron SmartShunt (currently not supported; see #Known Limitations)",
         "nrf24": {
             "miso": 48,
             "mosi": 35,
@@ -211,6 +211,10 @@ VE.Direct cable connection (red/white cables) is shown as "Direct" cable, instea
         }
     },
 ```
+
+## Known Limitations
+###2xVictron MPPT + Victron SmartShunt
+Using 2 Victron MPPT and a Victron SmartShunt connected via VE.Direct is currently not supported. It is limited to the number of UART-Interfaces (for ESP32) and the lack of software-support for other hardwares.
 
 ## Other Information
 
