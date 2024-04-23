@@ -35,3 +35,18 @@ All housing parts of the system must be connected to an earthing bar, as well as
 **The Hoymiles inverter also has a screw for earthing.**
 The earthing bar is then connected to the earthing, in the house this would be the potential equalisation bar.
 The positive and negative poles of both the battery and the solar panel cables are not earthed - they should be potential-free!
+
+## Slow Response rate when Hoymiles adjusts its power
+
+There has been a case of a member noticing a very long time required until the inverter lowered its power in order to match the Dynamic Power Limiter's values.
+
+If you experience such a situation, you may need to check the Power Ramp Rate (PRR) values under Active Power Control.
+
+Power Ramp Rate should be between 0.33% und 100% of the total power of your inverter per Second. For example, for a HM-1000, a Power Ramp Rate of 10% per second means that the inverter can adjust at a rate of 100W per second.
+
+You can find the Power Ramp Rate by selecting **Show Grid Profile** and expanding the **Active Control Panel**  
+![Active Power Control - Power Ramp Rate](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b6cfd894-daa4-4189-bf02-741debd131fe)
+
+Users with a Hoymiles Installer account can modify the Power Ramp Rate
+
+
