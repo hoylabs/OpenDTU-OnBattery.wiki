@@ -213,7 +213,7 @@ VE.Direct cable connection (red/white cables) is shown as "Direct" cable, instea
 ```
 
 ## Known Limitations
-###2xVictron MPPT + Victron SmartShunt
+### 2xVictron MPPT + Victron SmartShunt
 Using 2 Victron MPPT and a Victron SmartShunt connected via VE.Direct is currently not supported. It is limited to the number of UART-Interfaces (for ESP32) and the lack of software-support for other hardwares.
 
 ## Other Information
