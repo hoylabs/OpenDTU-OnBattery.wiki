@@ -125,6 +125,10 @@ Messages like this imply that your MQTT Server refused the connection
 > 17:35:58.168  Disconnect reason:TCP_DISCONNECTED
 
 
+### Tiber
 
+A member has extended the "HTTP(S) + JSON" Power Meter (https://github.com/helgeerbe/OpenDTU-OnBattery/pull/153) to support the [Tibber Pulse](https://tibber.com/de/store/produkt/pulse-ir). The current power drawn from the grid is fetched using the local web server from the Tibber Bridge. No external requests through the internet (Tibber API).
+
+Instructions on how to enable the web server permanently are also included in German and English: [915](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/915)
 
 
