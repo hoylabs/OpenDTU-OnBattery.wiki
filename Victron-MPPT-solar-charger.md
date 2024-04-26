@@ -6,11 +6,14 @@ Later it does not matter whether PV input or battery input is connected or disco
 You may change the battery voltage any time in the device settings; the special case of 36 V needs to be configured manually this way.<br>
 Beware that the device may get damaged if connected to power having an entirely different voltage (e.g., 48 instead of 24).<br>
 
-Though it may be tempting, better not directly connect an inverter to the Victron MPPT load output. While being short-circuit proof, it may still get damaged by spikes on connect or disconnect. So connect an inverter only indirectly, where the Victron load output could be used to  determine when to automatically switch off the connection on low battery.
+Though it may be tempting, better not directly connect an inverter to the Victron MPPT load output. While being short-circuit proof, it may still get damaged by spikes on connect or disconnect. So connect an inverter only indirectly (via the battery connectors), where the Victron load output could be used to determine when to automatically switch off the connection on low battery.
 
-When connecting a solar inverter to both the Victron and a battery, 
-it is usually advisable (depending on the battery voltage, cable resistance, inverter model, etc.) 
-to perform some kind of soft start. This is because a heavy inrush current on its input capacitors increases the risk of damage, at least in the long run. Simple ways of preventing this are:
+Note: When connecting the MPPT input of a solar inverter (or any other form of DC-DC-converter) more or less directly to a battery, 
+even with a BMS and a circuit breaker (or some other form of fuse) in between that is supposed to limit the current, 
+its input capacitors cause a heavy inrush current for few milliseconds.<br>
+Depending on the battery, BMS, cable resistance, inverter model, etc., its [peak within the first millisecond can be around 250 amps](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/528#discussioncomment-9215765).
+Also because a spark can be observed when connecting, many people believe that this is not safe and at least increases the risk of damage in the long run. Yet transient currents are not critical to capacitors, and also the internal input wiring of solar inverters is pretty solid, such that precautions regarding the inrush current are not really needed.<br>
+In case you still prefer to perform some kind of soft start, simple ways of doing so include:
 * If the battery has a soft start capability, use that.
 * When the PV input is connected during the day such that it has at least MPPT start-up voltage, connect to the Victron at first only the inverter in order to pre-charge its capacitors from the PV input. Then, after (at least) a few seconds, in addition connect the battery.
 * Independent of the Victron MPPT and its PV and battery inputs, connect the inverter to the battery at first via a resistor having around 500 ohms that can handle at least 5 W power for pre-charging the capacitors. Then, after some 5 seconds per input line used, the resistor can be safely bridged using a sufficiently strong switch or circuit breaker, such that the full inverter input power can go over it without loss.
