@@ -54,3 +54,4 @@
 * [[Cable length(s) between battery and inverter|Cable-length(s)-between-battery-and-inverter]]
 * [[Kabellänge(n) zwischen Batterie und Wechselrichter|Kabellänge(n)-zwischen-Batterie-und-Wechselrichter]]
 * [[Diodes ‐ Bypass vs. Blocking Diodes|Diodes-‐-Bypass-vs.-Blocking-Diodes]]
+* [[Impact of high start-currents to the inverter|Impact-of-high-start-currents-to-the-inverter]]
