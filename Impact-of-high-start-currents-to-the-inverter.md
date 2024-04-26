@@ -41,3 +41,16 @@ Andererseits ist der Einschaltimpuls ja keine Dauerbelastung.
 
 Wie viel kann/sollte man einem solchen Kondensator da maximal zumuten, ohne dass die Lebenserwartung deutlich sinkt?
 
+***
+
+Warning! This does not mean that, as other members have experienced: dass eine 64A Sicherung auslöst beim Zuschalten eines 48V Systems an einen HM-1500
+
+Das ist ist kein Widerspruch zum o.g. Ergebnis, und wie folgt zu erklären:
+
+Ein Leitungsschutzschalter ist deutlich flinker als eine simple Sicherung
+und sollte je nach [Auslösecharakteristik](https://de.wikipedia.org/wiki/Leitungsschutzschalter#Ausl%C3%B6secharakteristik) bei einem Vielfachen des Nennstroms spätestens nach ein paar Millisekunden auslösen.
+
+Offenbar sind einige 63 A LSS empfindlich genug, um auch bei sehr kurzzeitigen (1-2 ms) Strömen von über 200 A auszulösen.
+
+***
+
