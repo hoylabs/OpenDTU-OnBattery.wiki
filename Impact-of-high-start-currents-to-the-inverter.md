@@ -53,4 +53,8 @@ und sollte je nach [Auslösecharakteristik](https://de.wikipedia.org/wiki/Leitun
 Offenbar sind einige 63 A LSS empfindlich genug, um auch bei sehr kurzzeitigen (1-2 ms) Strömen von über 200 A auszulösen.
 
 ***
+Ich hab mir inzwischen mal nen hübschen kleinen 16 A LSS geholt und gerade an meinem 24 V System ausprobiert:
+Bei ganz entladenen Elkos meines HM-300 löst der, wie man schon vermuten konnte, beim Anschließen aus.
+Aber wenn ich ihn dann wieder einschalte, bleibt er drin - weil sich die Elkos davor schon genug aufgeladen haben.
+***
 
