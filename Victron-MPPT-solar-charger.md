@@ -16,7 +16,7 @@ Also because a spark can be observed when connecting, many people believe that t
 In case you still prefer to perform some kind of soft start, simple ways of doing so include:
 * If the battery has a soft start capability, use that.
 * When the PV input is connected during the day such that it has at least MPPT start-up voltage, connect to the Victron at first only the inverter in order to pre-charge its capacitors from the PV input. Then, after (at least) a few seconds, in addition connect the battery.
-* Independent of the Victron MPPT and its PV and battery inputs, connect the inverter to the battery at first via a resistor having around 200 to 500 ohms that can handle at least 5 W power for pre-charging the capacitors. Then, after some 5 seconds per input line used, the resistor can be safely replaced or bridged using a sufficiently strong switch or circuit breaker, such that the full inverter input power can go over it without loss.
+* Independent of the Victron MPPT and its PV and battery inputs, connect the inverter to the battery at first via a resistor having around 200 to 500 ohms that can handle at least 5 W power for pre-charging the capacitors. Then, after a few seconds per input line used, the resistor can be replaced or bridged using a sufficiently strong switch or circuit breaker, such that the full inverter input power may flow without loss.
 
 For the serial VE.Direct data interface and its connection see [Victron VE.Direct](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface).
 
