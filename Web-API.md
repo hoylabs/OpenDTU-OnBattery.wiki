@@ -72,6 +72,7 @@ You can "talk" to the OpenDTU with a command line tool like `curl`. The output i
 #### Get current livedata
 
 ```bash
+As of Firmware 24.02.12
 $ curl http://192.168.10.10/api/livedata/status
 {"inverters":[{"serial":"xxxxxx","name":"Batterie","order":0,"data_age":13,"poll_enabled":true,"reachable":true,"producing":false,"limit_relative":3,"limit_absolute":45},{"serial":"xxxxx","name":"Testanlage Garten","order":0,"data_age":22,"poll_enabled":true,"reachable":true,"producing":true,"limit_relative":100,"limit_absolute":800},{"serial":"xxxxxx","name":"Testanlage Garten2","order":0,"data_age":0,"poll_enabled":true,"reachable":true,"producing":true,"limit_relative":100,"limit_absolute":800}],"total":{"Power":{"v":373.7000122,"u":"W","d":1},"YieldDay":{"v":612,"u":"Wh","d":0},"YieldTotal":{"v":2487.555176,"u":"kWh","d":3}},"hints":{"time_sync":false,"radio_problem":false,"default_password":true},"vedirect":{"enabled":true,"total":{"Power":{"v":451,"u":"W","d":1},"YieldDay":{"v":190,"u":"Wh","d":0},"YieldTotal":{"v":389.4400024,"u":"kWh","d":2}}},"huawei":{"enabled":false},"battery":{"enabled":true,"soc":{"v":13,"u":"%","d":0}},"power_meter":{"enabled":true,"Power":{"v":-213,"u":"W","d":1}}}
 ```
