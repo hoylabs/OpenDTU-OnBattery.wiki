@@ -466,37 +466,204 @@ $ curl --no-progress-meter http://192.168.10.10/api/livedata/status | jq
 The eventlog can be fetched with the inverter serial number as parameter:
 
 ```bash
+As of Firmware 24.02.12
 $ curl --no-progress-meter http://192.168.10.10/api/eventlog/status?inv=11418186xxxx | jq
 {
-  "11418186xxxx": {
-    "count": 4,
-    "events": [
-      {
-        "message_id": 1,
-        "message": "Inverter start",
-        "start_time": 28028,
-        "end_time": 28028
-      },
-      {
-        "message_id": 209,
-        "message": "PV-1: No input",
-        "start_time": 28036,
-        "end_time": 0
-      },
-      {
-        "message_id": 2,
-        "message": "DTU command failed",
-        "start_time": 28092,
-        "end_time": 28092
-      },
-      {
-        "message_id": 207,
-        "message": "MPPT-A: Input undervoltage",
-        "start_time": 28336,
-        "end_time": 0
-      }
-    ]
-  }
+    "inverters": [
+        {
+            "serial": "1141818xxxx",
+            "name": "HM800 Testanlage Garten",
+            "order": 1,
+            "data_age": 33,
+            "poll_enabled": true,
+            "reachable": true,
+            "producing": true,
+            "limit_relative": 100,
+            "limit_absolute": 800,
+            "AC": {
+                "0": {
+                    "Power": {
+                        "v": 71.90000153,
+                        "u": "W",
+                        "d": 1
+                    },
+                    "Voltage": {
+                        "v": 242.6000061,
+                        "u": "V",
+                        "d": 1
+                    },
+                    "Current": {
+                        "v": 0.300000012,
+                        "u": "A",
+                        "d": 2
+                    },
+                    "Frequency": {
+                        "v": 50.00999832,
+                        "u": "Hz",
+                        "d": 2
+                    },
+                    "PowerFactor": {
+                        "v": 1,
+                        "u": "",
+                        "d": 3
+                    },
+                    "ReactivePower": {
+                        "v": 0,
+                        "u": "var",
+                        "d": 1
+                    }
+                }
+            },
+            "DC": {
+                "0": {
+                    "name": {
+                        "u": "Input1"
+                    },
+                    "Power": {
+                        "v": 35.20000076,
+                        "u": "W",
+                        "d": 1
+                    },
+                    "Voltage": {
+                        "v": 30.60000038,
+                        "u": "V",
+                        "d": 1
+                    },
+                    "Current": {
+                        "v": 1.149999976,
+                        "u": "A",
+                        "d": 2
+                    },
+                    "YieldDay": {
+                        "v": 561,
+                        "u": "Wh",
+                        "d": 0
+                    },
+                    "YieldTotal": {
+                        "v": 463.5859985,
+                        "u": "kWh",
+                        "d": 3
+                    },
+                    "Irradiation": {
+                        "v": 8.800000191,
+                        "u": "%",
+                        "d": 3,
+                        "max": 400
+                    }
+                },
+                "1": {
+                    "name": {
+                        "u": "Input2"
+                    },
+                    "Power": {
+                        "v": 40.29999924,
+                        "u": "W",
+                        "d": 1
+                    },
+                    "Voltage": {
+                        "v": 30.60000038,
+                        "u": "V",
+                        "d": 1
+                    },
+                    "Current": {
+                        "v": 1.320000052,
+                        "u": "A",
+                        "d": 2
+                    },
+                    "YieldDay": {
+                        "v": 618,
+                        "u": "Wh",
+                        "d": 0
+                    },
+                    "YieldTotal": {
+                        "v": 351.1589966,
+                        "u": "kWh",
+                        "d": 3
+                    },
+                    "Irradiation": {
+                        "v": 10.07499981,
+                        "u": "%",
+                        "d": 3,
+                        "max": 400
+                    }
+                }
+            },
+            "INV": {
+                "0": {
+                    "Power DC": {
+                        "v": 75.5,
+                        "u": "W",
+                        "d": 1
+                    },
+                    "YieldDay": {
+                        "v": 1179,
+                        "u": "Wh",
+                        "d": 0
+                    },
+                    "YieldTotal": {
+                        "v": 814.7449951,
+                        "u": "kWh",
+                        "d": 3
+                    },
+                    "Temperature": {
+                        "v": 20.20000076,
+                        "u": "°C",
+                        "d": 1
+                    },
+                    "Efficiency": {
+                        "v": 95.23178864,
+                        "u": "%",
+                        "d": 3
+                    }
+                }
+            },
+            "events": 1
+        }
+    ],
+    "total": {
+        "Power": {
+            "v": 71.90000153,
+            "u": "W",
+            "d": 1
+        },
+        "YieldDay": {
+            "v": 1599,
+            "u": "Wh",
+            "d": 0
+        },
+        "YieldTotal": {
+            "v": 815.164978,
+            "u": "kWh",
+            "d": 3
+        }
+    },
+    "hints": {
+        "time_sync": false,
+        "radio_problem": false,
+        "default_password": true
+    },
+    "vedirect": {
+        "enabled": false
+    },
+    "huawei": {
+        "enabled": false
+    },
+    "battery": {
+        "enabled": true,
+        "soc": {
+            "v": 22,
+            "u": "%",
+            "d": 0
+        }
+    },
+    "power_meter": {
+        "enabled": true,
+        "Power": {
+            "v": 0,
+            "u": "W",
+            "d": 1
+        }
+    }
 }
 ```
 
