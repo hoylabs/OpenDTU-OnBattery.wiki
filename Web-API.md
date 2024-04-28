@@ -60,6 +60,10 @@ This list may be incomplete
 - If you want to investigate the web api communication, a good tool is [Postman](https://www.postman.com/)
 - Settings API require username and password provided with Basic Authentication credentials
 - If you disable the readonly access to the web API, every endpoint requires authentication
+- As Release v24.2.12, there was a change in order to reduce the heap usage: Now it is necessary to send the inverters one by one (instead of al of them together as a huge response): 
+   - A simple call to `/api/livedata/status` returns just some very general information. 
+   - If detailed inverter information are required the inverter serial number has to appended `?inv=<serial number>`.
+   - The websocket also returns only one inverter at a time. It as to be assembled at client side.
 
 ### Get information
 
