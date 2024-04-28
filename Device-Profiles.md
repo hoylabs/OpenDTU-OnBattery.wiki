@@ -213,8 +213,10 @@ VE.Direct cable connection (red/white cables) is shown as "Direct" cable, instea
 ```
 
 ## Known Limitations
-### 2xVictron MPPT + Victron SmartShunt
-Using 2 Victron MPPT and a Victron SmartShunt connected via VE.Direct is currently not supported. It is limited to the number of UART-Interfaces (for ESP32) and the lack of software-support for other hardwares.
+### 2xVictron MPPT + (Victron SmartShunt or JK BMS)
+Even though support for two Victron SmartSolar MPPTs is implemented, using both **and** a serial battery interface (Victron SmartShunt or JK BMS) at the same time is currently not supported on all platforms. All of these peripherals (currently) need a hardware serial port, and since ESP32 provide only three, where one is reserved for serial messages/debugging and programming, there is a resource conflict: The second VE.Direct MPPT will collide with the serial battery interface.
+
+There is one exception: On ESP32 with integrated USB CDC support (S3 and C3) and where said support is used to print serial messages and for programming, UART0 is used by the serial battery interface instead of UART2. Firmware builds `generic_esp32s3_usb` (starting from version 2024.04.xx and newer) are hence capable of handling two VE.Direct MPPT and a serial battery interface.
 
 ## Other Information
 
