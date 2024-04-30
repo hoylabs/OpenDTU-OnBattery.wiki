@@ -45,23 +45,22 @@ This project is still under development and adds following features:
 
 ## Examples (illustrative)
 
-zero feed-in ("Nulleinspeisung")
+Zero feed-in ("Nulleinspeisung")
 
-![Schematic01 Nulleinspeisung](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0a8ff327-a3b9-4ce1-85fa-5c28a90e2d2a)
+![Schematic01 zero feed-in](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0a8ff327-a3b9-4ce1-85fa-5c28a90e2d2a)
 
-With Battery and DC charging with (up to two) Victron MPPT and (optional) Victron SmartShunt
-`(Note: Due to the limitation of most ESP32 boards, you can only use two out of three Victron units, i.e. two Victron MPPTs OR, one Victron MPPT and the Victron SmartShunt. You can not use two Victron MPPTs and one Victron SmartShunt at the same time).`
+With Battery and DC charging via (up to two) Victron MPPT and (optional) Victron SmartShunt<br>
+_Note: Due to the limitation of most ESP32 boards, you can only use two out of three Victron units, i.e. two Victron MPPTs or one Victron MPPT and a Victron SmartShunt. You can not use two Victron MPPTs and a Victron SmartShunt at the same time._
 
-![Schematic02 - eBay how to charge a System with VICTRON+Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/402f3fc5-ea4d-4469-9c1b-c8428bb6ea6f)
+![Schematic02 - VICTRON+Battery](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/402f3fc5-ea4d-4469-9c1b-c8428bb6ea6f)
 
-With Pylontech Battery and DC charging with (up to two) Victron MPPT
+With Pylontech Battery and DC charging via (up to two) Victron MPPT
 
-![Schematic03 - eBay how to charge a System with VICTRON+PYLONTECH ](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/48123826-1988-42f9-a702-91db203729f4)
+![Schematic03 - VICTRON+Pylontech](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/48123826-1988-42f9-a702-91db203729f4)
 
-With Battery and AC charging with Huawei Rectifier
+With Battery and AC charging via Huawei Rectifier
 
-![Schematic04 how to charge a System with HuaweiR4850](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/32bfe0f0-b07b-400c-b95c-8f1606671cd3)
-
+![Schematic04 HuaweiR4850+Pylontech](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/32bfe0f0-b07b-400c-b95c-8f1606671cd3)
 
   
 ## Documentation
