@@ -20,6 +20,11 @@ In case you still prefer to perform some kind of soft start, simple ways of doin
 
 For the serial VE.Direct data interface and its connection see [Victron VE.Direct](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface).
 
+Note: It is better to buy a VICTRON MPPT SmartSolar instaed of a BlueSolar as the former has integrated Bluetooth.
+
+If you have a BlueSolar version, you may need to buy a [VE.Direct Bluetooth Smart dongle](https://www.victronenergy.com/communication-centres/ve-direct-bluetooth-smart-dongle) in order to enter key setup parameters to the MPPT using your phone. You can disconnect the blutooth dongle after programming in order to connect the MPPT to the OpenDTU-OnBattery.
+
+Alternatively, you can avoid all the above and use the pre programmed lifepo4 profile.
 ***
 
 ![Victron 100-20 bis 150-35 Max Limits PV input](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/aee85520-d34f-4658-ae89-f5fa554ec34e)
