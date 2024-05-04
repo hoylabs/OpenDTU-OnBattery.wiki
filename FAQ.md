@@ -60,10 +60,7 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-battery-charger
 Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is not supported at the moment https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
 
 ***
-## Can OpenDTU-onBattery handle the information of multiple Victron MPPTs?
 
-As of Firmware 2024.03.23, OpenDTUonBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
-***
 ## Do I need separate Victron MPPTs if I place my Solar Panels in different directions? (the infamous East/West Question)
 You do not need to have separate Victron MPPTs for each direction.
 
