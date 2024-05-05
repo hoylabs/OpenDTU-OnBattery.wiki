@@ -125,10 +125,26 @@ Messages like this imply that your MQTT Server refused the connection
 > 17:35:58.168  Disconnect reason:TCP_DISCONNECTED
 
 
-### Tiber
+### Tibber Pulse
 
 A member has extended the "HTTP(S) + JSON" Power Meter (https://github.com/helgeerbe/OpenDTU-OnBattery/pull/153) to support the [Tibber Pulse](https://tibber.com/de/store/produkt/pulse-ir). The current power drawn from the grid is fetched using the local web server from the Tibber Bridge. No external requests through the internet (Tibber API).
 
-Instructions on how to enable the web server permanently are also included in German and English: [915](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/915)
+To ensure that the consumption values from the Tibber Pulse are always up-to-date and can be read out independently of an Internet connection, the local web server of the Tibber Bridge must be permanently activated.
 
+**Activate the Tibber Bridge web server permanently:**
+1. Make a note of the password on the bridge (it is on the QR code), e.g. ABCD-AA11.
+2. Pull out the bridge, plug it in for approx. 1-2 seconds, pull it out and plug it in again.
+3. The ring should now light up green. (No worries, no settings will be lost!).
+4. Connect to the WLAN network 'TibberBridge', the password to be entered is the password noted above.
+5. Once the connection has been established, open http://10.133.70.1/params/ in your browser.
+6. The user name is 'admin' and the password is as noted at the beginning.
+7. Enter the value 'true' at the bottom of the 'webserver_force_enable' attribute and then 'Store params to flash'.
+8. Unplug and plug in again. The Tibber Bridge will now start up normally again.
 
+As soon as the Tibber-Bridge web server has been activated, the credentials can be added in the power meter settings.
+
+**'http://{IP}/data.json?node_id=1'** must be entered as the URL.
+
+**'{IP}'** is to be replaced with the IP of the bridge, e.g. **'http://{IP}/data.json?node_id=1'**
+
+**Username** is 'admin' and the **Password** here is also the password on the bridge.
