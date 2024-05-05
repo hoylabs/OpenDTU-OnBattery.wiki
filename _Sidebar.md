@@ -18,6 +18,7 @@
 
 ## Hardware
 
+* [[ESP32 Versions and Memory|ESP32-Versions-and-Memory]]
 * [[Victron MPPT solar charger|Victron MPPT solar charger]]
 * [[VE.Direct|VE.Direct Interface]]
 * [[Victron Smart Battery Sense|Victron Smart Battery Sense]]
