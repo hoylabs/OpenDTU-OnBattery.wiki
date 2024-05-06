@@ -1,4 +1,4 @@
-Power Meter supports 5 different modes
+Power Meter supports 6 different providers:
 
 * SDM 1 phase (SDM120/220/230)
 * SDM 3 phase (SDM72/630)
@@ -6,6 +6,7 @@ Power Meter supports 5 different modes
 * SML (OBIS 16.7.0)
 * SMA HomeManager 2.0
 * MQTT
+* Tibber Pulse (via Tibber Bridge) ([Work in Progress](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/915))
 
 ### Examples for HTTP(S) + JSON: 
 
@@ -125,9 +126,9 @@ Messages like this imply that your MQTT Server refused the connection
 > 17:35:58.168  Disconnect reason:TCP_DISCONNECTED
 
 
-### Tibber Pulse
+### Tibber Pulse ([Work in Progress](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/915))
 
-A member has extended the "HTTP(S) + JSON" Power Meter (https://github.com/helgeerbe/OpenDTU-OnBattery/pull/153) to support the [Tibber Pulse](https://tibber.com/de/store/produkt/pulse-ir). The current power drawn from the grid is fetched using the local web server from the Tibber Bridge. No external requests through the internet (Tibber API).
+A member has built upon the "HTTP(S) + JSON" Power Meter to support the [Tibber Pulse](https://tibber.com/de/store/produkt/pulse-ir). The current power drawn from the grid is fetched using the local web server from the Tibber Bridge. No external requests through the internet (Tibber API) required.
 
 To ensure that the consumption values from the Tibber Pulse are always up-to-date and can be read out independently of an Internet connection, the local web server of the Tibber Bridge must be permanently activated.
 
