@@ -6,7 +6,7 @@
 * [[Wie man nach Lösungen sucht, Fragen stellt, Probleme meldet|Wie-man-nach-Lösungen-sucht,-Fragen-stellt,-Probleme-meldet]]
 * [[Builds & Examples|Builds & Examples]]
 * [[Upgrade from OpenDTU to OpenDTU-OnBattery|Upgrade-from-OpenDTU-to-OpenDTUonBattery]]
-* [[Install OpenDTU-OnBattery|WebFlasher_Introduction]]
+* [[Install OpenDTU-OnBattery to a new ESP32|WebFlasher_Introduction]]
 
 
 ## Advanced
