@@ -1,9 +1,9 @@
+**Note:** Since firmware version 2024.05.03, OpenDTU-OnBattery supports Victrons HEX-Mode protocol to retrieve the “Total DC input power” and the “Charger internal temperature” from the MPPT.
+Check the chapter “Protocol Variants” below for more details.
+
 **Note:** Since firmware version 2024.03.23, OpenDTU-OnBattery can control **two** Victron MPPTs.
-
 Each Victron MPPT has to be connected by its own VE.Direct cable (more details below).
-
 You need to define TX,RX Pinout for each of the cables separately:
-
 Analogue to **victron.rx** and **victron.tx** for the first, add **victron.rx2** and **victron.tx2** for the the second MPPT.
 
 # Interface Use
@@ -24,7 +24,20 @@ OpenDTU-OnBattery supports reading and interpreting unsolicited status messages 
 
 ## Protocol Variants
 
-Victron devices support two protocols: One is the HEX-variant, the other is the text-variant. Currently, OpenDTU-OnBattery only supports interpretation of text-variant messages. Most Victron devices sent unsolicited messages in the HEX-variant as well. The contents of those messages are gracefully ignored.
+Victron devices support two protocols: One is the TEXT-Mode, the other is the HEX-Mode.
+ 
+**TEXT-Mode:** OpenDTU-OnBattery supports interpretation of TEXT-Mode messages. The purpose of the TEXT-Mode is to make retrieving information very simple. The product will periodically transmit all run-time fields.
+Following requirements are necessary to enable the TEXT-Mode:
+* The RX line (receive) must be connected at the VE.Direct Physical Interface.
+* The RX pin must be configured.
+
+**HEX-Mode:** Since OpenDTU-OnBattery version 2024.05.03 the HEX-Mode is partly supported. The HEX-Mode allows not only to read additional data (Data not available by the TEXT-Mode like the “Charger internal temperature”) but also write data, for example, change settings. Following requirements are necessary to enable the HEX-Mode:
+
+* The RX line (receive) and the TX line (transmit) must be connected at the VE.Direct Physical Interface.
+* The RX pin and the TX pin must be configured.
+* The FW on the MPPT must be at least 1.53 or higher.
+
+Note: Most Victron devices sent unsolicited messages in the HEX-Mode as well. The contents of those messages are gracefully ignored.
 
 ## Point-to-Point
 
