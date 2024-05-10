@@ -28,3 +28,12 @@ If you experience such a situation, please proceed with the following steps:
 - Save your settings
 
 The inverter should no longer turn off
+
+## Compensation for shaded modules/inputs by overscaling (starting from release 2024.05.??)
+By default the currently consumed energy reported by the power meter is set as the inverter limit to achieve zero feed in.
+When one or multiple inputs are delivering less power than others, e.g. because of shading on a module, the inverter limit will be too low to deliver the required amount of energy.
+
+To workaround this issue there is a toggle in the dynamic power limiter settings called 'Compensate for shading' that will overscale the inverter limit to allow other inputs to compensate for the shaded inputs. This only applies if at least one other input matches its currently set limit.
+
+This does not work with all inverters, you can read more about supported inverters here: [Compensate for shading](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter#how-does-the-hoymiles-inverter-handle-the-calculated-power-limit)
+
