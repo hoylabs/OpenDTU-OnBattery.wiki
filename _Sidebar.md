@@ -21,6 +21,7 @@
 * [[ESP32 Versions and Memory|ESP32-Versions-and-Memory]]
 * [[Victron MPPT solar charger|Victron MPPT solar charger]]
 * [[VE.Direct|VE.Direct Interface]]
+* [[Victron Smartshunt|https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-Smartshunt]]
 * [[Victron Smart Battery Sense|Victron Smart Battery Sense]]
 * [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
 * [[Pylontech battery|Pylontech battery]]
