@@ -40,3 +40,25 @@ A more detailed explanation is here: https://github.com/helgeerbe/OpenDTU-OnBatt
 
 ### The length of DC+ (DCplus) cables is less cause for concern (?)
 Most probably, differences in length of the DC+ cables is less of concern as the electronic limiter of the Hoymiles should offer enough protection
+
+
+### User Experience
+
+See here: https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/984
+
+One member describes: 
+The string inputs to the inverter were completely assymettric (I was too busy one Sunday afternoon to put things together again that I mixed a set of cables):
+![901 A difference](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/0bdbf6f5-7d1b-42f9-bd26-4513ed2a986c)
+
+Another member describes:
+Took me a while to understand what your issue was, but yeah, I can see it now. The inverter is set to a certain limit, but it does not produce as much.
+
+I had the exact same learning curve. My setup was working fine, then some day I saw the inverter was not producing as much as the limit allowed. The power produced by channel was wildly different and fluctuating a lot. I also thought that I had tightened all screws properly. And I had, but on some only one out of two screws reached the cable. See this image:
+
+![903 Schlimchen](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fadffa24-1514-4dbd-9eb1-af3b085d558d)
+
+The screw below is down a lot more than the screw above, and that's because the cable does not reach the second screw. I removed the blue collar from the ferrule, such that the cable went down further and the second screw could reach it. There were other connections and screws that loosened a little over time. After going over all of them, the issue was gone.
+
+I thought this was the perfect opportunity to share this experience with a little more detail. I hope I can find and link to this discussion the next time I need it 😉
+
+Regarding contact grease: I also thought about it, and learned that it is actually not conductive. One uses contact grease to lubricate fasteners and prevent corrosion, but you actually don't put it between contact surfaces that shall conduct electricity. At least that's what I researched a couple of months ago. I don't use any and rewired the whole setup into a new cabinet recently. After learning that connections must be very good, I took care to double check every single one and I had no issue firing up the new wiring.
