@@ -1,4 +1,11 @@
+### The 20%-80% SOC myth for LiFePO4 Batteries
 
+Since we are all experimenting with the DPL SOC percentages, this may be interesting:
+
+The 20%-80% SOC myth for LiFePO4 Batteries 
+https://www.youtube.com/watch?v=DQeUYJoTpzg
+
+***
 ### The maximum charge and discharge current is limited to 25A, but the Pylontech data sheet tells me the maximum is 100A
 The maximum current is limited to keep the battery healthy and reach the 10 year guarantee. 
 
@@ -216,13 +223,5 @@ Bei AGM Akkus würde ich wie folgt vorgehen:
 - nun die Batterie zuschalten
 
 Note: If you have a battery that has a "Soft-Start" function, you do not need to do the above
-
-***
-### The 20%-80% SOC myth for LiFePO4 Batteries
-
-Since we are all experimenting with the DPL SOC percentages, this may be interesting:
-
-The 20%-80% SOC myth for LiFePO4 Batteries 
-https://www.youtube.com/watch?v=DQeUYJoTpzg
 
 ***
