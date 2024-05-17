@@ -24,6 +24,6 @@ Below is an example, if you have PIN 27 and 14 available on your ESP32. The pict
 
 ### How often do you need to re-calibrate your Smartshunt?
 
-Answer: often!
-Below is the explanation:
+Answer: often! And here is why:
+
 Busting the 20%-80% SOC myth for LiFePO4 batteries https://youtu.be/DQeUYJoTpzg?t=673
