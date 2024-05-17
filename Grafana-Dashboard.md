@@ -1,5 +1,5 @@
 
-Member **markusdd **created a fascinating Grafana Dashboard:
+Member **markusdd** created a fascinating Grafana Dashboard:
 
 Battery version:
 
