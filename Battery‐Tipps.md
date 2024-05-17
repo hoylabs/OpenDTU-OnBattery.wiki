@@ -216,3 +216,13 @@ Bei AGM Akkus würde ich wie folgt vorgehen:
 - nun die Batterie zuschalten
 
 Note: If you have a battery that has a "Soft-Start" function, you do not need to do the above
+
+***
+### The 20%-80% SOC myth for LiFePO4 Batteries
+
+Since we are all experimenting with the DPL SOC percentages, this may be interesting:
+
+The 20%-80% SOC myth for LiFePO4 Batteries 
+https://www.youtube.com/watch?v=DQeUYJoTpzg
+
+***
