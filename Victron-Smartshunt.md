@@ -19,3 +19,11 @@ Below is an example, if you have PIN 27 and 14 available on your ESP32. The pict
 - what you need to define in the PINOUT Configuration of the OpenDTUonBattery (black square) 
 
 ![SmartSHUN PIN MappingT](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c0da65d6-002c-4ee6-ab28-e22af8947919)
+
+***
+
+### How often do you need to re-calibrate your Smartshunt?
+
+Answer: often!
+Below is the explanation:
+Busting the 20%-80% SOC myth for LiFePO4 batteries https://youtu.be/DQeUYJoTpzg?t=673
