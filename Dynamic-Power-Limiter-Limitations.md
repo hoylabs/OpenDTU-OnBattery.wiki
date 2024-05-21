@@ -4,7 +4,7 @@ And sometimes you may feel disapointed, realising that the DPL does not balance 
 
 Although it is understandable you may consider the cause of error to be in the DPL programming, there are some other areas you need to look for:
 
-## Fluctuations in Inverter Power
+## 1.Fluctuations in Inverter Power
 
 Community member peff74 made some interesting observations:
 
@@ -37,7 +37,7 @@ You can see it clearly in the live view. The limit has not changed, however inve
 
 We can not confirm whether this problem as a general issue of all inverters, or something related to a specific model or specific Firmware Version.
 
-## Imbalance in Power Production between MPPTs of the Inverter
+## 2.Imbalance in Power Production between MPPTs of the Inverter
 
 All Hoymiles inputs should be connected to the battery
 
