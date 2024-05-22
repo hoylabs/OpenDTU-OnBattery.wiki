@@ -61,7 +61,7 @@ Since the Victron device sends the data unsolicited, you can optionally leave th
 
 Note that the power pin of the Victron device must not be used to power high loads. It may supply around 10mA on average, according to the [FAQ](https://www.victronenergy.com/live/vedirect_protocol:faq).
 
-Although tx is not currently required in order to receive the information from Victron MPPT, it maybe useful to plan with it in case you consider increasing the number of Victron MPPTs you will use in the future as schlimchen explains below:
+As explained above, TX is not required in order to receive the information from Victron MPPT; Nevertheless, it may be interesting to plan it, in case you intend to install more Victron MPPTs in the future. Schlimchen explains below:
 > If two Victron SmartSolar MPPT are in a VE.Smart network and you have connected one of them with OpenDTU-OnBattery in such a way that it can also be addressed (i.e. TX line connected in addition to the RX line and configured accordingly in the device profile pin_mapping.json), then a future OpenDTU-OnBattery release will query the **total network power** of all Victron MPPTs combined. 
 This way, you will be able to use the DPL "solar passthrough" and "full Solar Passtrough" functionality taking both Victron MPPTs into account! 
 You will be able to see all the other details from the first Victron MPPT (the one connected by wire) but, you will only see the "PV power" from the second Victron MPPT. 
