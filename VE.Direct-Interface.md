@@ -61,6 +61,11 @@ Since the Victron device sends the data unsolicited, you can optionally leave th
 
 Note that the power pin of the Victron device must not be used to power high loads. It may supply around 10mA on average, according to the [FAQ](https://www.victronenergy.com/live/vedirect_protocol:faq).
 
+Although tx is not currently required in order to receive the information from Victron MPPT, it maybe useful to plan with it in case you consider increasing the number of Victron MPPTs you will use in the future as schlimchen explains below:
+> If two Victron SmartSolar MPPT are in a VE.Smart network and you have connected one of them with OpenDTU-OnBattery in such a way that it can also be addressed (i.e. TX line connected in addition to the RX line and configured accordingly in the device profile pin_mapping.json), then a future OpenDTU-OnBattery release will query the **total network power** of all Victron MPPTs combined. 
+This way, you will be able to use the DPL "solar passthrough" and "full Solar Passtrough" functionality taking both Victron MPPTs into account! 
+You will be able to see all the other details from the first Victron MPPT (the one connected by wire) but, you will only see the "PV power" from the second Victron MPPT. 
+
 ## Cables
 
 The pin header is an off-the-shelf JST PH 2.0 4-pin header, often called "4Pin MiniMicro JST 2.0 PH". After some research you may be able to source just the plug. It might be easier to buy an original VE.Direct cable, slice the cable, and wire its individual wires up to the ESP32. In case you order an original VE.Direct cable, beware that the wire colors may be misleading: Red might be GND, black might be VCC, and the other two may change their meaning on one end of the cable versus the other end, as the cable might be a "cross-over" cable. Test each wire and confirm to which pin it connects, e.g., using a multimeter.
