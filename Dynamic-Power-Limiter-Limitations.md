@@ -2,7 +2,11 @@ You are probably expecting a lot from the Dynamic Power Limiter (DPL).
 
 And sometimes you may feel disapointed, realising that the DPL does not balance the "zero feed throttle" (Nulleinspeisung) as well as you would expect.
 
-Although it is understandable you may consider the cause of error to be in the DPL programming, there are some other areas you need to look for:
+Although it is understandable you may consider the cause of error to be in the DPL programming, there are some other areas you need to look for! We have listed some cases below.
+
+In Summary: There are Limitations! Not due to the programming of OpenDTU-OnBattery Dynamic Power Limiter (DPL) but, due to inverters' design and behaviour. In most cases, if you leave enough margin, DPL will keep the "zero feed throttle" (Nulleinspeisung) despite the oscillations and you will hardly notice this behaviour.
+
+If you are a perfectionist, you will notice the oscillations and start trying to understand whether there is an error in your setup. This Wiki article is aimed at you, in order to spare you hours of frustration... (and do not ask us how we know about it).
 
 ## 1.Fluctuations in Inverter Power
 
