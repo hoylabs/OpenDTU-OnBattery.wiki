@@ -31,11 +31,13 @@ The problem only exists in the 15-35% relative limit range. Whereby it occurs mo
 
 You can see it clearly in the live view. The limit has not changed, however inverter power jumps almost 20W per channel from one moment to the next:
 
-![MitLimit175W](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/61171bed-0b36-4a96-9d20-5deaa9ec6091)
+![MitLimit175W](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/68739d2d-8af6-4f8f-bf55-c42933042510)
 
-![MitLimit175W b](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c471e674-b4a0-4810-8399-bec87022b901)
+![MitLimit175W b](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/95dded09-0f0a-40e5-9f54-c06975c8c78e)
 
 We can not confirm whether this problem as a general issue of all inverters, or something related to a specific model or specific Firmware Version.
+
+On a HM600 for example, the fluctuation happens also in the area of 15%-35% but, at much smaller scale ~6-7W per Input.
 
 ## 2.Imbalance in Power Production between MPPTs of the Inverter
 
