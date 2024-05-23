@@ -14,12 +14,12 @@ See [definitions in parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/
 
 # Solar-Passthrough is ON
 
-As with Solar-Passthrough OFF, in general the inverter is disabled during a battery CHARGE cycle and it is enabled during a battery DISCHARGE cycle.
+As with Solar-Passthrough OFF, in general the inverter is disabled during a battery CHARGE cycle, and it is enabled during a battery DISCHARGE cycle.
 
-* Available solar power will be used with priority cover the needs of the household
-  * The inverter is enabled during the battery CHARGE cycle
-* The inverter power limit is constrained to the **solar power output** thus, discharging of the battery is avoided. 
-* Any surplus solar power remaining after covering the needs of the household will be used to charge the battery
+* In addition, solar power (if available) will be used to cover the household consumption
+  * The inverter may therefore be producing power even during a battery CHARGE cycle
+  * The inverter power limit is constrained to the **solar output**, such that discharging of the battery is avoided
+* Surplus solar power (solar output higher than household consumption) charges the battery
 
 ## Use battery at night even if only partially charged
 
