@@ -172,7 +172,13 @@ VE.Direct cable connection (red/white cables) is shown as "Direct" cable, instea
 
 ![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300upd](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/61aebe4e-2379-4a11-8315-250567a345cc)
 
+The picture above and the Pinout examples are illustrative. You can choose which ESP32 PINs you want to use as you like.
 
+Please be aware, however, that you have to take care not to use the input-only pins for output tasks (ESP32 "input-only" pins are: GPIO 34/35/36/39, see picture).
+
+U0 TX/RX and U2 TX/RX may require some attention, too.
+
+U0 TX might be used as output PIN for example but, during Boot, there is debug output on the PIN. Subsequently, an Add-On connected to that PIN may receive unwanted erroneous commands during boot. Just a word of caution.
 
 ```{
         "name": "Victron Pylontech HUAWEI NodeMCU 38 pin",
