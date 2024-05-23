@@ -58,7 +58,7 @@ With Pylontech Battery and DC charging via (up to two) Victron MPPT
 
 <img width="720" alt="Schematic - how to charge a System with VICTRON+Pylon" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8106c51d-24ee-4f97-81aa-1e09dff3d713)">
 
-With Battery and AC charging via Huawei Rectifier (using the Huawei AC charger in combination with the CMT2300A radio board for HMT- HMS- Inverters is not supported at the moment)
+With Battery and AC charging via Huawei Rectifier (using the Huawei AC charger in combination with the CMT2300A radio board for HMT/HMS Series Inverters is not supported at the moment)
 
 <img width="720" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a83212a8-5a46-4d42-834d-f0df344f84b0)">
 
