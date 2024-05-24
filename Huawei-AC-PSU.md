@@ -157,7 +157,7 @@ This behavior is controlled by a jumper at many relays - in the pictures above, 
 * When disconnecting from AC power, the PSU will spin the fan at full speed for several seconds. Don't be afraid!
 * When CAN communication is lost, the warning LED on the front flashes and the PSU will use customizable fallback ("offline") output values, so if you set these to 0 amps, it will stop charging altogether
 * Using the Huawei AC charger in combination with the CMT2300A radio board is not supported at the moment. In other words: 
-  * You can not connect a HMT/HMS Inverter to the OpenDTU-OnBattery, the Huawei rectifier is attached to thus, you can not use a HMT/HMS Inverter to control the "zero feed-in" (Nulleinspeisung)
+  * You can not connect a HMT/HMS Inverter to the OpenDTU-OnBattery, the Huawei rectifier is attached to. Subsequently, you can not use a HMT/HMS Inverter to control the "zero feed-in" (Nulleinspeisung)
   * You can however use a HMT/HMS Inverter for the solar power generation (which you will need to monitor using a separate OpenDTU)
   * For more information: https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
 * Even if AC power is lost, the CAN communication will be fed from DC if a power source is connected there. This is nice if additional control is present, e.g. using a Tasmota switch to shutdown the PSU during no load scenarios (helps with idle consumption and fan noise at night).
