@@ -47,20 +47,20 @@ This project is still under development and adds following features:
 
 Zero feed-in (in German: Nulleinspeisung)
 
-<img width="720" alt="Schematic - Nulleinspeisung" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f1cbfaf1-7407-4b48-93ca-6d116b14c662">
+<img width="1024" alt="Schematic - Nulleinspeisung" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f1cbfaf1-7407-4b48-93ca-6d116b14c662">
 
 With Battery and DC charging via (up to two) Victron MPPT and (optional) Victron SmartShunt<br>
 _Note: Due to the limitation of most ESP32 boards, you can only use two out of three Victron units, i.e. two Victron MPPTs or one Victron MPPT and a Victron SmartShunt. You can not use two Victron MPPTs and a Victron SmartShunt at the same time._
 
-<img width="720" alt="Schematic - how to charge a System with VICTRON+SHUNT+Battery" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/423f48d1-b42f-4470-abb1-1ffbb7210d87)">
+<img width="1024" alt="Schematic - how to charge a System with VICTRON+SHUNT+Battery" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/423f48d1-b42f-4470-abb1-1ffbb7210d87)">
 
 With Pylontech Battery and DC charging via (up to two) Victron MPPT
 
-<img width="720" alt="Schematic - how to charge a System with VICTRON+Pylon" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8106c51d-24ee-4f97-81aa-1e09dff3d713)">
+<img width="1024" alt="Schematic - how to charge a System with VICTRON+Pylon" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8106c51d-24ee-4f97-81aa-1e09dff3d713)">
 
 With Battery and AC charging via Huawei Rectifier 
 
-<img width="720" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b3ff5bdf-ec31-40d9-9f35-c57b06ec560c)">
+<img width="1024" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b3ff5bdf-ec31-40d9-9f35-c57b06ec560c)">
 
 `*using the Huawei AC charger in combination with the CMT2300A radio board for HMT/HMS Series Inverters is not supported at the moment; You can not use a HMT/HMS Inverter to control the "zero feed-in" (Nulleinspeisung). You can however use a HMT/HMS Inverter for the solar power generation (which you will need to monitor using a separate OpenDTU)`
   
