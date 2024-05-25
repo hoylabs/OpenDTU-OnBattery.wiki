@@ -58,10 +58,11 @@ With Pylontech Battery and DC charging via (up to two) Victron MPPT
 
 <img width="720" alt="Schematic - how to charge a System with VICTRON+Pylon" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8106c51d-24ee-4f97-81aa-1e09dff3d713)">
 
-With Battery and AC charging via Huawei Rectifier (using the Huawei AC charger in combination with the CMT2300A radio board for HMT/HMS Series Inverters is not supported at the moment)
+With Battery and AC charging via Huawei Rectifier 
 
-<img width="720" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/a83212a8-5a46-4d42-834d-f0df344f84b0)">
+<img width="720" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b3ff5bdf-ec31-40d9-9f35-c57b06ec560c)">
 
+`*using the Huawei AC charger in combination with the CMT2300A radio board for HMT/HMS Series Inverters is not supported at the moment; You can not use a HMT/HMS Inverter to control the "zero feed-in" (Nulleinspeisung). You can however use a HMT/HMS Inverter for the solar power generation (which you will need to monitor using a separate OpenDTU)`
   
 ## Documentation
 
