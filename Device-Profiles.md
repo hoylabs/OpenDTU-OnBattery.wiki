@@ -144,7 +144,7 @@ Sample files for some boards are provided as part of the project's [GIT code rep
 
 ## Implemented configuration values
 
-See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Device-Profiles) for JSON objects and pins that are **not** specific to features of OpenDTU-OnBattery, but inherited from the upstream project. The table below only lists OpenDTU-OnBattery-specific pins.
+See the [upstream project's documentation](https://www.opendtu.solar/firmware/device_profiles/) for JSON objects and pins that are **not** specific to features of OpenDTU-OnBattery, but inherited from the upstream project. The table below only lists OpenDTU-OnBattery-specific pins.
 
 | Parameter       | Data Type | Description |
 | --------------- | --------- | ----------- |
