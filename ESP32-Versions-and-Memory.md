@@ -21,14 +21,18 @@ Alternatively, there are a few 16Mb integrated boards available or, under develo
 (CANBus/VE.Direct add-on board is currently (May 2024) undergoing Beta-testing):
 <img width="640" alt="OpenDTU-Fusion CAN" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e8737f3e-e311-491b-a7ff-0751e0800729">
 
+***
+
 - There is OnBattery-Pro board (currently (May 2024) undergoing Beta-testing):
 
 `Note: current OpenDTU-OnBattery Software (May 2024) can support max. two of the three Ve.Direct Ports of this board`
 ![OnBatery-Pro](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/54f687ed-8e7e-4512-ae53-29e4c6c326bc)
 
 
+***
+
 - There is an "OpenDTUonBattery Platine mit Maximal-Ausbau DC/DC und JK-BMS Stecker" board with direkt JK-BMS and Huawei Rectifier option (currently (May 2024) under development):
 
-![28566-grafik](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8a44f5a6-9088-4833-9c31-a8dd2b3a4a4b)
+<img width="640" alt="28566-grafik" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8a44f5a6-9088-4833-9c31-a8dd2b3a4a4b)">
 
-
+***
