@@ -170,6 +170,7 @@ in your pin_mapping.json, you need to add a powermeter object like this:
         ...
       }
     ]
-  
+
+set pin-number to -1 for unused pins .  
 
 ***
