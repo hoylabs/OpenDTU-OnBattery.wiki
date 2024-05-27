@@ -149,3 +149,27 @@ As soon as the Tibber-Bridge web server has been activated, the credentials can 
 **'{IP}'** is to be replaced with the IP of the bridge, e.g. **'http://{IP}/data.json?node_id=1'**
 
 **Username** is 'admin' and the **Password** here is also the password on the bridge.
+
+### SDM & SML 
+
+The SML power meter requires the rx pin to be set. 
+
+The SDM power meter requires the rx and tx pins are set. The "dere" pin pin is optional and if set, this pin controls the driver enable and receiver enable pins of the RS485 transceiver (the SDM library handles this pin).
+
+in your pin_mapping.json, you need to add a powermeter object like this:
+
+    [
+      {
+        "name": "My Board",
+        ...
+        "powermeter": {
+            "rx": <num>,
+            "tx": <num>,
+            "dere": <num>
+        },
+        ...
+      }
+    ]
+  
+
+***
