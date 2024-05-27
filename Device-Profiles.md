@@ -146,23 +146,25 @@ Sample files for some boards are provided as part of the project's [GIT code rep
 
 See the [upstream project's Wiki](https://github.com/tbnobody/OpenDTU/wiki/Device-Profiles) for JSON objects and pins that are **not** specific to features of OpenDTU-OnBattery, but inherited from the upstream project. The table below only lists OpenDTU-OnBattery-specific pins.
 
-| Parameter     | Data Type | Description |
-| ------------- | --------- | ----------- |
-| victron.rx    | integer   | Victron MPPT Charger VE.Direct receive pin  |
-| victron.tx    | integer   | Victron MPPT Charger VE.Direct transmit pin, can be set to -1 for now |
-| victron.rx2   | integer   | Second Victron MPPT Charger VE.Direct receive pin  |
-| victron.tx2   | integer   | Second Victron MPPT Charger VE.Direct transmit pin, can be set to -1 for now |
-| battery.rx    | integer   | Pylontech battery CAN bus receive pin,<br/> JK BMS receive pin or<br/> Victron SmartShunt VE.Direct receive pin |
-| battery.tx    | integer   | Pylontech battery CAN bus transmit pin,<br/> JK BMS transmit pin or<br/> Victron SmartShunt VE.Direct  transmit pin, can be set to -1 for now |
-| battery.rxen  | integer   | JK BMS receive enable pin for RS485 transceiver mode |
-| battery.txen  | integer   | JK BMS transmit enable pin for RS485 transceiver mode |
-| huawei.miso   | integer   | MISO Pin for Huawei CAN bus interface |
-| huawei.mosi   | integer   | MOSI Pin for Huawei CAN bus interface |
-| huawei.clk    | integer   | CLK Pin for Huawei CAN bus interface |
-| huawei.cs     | integer   | CS Pin for Huawei CAN bus interface |
-| huawei.irq    | integer   | IRQ Pin for Huawei CAN bus interface |
-| huawei.power  | integer   | Power Pin for Huawei power control (e.g. using slot detect) |
-
+| Parameter       | Data Type | Description |
+| --------------- | --------- | ----------- |
+| victron.rx      | integer   | Victron MPPT Charger VE.Direct receive pin  |
+| victron.tx      | integer   | Victron MPPT Charger VE.Direct transmit pin, can be set to -1 |
+| victron.rx2     | integer   | Second Victron MPPT Charger VE.Direct receive pin  |
+| victron.tx2     | integer   | Second Victron MPPT Charger VE.Direct transmit pin, can be set to -1 |
+| battery.rx      | integer   | Pylontech battery CAN bus receive pin,<br/> JK BMS receive pin or<br/> Victron SmartShunt VE.Direct receive pin |
+| battery.tx      | integer   | Pylontech battery CAN bus transmit pin,<br/> JK BMS transmit pin or<br/> Victron SmartShunt VE.Direct  transmit pin |
+| battery.rxen    | integer   | JK BMS receive enable pin for RS485 transceiver mode |
+| battery.txen    | integer   | JK BMS transmit enable pin for RS485 transceiver mode |
+| huawei.miso     | integer   | MISO Pin for Huawei CAN bus interface |
+| huawei.mosi     | integer   | MOSI Pin for Huawei CAN bus interface |
+| huawei.clk      | integer   | CLK Pin for Huawei CAN bus interface |
+| huawei.cs       | integer   | CS Pin for Huawei CAN bus interface |
+| huawei.irq      | integer   | IRQ Pin for Huawei CAN bus interface |
+| huawei.power    | integer   | Power Pin for Huawei power control (e.g. using slot detect) |
+| powermeter.rx   | integer   | Serial power meter receive pin |
+| powermeter.tx   | integer   | Serial power meter transmit pin (required for SDM, invalid for SML) |
+| powermeter.dere | integer   | Serial power meter "driver/receiver enable" pin (only for SDM, optional) |
 
 ## Example configuration with most options
 
