@@ -23,7 +23,7 @@ Alternatively, there are a few 16Mb integrated boards available or, under develo
 
 - There is OnBattery-Pro board (currently (May 2024) undergoing Beta-testing):
 
-`Note: current OpenDTU-OnBattery Software supports only two of the three Ve.Direct Ports of the board`
+`Note: current OpenDTU-OnBattery Software (May 2024) can support max. two of the three Ve.Direct Ports of this board`
 ![OnBatery-Pro](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/54f687ed-8e7e-4512-ae53-29e4c6c326bc)
 
 
