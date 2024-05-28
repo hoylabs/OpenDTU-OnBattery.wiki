@@ -76,6 +76,8 @@ The wire is a "crossover" cable. This means:
 
 ![VE Direct-documentation - Crossed](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8319572c-58f1-4a19-940b-8ccac625c9c1)
 
+`If this is the first time you are making a VE.Direct connection, there is a 90% percent probability that you may mix TX/RX. IF it does not work first time, test swapping the RX/TX connections`
+
 For OpenDTU-OnBattery, if you build a cable yourself it is easier and less costly:
 * **You need the TX from Victron MPPT (Pin 3) to connect to the GPIO Pin on the ESP32 that is defined a RX. In our device profile above, it is the GPIO Pin 22 for the first Victron, GPIO Pin 23 for the second Victron.** 
 * You do not need to connect the RX of Victron MPPT as the Victron does not receive anything from the OpenDTU-OnBattery.
