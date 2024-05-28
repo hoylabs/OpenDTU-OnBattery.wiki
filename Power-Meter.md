@@ -150,13 +150,9 @@ As soon as the Tibber-Bridge web server has been activated, the credentials can 
 
 **Username** is 'admin' and the **Password** here is also the password on the bridge.
 
-### SDM & SML 
+### SDM & Serial SML
 
-The SML power meter requires the rx pin to be set. 
-
-The SDM power meter requires the rx and tx pins are set. The "dere" pin pin is optional and if set, this pin controls the driver enable and receiver enable pins of the RS485 transceiver (the SDM library handles this pin).
-
-in your pin_mapping.json, you need to add a powermeter object like this:
+In your `pin_mapping.json`, see [Device Profiles](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles), you need to add a `powermeter` object like this:
 
     [
       {
@@ -171,6 +167,8 @@ in your pin_mapping.json, you need to add a powermeter object like this:
       }
     ]
 
-set pin-number to -1 for unused pins .  
+Set unused pins to `-1`.
 
-***
+The serial SML power meter requires the `rx` pin to be set, as serial data is received unsolicited and processed when it arrives.
+
+The SDM power meter requires the `rx` and `tx` pins are set, as the SDM device is actively queried for data. The `dere` pin pin is optional and if set, this pin controls the driver enable and receiver enable pins of the RS485 transceiver (the SDM library handles this pin).
