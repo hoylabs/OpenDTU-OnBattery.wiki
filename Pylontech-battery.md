@@ -56,7 +56,10 @@ Connections to the RJ45 Port Pin:
 1. CAN L goes to PIN5
 1. CAN H goes to PIN4
 1. CAN Ground goes to PIN6
+
+![RJ45 wire colors](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/3a1d46b2-9fef-4e99-a0c0-97da68ec754e)
 ![Pin Layout and Pylontech - - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/63756a22-e029-4704-a38e-1aa95b693444)
+
 
 **Warning!**
 On some SN65HVD230 boards without termination jumper (pictured below), the terminating resistor between CANH and CANL (R2) must be removed in order to allow communication with the Pylontech battery (see https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/245)
