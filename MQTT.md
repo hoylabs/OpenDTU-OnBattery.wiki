@@ -77,6 +77,7 @@ Only OpenDTU-OnBattery specific topics are documented here. Refer to [the upstre
 | huawei/cmd/limit_offline_voltage        | W     | Offline voltage (i.e. CAN bus not connected)         | Volt (V)                   |
 | huawei/cmd/limit_offline_current        | W     | Offline current (i.e. CAN bus not connected)         | Ampere (A)                 |
 | huawei/cmd/mode                         | W     | Controls GPIO output pin to switch slot detect       | 0 (off) / 1 (on) / 2 (set automatically depending on online_current value) / 3 (set automatically based on Power Meter reading ) |
+| huawei/mode                             | R     | Currently set charging mode                          | see above                  |
 | huawei/data_age                         | R     | How old the data is                                  | Seconds                    |
 | huawei/input_voltage                    | R     | Input voltage                                        | Volt (V)                   |
 | huawei/input_current                    | R     | Input current                                        | Ampere (A)                 |
