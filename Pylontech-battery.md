@@ -54,8 +54,8 @@ Following modules have been found to be working well:
 
 Connections to the RJ45 Port Pin:
 1. CAN L goes to PIN5
-1. CAN H goes to PIN4
-1. CAN Ground goes to PIN6
+2. CAN H goes to PIN4
+3. CAN Ground goes to PIN6 (not needed)
 
 ![RJ45 wire colors](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/3a1d46b2-9fef-4e99-a0c0-97da68ec754e)
 ![Pin Layout and Pylontech - - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/63756a22-e029-4704-a38e-1aa95b693444)
