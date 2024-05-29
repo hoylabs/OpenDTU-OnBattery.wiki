@@ -7,6 +7,8 @@ Such boards' naming will have the ESP32-S3 and -N8R, -N16R, -N32R indicating 8MB
 
 ![ESP32 16MB vs 8MB Ali](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6f3bba22-4e1c-4fc1-9d06-5f96260ff1d6)
 
+_**Note: Users report that some board-versions have WiFi problems**_ https://github.com/helgeerbe/OpenDTU-OnBattery/issues/935#issuecomment-2138018534 
+
 ## Posibilities / Ready-Boards
 
 You can put together your 16Mb system using individual components (example below)
