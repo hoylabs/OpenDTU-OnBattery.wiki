@@ -40,12 +40,8 @@ As of Firmware 2024.03.23, OpenDTUonBattery supports up to two Victron MPPT char
 
 ## Why is OpenDTU-onBattery does not work with a Victron SmartShunt and two Victron MPPTs?
 
-Two Victron MPPTs and a Victron SmartShunt at the same time require the support of three UARTs (and additional programming). Typical ESP32s have only two UART.
-
-You can use only two out of three (two Victron MPPTs or one MPPT and one SmartShunt).
- 
-Only the ESP32-S3 (like the OpenDTU-Fusion Board) has 3 UARTs but for the time being, there is not Software support implemented (yet).
-
+Two Victron MPPTs and a Victron SmartShunt at the same time require the support of three hardware UARTs. Typical ESP32s have only two UART. 
+Only the ESP32-S3 (like the OpenDTU-Fusion Board) has 3 hardware UARTs. With one of those, and using version 2024.05.07 or newer, you may connect three VE.Direct devices.
 
 ***
 ## Do I need separate Victron MPPTs if I place my Solar Panels in different directions? (the infamous East/West Question)
