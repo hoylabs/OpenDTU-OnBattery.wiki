@@ -1,23 +1,23 @@
-- [OpenDTU-onBattery](#opendtu-onbattery)
-  - [What is OpenDTU-onBattery](#what-is-opendtu-onbattery)
+- [OpenDTU-OnBattery](#opendtu-onbattery)
+  - [What is OpenDTU-OnBattery](#what-is-opendtu-onbattery)
   - [History of the project](#history-of-the-project)
-  - [Highlights of OpenDTU-onBattery](#highlights-of-opendtu-onbattery)
+  - [Highlights of OpenDTU-OnBattery](#highlights-of-opendtu-onbattery)
   - [Documentation](#documentation)
   - [Acknowledgment](#acknowledgment)
 
-# OpenDTU-onBattery
+# OpenDTU-OnBattery
 
 This is a fork of the Hoymiles project [OpenDTU](https://github.com/tbnobody/OpenDTU).
 
 ![GitHub tag (latest SemVer)](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/helgeerbe/68b47cc8c8994d04ab3a4fa9d8aee5e6/raw/openDTUcoreRelease.json)
 
-[![OpenDTU-onBattery Build](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/build.yml/badge.svg)](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/build.yml)
+[![OpenDTU-OnBattery Build](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/build.yml/badge.svg)](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/build.yml)
 [![cpplint](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/cpplint.yml/badge.svg)](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/cpplint.yml)
 [![Yarn Linting](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/yarnlint.yml/badge.svg)](https://github.com/helgeerbe/OpenDTU-OnBattery/actions/workflows/yarnlint.yml)
 
-## What is OpenDTU-onBattery
+## What is OpenDTU-OnBattery
 
-OpenDTU-onBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a [dynamic power limiter](../Dynamic-Power-Limiter), the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
+OpenDTU-OnBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a [dynamic power limiter](../Dynamic-Power-Limiter), the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
 
 ## History of the project
 
@@ -25,7 +25,7 @@ The original OpenDTU project was started from [this](https://www.mikrocontroller
 
 Summer 2022 I bought my Victron MPPT battery charger, and didn't like the idea to set up a separate ESP32 to receive the charger data. I decided to fork OpenDTU and extend it with battery charger support and a dynamic power limiter to my own needs. Hoping someone can make use of it.
 
-## Highlights of OpenDTU-onBattery
+## Highlights of OpenDTU-OnBattery
 
 This project is still under development and adds following features:
 
@@ -66,13 +66,13 @@ With Battery and AC charging via Huawei Rectifier
   
 ## Documentation
 
-Full documentation of OpenDTU-onBattery extensions can be found on the sub pages of this wiki &mdash;<br>
+Full documentation of OpenDTU-OnBattery extensions can be found on the sub pages of this wiki &mdash;<br>
 see the [pages overview sidebar](#wiki-pages-box), on the upper right in desktop view and near the bottom in mobile view.<br>
 In particular, the dynamic power limiter and its settings are documented [here](../Dynamic-Power-Limiter).
 
-For documentation of OpenDTU core functionality I refer to the original [repo](https://github.com/tbnobody/OpenDTU) and its [wiki](https://github.com/tbnobody/OpenDTU/wiki).
+For documentation of OpenDTU core functionality I refer to the original [repo](https://github.com/tbnobody/OpenDTU) and its [documentation](https://opendtu.solar).
 
-Please note that OpenDTU-onBattery may change significantly during its development.
+Please note that OpenDTU-OnBattery may change significantly during its development.
 Bug reports, comments, feature requests and fixes are most welcome!
 
 To find out what's new or improved have a look at the [changelog](https://github.com/helgeerbe/OpenDTU-OnBattery/releases).
@@ -83,4 +83,4 @@ A documentation how to install the software on an ESP32 can be found in the [Cod
 
 A special Thank to Thomas Basler (tbnobody) the author of the original [OpenDTU](https://github.com/tbnobody/OpenDTU) project. You are doing a great job!
 
-Last but not least, I would like to thank all the contributors. With your ideas and enhancements, you have made OpenDTU-onBattery much more than I originally had in mind.
+Last but not least, I would like to thank all the contributors. With your ideas and enhancements, you have made OpenDTU-OnBattery much more than I originally had in mind.
