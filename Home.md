@@ -62,7 +62,7 @@ With Battery and AC charging via Huawei Rectifier
 
 <img width="1024" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b3ff5bdf-ec31-40d9-9f35-c57b06ec560c)">
 
-`*using the Huawei AC charger in combination with the CMT2300A radio board for HMT/HMS Series Inverters is not supported at the moment; You can not use a HMT/HMS Inverter to control the "zero feed-in" (Nulleinspeisung). You can however use a HMT/HMS Inverter for the solar power generation (which you will need to monitor using a separate OpenDTU)`
+`*using the Huawei AC charger in combination with the CMT2300A radio board for for HMT- and HMS-inverters is not supported at the moment; You can not use a for HMT- or HMS-inverter to control the "zero feed-in" (Nulleinspeisung). You can however use a HMT- or HMS -Inverter for the solar power generation (which you will need to monitor using a separate OpenDTU)`
   
 ## Documentation
 
