@@ -17,7 +17,7 @@ This is a fork of the Hoymiles project [OpenDTU](https://github.com/tbnobody/Ope
 
 ## What is OpenDTU-OnBattery
 
-OpenDTU-OnBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a [dynamic power limiter](../Dynamic-Power-Limiter), the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
+OpenDTU-OnBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a [dynamic power limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter), the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
 
 ## History of the project
 
