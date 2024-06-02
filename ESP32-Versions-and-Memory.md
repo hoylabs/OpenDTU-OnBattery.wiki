@@ -1,13 +1,16 @@
 
-Due to the growing size of the code and the memory limitations of the common ESP32 boards (4Mb Flash) on the market today, we predict sometime in the future that, ESP32 boards with minimum 8Mb will be necessary to run the OpenDTU-onBattery code. 
+Due to the growing size of the code and the memory limitations of the common ESP32 boards (4Mb Flash) on the market today, we predict **sometime in the future,** ESP32 boards with minimum 8Mb will be necessary to run the OpenDTU-onBattery code. 
+
+_**Note: Users report that some board-versions have WiFi problems**_ https://github.com/helgeerbe/OpenDTU-OnBattery/issues/935#issuecomment-2138018534 
 
 Such boards' naming will have the ESP32-S3 and -N8R, -N16R, -N32R indicating 8MB,16Mb or 32Mb Flash memory respectively.
 
-![ESP32-S3 Versions](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/16476730-09c4-44e2-859d-1282704c36bb)
+![ESP32-S3 Versions B](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6739d60e-ce66-4d6f-9715-4ce18addaa7c)
 
 ![ESP32 16MB vs 8MB Ali](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6f3bba22-4e1c-4fc1-9d06-5f96260ff1d6)
 
-_**Note: Users report that some board-versions have WiFi problems**_ https://github.com/helgeerbe/OpenDTU-OnBattery/issues/935#issuecomment-2138018534 
+![ESP32-S3_DevKitC-1_pinlayout_v1 1](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/38cad069-c943-454a-8fb0-886ca8c67ed6)
+
 
 ## Posibilities / Ready-Boards
 
