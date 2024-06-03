@@ -1,9 +1,9 @@
 
-Due to the growing size of the code and the memory limitations of the common ESP32 boards (4Mb Flash) on the market today, we predict **sometime in the future,** ESP32 boards with minimum 8Mb will be necessary to run the OpenDTU-onBattery code. 
+Due to the growing size of the code and the flash memory limitations of the common ESP32 boards (4 MB) on the market today, we know that **sometime in the future**, ESP32 boards with a minimum of 8 MB of flash memory will be required to run the OpenDTU-OnBattery firmware.
 
 _**Note: Users report that some board-versions have WiFi problems**_ https://github.com/helgeerbe/OpenDTU-OnBattery/issues/935#issuecomment-2138018534 
 
-Such boards' naming will have the ESP32-S3 and -N8R, -N16R, -N32R indicating 8MB,16Mb or 32Mb Flash memory respectively.
+Preferred are boards with the ESP32-S3, and `-N8R`, `-N16R`, `-N32R` in their names, indicating 8 MB, 16 MB or 32 MB flash memory, respectively.
 
 ![ESP32-S3 Versions B](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6739d60e-ce66-4d6f-9715-4ce18addaa7c)
 
@@ -14,13 +14,13 @@ Such boards' naming will have the ESP32-S3 and -N8R, -N16R, -N32R indicating 8MB
 
 ## Posibilities / Ready-Boards
 
-You can put together your 16Mb system using individual components (example below)
+You can put together your 8 MB or 16 MB system using individual components (example below).
 
 ![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300upd](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/61aebe4e-2379-4a11-8315-250567a345cc)
 
-Alternatively, there are a few 16Mb integrated boards available or, under development that combine many options. Some examples:
+Alternatively, there are a few 8 MB or 16 MB integrated boards available, or under development, which combine many peripheral connections. Examples:
 
-- There is OpenDTU-Fusion Board available, currently without a CANbus/VE.Direkt:
+- There is OpenDTU-Fusion Board available (Battery CANbus and VE.Direct shield sold separately starting June 2024):
 <img width="640" alt="OpenDTU-Fusion2" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b6bb3363-ad24-4f2d-a448-2cf2b7d3f578">
 
 (CANBus/VE.Direct add-on board is currently (May 2024) undergoing Beta-testing):
@@ -30,7 +30,6 @@ Alternatively, there are a few 16Mb integrated boards available or, under develo
 
 - There is OnBattery-Pro board (currently (May 2024) undergoing Beta-testing):
 
-`Note: current OpenDTU-OnBattery Software (May 2024) can support max. two of the three Ve.Direct Ports of this board`
 ![OnBatery-Pro](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/54f687ed-8e7e-4512-ae53-29e4c6c326bc)
 
 
