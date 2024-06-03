@@ -1,5 +1,5 @@
 
-Due to the growing size of the code and the flash memory limitations of the common ESP32 boards (4 MB) on the market today, we know that **sometime in the future**, ESP32 boards with a minimum of 8 MB of flash memory will be required to run the OpenDTU-OnBattery firmware.
+Due to the growing size of the code and the flash memory limitations of the common ESP32 boards (4 MB) on the market today, we know that **sometime in the future**, ESP32 boards with a minimum of 8 MB of flash memory will be required to run the OpenDTU-OnBattery firmware. See [Announcement in #1025](https://github.com/helgeerbe/OpenDTU-OnBattery/issues/1025) for more details.
 
 _**Note: Users report that some board-versions have WiFi problems**_ https://github.com/helgeerbe/OpenDTU-OnBattery/issues/935#issuecomment-2138018534 
 
