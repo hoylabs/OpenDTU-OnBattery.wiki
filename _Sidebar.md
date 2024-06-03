@@ -2,16 +2,16 @@
 
 * [[Home|Home]]
 * [[FAQ|FAQ]]
-* [[How to Search for Solutions, Ask Questions, Report Problems|How-to-Search-for-Solutions,-Ask-Questions,-Report-Problems]]
-* [[Wie man nach Lösungen sucht, Fragen stellt, Probleme meldet|Wie-man-nach-Lösungen-sucht,-Fragen-stellt,-Probleme-meldet]]
+* [[First-Time Installation|WebFlasher_Introduction]]
+* [[Device Profiles (Pin Config)|Device Profiles]]
+* [[Upgrade from OpenDTU|Upgrade-from-OpenDTU-to-OpenDTUonBattery]]
+* [[Getting Help|How-to-Search-for-Solutions,-Ask-Questions,-Report-Problems]]
+* [[Hilfe erhalten|Wie-man-nach-Lösungen-sucht,-Fragen-stellt,-Probleme-meldet]]
 * [[Builds & Examples|Builds & Examples]]
-* [[Upgrade from OpenDTU to OpenDTU-OnBattery|Upgrade-from-OpenDTU-to-OpenDTUonBattery]]
-* [[Install OpenDTU-OnBattery first time on a new ESP32|WebFlasher_Introduction]]
 
 
 ## Advanced
 
-* [[Device Profiles - Pin Connections|Device Profiles]]
 * [[MQTT|MQTT]]
 * [[Web API|Web API]]
 * [[Debugging|Debugging]]
