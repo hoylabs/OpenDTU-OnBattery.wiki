@@ -126,10 +126,10 @@ Ein Neustart braucht man nur bei einer angeschlossene Batterie (der Wechselricht
 **Batterienutzung Start-Schwellwert** Geben Sie den Ladezustand der Batterie in % ein, der den Beginn des Entladezyklus definiert (der Wechselrichter nutzt die Batterie). Lesen Sie auch  https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough
 
 **Stop Threshold for Battery Discharging** enter the charge level % of the battery that defines the stop of the DISCHARGING cycle and start of the CHARGE cycle.
-**Batterienutzung Start-Schwellwert** Geben Sie den Ladezustand in % der Batterie ein, der das Ende des Entladezyklus und den Beginn des Ladezyklus bestimmt.    
+**Batterienutzung Stop-Schwellwert** Geben Sie den Ladezustand in % der Batterie ein, der das Ende des Entladezyklus und den Beginn des Ladezyklus bestimmt.    
 
 **Full Solar-Passthrough Start Threshold**  90% or 95% is recommended, when the battery charge level reaches this value, the entire power of the VICTRON is fed into the mains. This prevents the battery from "overcharging". For a full explanation, as well as how to disable it, read https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough 
-**Akku SOC - Start solar passthrough:** 90% oder 95% ist empfehlenswert. Erreicht der Ladestand der Batterie diesen Wert, danach wird die gesamte Leistung des VICTRON ins Stromnetz eingespeist. Dadurch wird ein „Überladen“ der Batterie vermieden. Eine ausführliche Erklärung und wie man sie deaktiviert, finden Sie unter https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough 
+**Full-Solar-Passthrough Start-Schwellwert:** 90% oder 95% ist empfehlenswert. Erreicht der Ladestand der Batterie diesen Wert, danach wird die gesamte Leistung des VICTRON ins Stromnetz eingespeist. Dadurch wird ein „Überladen“ der Batterie vermieden. Eine ausführliche Erklärung und wie man sie deaktiviert, finden Sie unter https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough 
 
 
 **The battery SoC (State of Charge) values are only used if the battery communication interface reported SoC updates in the last minute. Otherwise the Battery Voltage Thresholds will be used as fallback:** 
