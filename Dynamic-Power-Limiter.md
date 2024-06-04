@@ -75,7 +75,10 @@ Inverters whose MPPTs control more than one Input (e.g. HM-1500 with two MPPTs f
 - Prerequisite #2: Only the Inputs that deliver more than 2W will be taken into account.
 Based on the above conditions, OpenDTUonBattery will scale the limit appropriately.
 
-# Dynamic Power Limiter Screenshot
+# Dynamic Power Limiter Screenshot (Firmware 2024.06.03)
+![DPL Firmware 2024 06 03 DE-EN](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6c2834a0-18d6-46b4-93ac-069d3b7c4d30)
+
+# Dynamic Power Limiter Screenshot (earlier versions)
 ![OpenDTU-onBattery Dynamic Power Limiter DE - Bat- NewVersion](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/25dddc6b-10fb-47ae-8725-7ed69ae281cc)
 
 First, activate the Dynamic Power Limiter
@@ -95,12 +98,17 @@ Als erstes, aktivieren Sie den Dynamic Power Limiter
 
 **Input used for voltage measurements** Depending on your inverter, you have one or up to six Inputs. Select here the Input the OpenDTUonBattery uses to take information from. **Eingang für Spannungsmessungen** Wählen Sie den Eingang, an dem die Batterie hängt und von der OpenDTUonBattery benutzt wird um Informationen zu sammeln.
 
-**Lower Power Limit** Only if it has to produce at least this value (10W in this example) the inverter will be enabled. Otherwise, the inverter will remain disabled (yellow color https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters ). A number between 30W and 50W is recommended. As a rule of thumb, calculate the number of MPPTs of your inverter times 10 (HM-1500 = 2 MPPT = 2x10 = 20W)
-**Unteres Leistungslimit:** Nur wenn er mindestens diesen Wert (in diesem Beispiel 10 W) erzeugen muss, wird der Wechselrichter aktiviert. Andernfalls bleibt der Wechselrichter deaktiviert (gelbe Farbe https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters )
+**Minimum Power Limit:** Only if it has to produce at least this value (10W in this example) the inverter will be enabled. Otherwise, the inverter will remain disabled (yellow color https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters ). A number between 30W and 50W is recommended. As a rule of thumb, calculate the number of MPPTs of your inverter times 10 (HM-1500 = 2 MPPT = 2x10 = 20W)
+**Minimales Leistungslimit:** Nur wenn er mindestens diesen Wert (in diesem Beispiel 10 W) erzeugen muss, wird der Wechselrichter aktiviert. Andernfalls bleibt der Wechselrichter deaktiviert (gelbe Farbe https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters )
 Eine Zahl zwischen 30W und 50W ist empfehlenswert. Als Faust-Regel, rechnen Sie als Zahl die Anzahl MPPTs Ihres Wechselrichters mal 10 (HM-1500 = 2 MPPT = 2x10 = 20W)
 
-**Upper power limit:** This is the maximum limit of power generation that the inverter should produce. Today it is legally required in Germany not to exceed the limit of 600W. If the limit increases to 800W in the future, you should increase this figure to 800.
-**Oberes Leistungslimit:** Das ist da maximale Limit der Stromerzeugung, die der Wechselrichter produzieren sollte. Heute ist gesetzlich Vorgeschrieben das Limit von 600W nicht zu überschreiten. Wenn zukünftig das Limit sich auch 800W erhöhen wird, sollten Sie diese Zahl auf 800 erhöhen.
+**Base Load:** Used in case of no PowerMeter/lost connection to PowerMeter. It will set inverter production (if possible) to this limit.
+**Grundlast:** Relevant beim Betrieb ohne oder beim Ausfall des Stromzaehlers. Solange es die sonstigen Bedienungen zulassen (insb. Batterieladung) wird dieses Limit am Wechselrichter eingestellt.
+ 
+
+
+**Maximum Power limit:** This is the maximum limit of power generation that the inverter should produce. Today it is legally required in Germany not to exceed the limit of 600W. If the limit increases to 800W in the future, you should increase this figure to 800.
+**Maximales Leistungslimit:** Das ist da maximale Limit der Stromerzeugung, die der Wechselrichter produzieren sollte. Heute ist gesetzlich Vorgeschrieben das Limit von 600W nicht zu überschreiten. Wenn zukünftig das Limit sich auch 800W erhöhen wird, sollten Sie diese Zahl auf 800 erhöhen.
 
 **PowerMeter reading includes inverter output** Enable this option if the power meter reading is reduced by the inverter output. This is typically true. Under normal circumstances, it means the electricity produced by your inverter is measured by the Powermeter. Leave it Active, unless you know what you are doing: _ A probably common use case to DEACTIVATE is, that you don’t have access to your grid provider energy meter and/or you can’t install a Shelly or whatsoever. Like many people who live in an apartment. The power meter is locked up somewhere and you have to ask someone (Hausmeister) to get your reading. Every Anker or Zendur system can handle this situation. You have like 2-3 smart plugs in your flat, and your PV system matches just these few devices. In my previous flat I had to DEACTIVATE: I had my HM-600 on the 18.floor, I did not  have permanent access to my mains meter (this was somewhere in a locked area on the 18.floor) and I was not allowed to install a Shelly 3EM in my distribution box in my flat._
 **Stromzählermessung beinhaltet Wechselrichterleistung** Aktivieren Sie diese Option, wenn der Messwert des Leistungsmessers durch die Wechselrichterleistung reduziert wird. Diese Option ist unter normalen Umständen aktiv, d.h. der von Ihrem Wechselrichter erzeugte Strom wird vom Powermeter gemessen (diese Option eröffnet viele interessante Möglichkeiten, die zu einem späteren Zeitpunkt näher erläutert werden). 
