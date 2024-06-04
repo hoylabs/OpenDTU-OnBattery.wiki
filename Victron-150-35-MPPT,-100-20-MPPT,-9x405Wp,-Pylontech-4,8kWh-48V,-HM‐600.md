@@ -26,17 +26,19 @@ Here are some pictures of my Installation so far:
 ![WhatsApp Image 2023-09-15 at 17 46 18](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/4e342adb-3c02-44ac-a1b4-7a58a5f85685)
 
 
-Here are some pictures of my second PCB Version and the pin mapping.
+Here are some pictures of the PCB Version with Terminals and the schematic.
 
 ![Screenshot 2023-11-14 205545](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/4a98cbe0-2b5f-4986-92ac-e2919474aaf1)
 ![IMG_20231003_211457](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/313384e5-878f-45bc-a13d-486318352db7)
 ![IMG_20231003_211528](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/4d45dd23-de8d-4fcf-8422-e83905d125d2)
 ![Schematic_OpenDTU-onBattery-V4 0_2023-09-24](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/73faa797-aaff-483d-baad-19aec38fa2e8)
 
+Here are some pictures of the PCB Version with Plug and Play Connectors and the schematic.
+
 
 The pin mapping json file for my PCB can be downloaded here.
 
-https://drive.google.com/file/d/1YPi29GY9U1UjJn8m9xLDAxlYiCUk0H9c/view?usp=sharing
+https://drive.google.com/file/d/1GLrT0aK9K-aRN6jij3oEBK_kOthwY1h1/view?usp=drive_link
 
 CANH from Pylontech is Pin4 from the RJ45
 
