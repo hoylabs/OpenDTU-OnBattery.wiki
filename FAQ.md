@@ -36,6 +36,9 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Compile-your-own-Firmware-wi
 ## Can OpenDTU-onBattery handle the information of multiple Victron MPPTs?
 
 As of Firmware 2024.03.23, OpenDTUonBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
+
+As of Firmware 2024.06.03, OpenDTUonBattery supports up to three Victron MPPT charge controllers on ESP32-S3-USB boards (this fiddles with the available hardware UARTs to make it possible to use a third Victron MPPT. If three MPPTs are defined int the pin mapping, you will not be able to use the SmartShunt and JK BMS battery interfaces).
+
 ***
 
 ## Why is OpenDTU-onBattery does not work with a Victron SmartShunt and two Victron MPPTs?
