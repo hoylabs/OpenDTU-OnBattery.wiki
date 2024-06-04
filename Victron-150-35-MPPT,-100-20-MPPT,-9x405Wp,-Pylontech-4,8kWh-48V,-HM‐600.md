@@ -35,11 +35,10 @@ Here are some pictures of the PCB Version with Terminals and the schematic.
 
 Here are some pictures of the PCB Version with Plug and Play Connectors and the schematic.
 ![1](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/9b625834-fcbb-4316-ba4a-905cd3f06016)
-![2](https://github.c
+![2](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/8ed3c424-e6b6-45a1-b11d-135beec5bf3a)
 ![3](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/84e5ca0d-5577-450d-b9e3-058b11925c0a)
-om/helgeerbe/OpenDTU-OnBattery/assets/62470796/8ed3c424-e6b6-45a1-
 ![4](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/62470796/32683a23-c594-42d9-a55c-bd36be21f322)
-b11d-135beec5bf3a)
+
 
 
 The pin mapping json file for my PCB can be downloaded here.
