@@ -76,10 +76,8 @@ Inverters whose MPPTs control more than one Input (e.g. HM-1500 with two MPPTs f
 Based on the above conditions, OpenDTUonBattery will scale the limit appropriately.
 
 # Dynamic Power Limiter Screenshot (Firmware 2024.06.03)
+_(increase the Zoom Settings of your Internet Browser if you have difficulty to read the text on this picture)_
 ![DPL Firmware 2024 06 03 DE-EN](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6c2834a0-18d6-46b4-93ac-069d3b7c4d30)
-
-# Dynamic Power Limiter Screenshot (earlier versions)
-![OpenDTU-onBattery Dynamic Power Limiter DE - Bat- NewVersion](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/25dddc6b-10fb-47ae-8725-7ed69ae281cc)
 
 First, activate the Dynamic Power Limiter
 Als erstes, aktivieren Sie den Dynamic Power Limiter
