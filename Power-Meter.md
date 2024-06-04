@@ -172,3 +172,7 @@ Set unused pins to `-1`.
 The serial SML power meter requires the `rx` pin to be set, as serial data is received unsolicited and processed when it arrives.
 
 The SDM power meter requires the `rx` and `tx` pins are set, as the SDM device is actively queried for data. The `dere` pin pin is optional and if set, this pin controls the driver enable and receiver enable pins of the RS485 transceiver (the SDM library handles this pin).
+
+Note that using a second Victron MPPT will also conflict with the SDM power meter, and that conflict is not detected (yet).
+
+
