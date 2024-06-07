@@ -19,7 +19,7 @@ This is a fork of the Hoymiles project [OpenDTU](https://github.com/tbnobody/Ope
 
 OpenDTU-OnBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a [dynamic power limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter), the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
 
-`Note: OpenDTU-OnBattery can control inverters with NRF24L01+ or CMT2300A communication modules. It is not compatible with inverters using WiFi`
+`Note: OpenDTU-OnBattery can control inverters with NRF24L01+ or CMT2300A communication modules. It is not compatible with inverters using WiFi. Hoymiles has stopped active selling of the HMT-xxxx (NRF24L01+) series and offers (stand 07.06.2024) both HMS-xxx-xT (CMT2300A) and HMS-xxxW-xT (WiFi) product lines`
 
 ## History of the project
 
