@@ -20,10 +20,10 @@ You can put together your 8 MB or 16 MB system using individual components (exam
 
 Alternatively, there are a few 8 MB or 16 MB integrated boards available, or under development, which combine many peripheral connections. Examples:
 
-- There is OpenDTU-Fusion Board available (Battery CANbus and VE.Direct shield sold separately starting June 2024):
+- There is OpenDTU-Fusion Board available:
 <img width="640" alt="OpenDTU-Fusion2" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/b6bb3363-ad24-4f2d-a448-2cf2b7d3f578">
 
-(CANBus/VE.Direct add-on board is currently (May 2024) undergoing Beta-testing):
+with CANBus/VE.Direct add-on board for Battery CANbus and Victron MPPT/SHUNT communication:
 <img width="640" alt="OpenDTU-Fusion CAN" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e8737f3e-e311-491b-a7ff-0751e0800729">
 
 ***
