@@ -1,3 +1,9 @@
+## Does OpenDTU-OnBattery work without a battery?
+
+Yes, OpenDTU-OnBattery always worked in systems without battery. 
+
+In addition, you can activate the "solar panels only" option in the DPL (Dynamic Power Limiter) in order to achieve zero feed throttle (Nulleinspeisung) even if you do not use a battery.
+
 ## Is it possible to have 2 solar panels directly on the HOYMILES and connect the other 2 inputs to the 48v battery system?
 
 No, this is not supported. 
