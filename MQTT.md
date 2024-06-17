@@ -107,7 +107,6 @@ Note that, depending on your settings, some of the thresholds might have no effe
 | powerlimiter/status/threshold/soc/start | Not published if no battery interface configured or SoC is set to be ignored |
 | powerlimiter/status/threshold/soc/stop | Not published if no battery interface configured or SoC is set to be ignored |
 | powerlimiter/status/threshold/soc/full_solar_passthrough | Not published if no battery interface configured or SoC is set to be ignored or VE.Direct not enabled |
-| powerlimiter/status/upper_power_limit | |
 
 All thresholds have respective `cmd` topics (replace `status` with `cmd`), which allow to override the threshold. The overrides are non-persistent, unless the Web API/UI is used to save the DPL settings (the DPL settings will show the override values).
 
@@ -137,3 +136,7 @@ Three modes are implemented:
 The DPL counts the amount of times an attempt to configure the inverter to a particular state times out. This counter is used to decide to sent an inverter restart command, hoping to "revive" the inverter. If the counter keeps increasing even after multiple restart commands have been issued, the ESP restarts as a last resort. The thresholds to perform these actions are hard coded to 10 and 20 timeouts, respectively.
 
 Topic `powerlimiter/status/inverter_update_timeouts` can be monitored to be alerted by these timeouts.
+
+### Inverter
+| Topic                                   | R / W | Description                                          | Value                      |
+| powerlimiter/status/upper_power_limit | R | set maximum power limit of inverter | 0..P_max_inverter [W] |
