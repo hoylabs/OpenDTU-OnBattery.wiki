@@ -138,5 +138,6 @@ The DPL counts the amount of times an attempt to configure the inverter to a par
 Topic `powerlimiter/status/inverter_update_timeouts` can be monitored to be alerted by these timeouts.
 
 ### Inverter
-| Topic                                   | R / W | Description                                          | Value                      |
-| powerlimiter/status/upper_power_limit | R | set maximum power limit of inverter | 0..P_max_inverter [W] |
+
+| Topic                                 | R / W | Description                         | Value                 |
+| powerlimiter/status/upper_power_limit | R     | set maximum power limit of inverter | 0..P_max_inverter [W] |
