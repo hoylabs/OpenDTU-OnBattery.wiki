@@ -107,6 +107,7 @@ Note that, depending on your settings, some of the thresholds might have no effe
 | powerlimiter/status/threshold/soc/start | Not published if no battery interface configured or SoC is set to be ignored |
 | powerlimiter/status/threshold/soc/stop | Not published if no battery interface configured or SoC is set to be ignored |
 | powerlimiter/status/threshold/soc/full_solar_passthrough | Not published if no battery interface configured or SoC is set to be ignored or VE.Direct not enabled |
+| powerlimiter/status/upper_power_limit | |
 
 All thresholds have respective `cmd` topics (replace `status` with `cmd`), which allow to override the threshold. The overrides are non-persistent, unless the Web API/UI is used to save the DPL settings (the DPL settings will show the override values).
 
