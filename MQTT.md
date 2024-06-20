@@ -143,3 +143,7 @@ Topic `powerlimiter/status/inverter_update_timeouts` can be monitored to be aler
 | ------------------------------------- | -- | ----------------------------------- |------------------ |
 | powerlimiter/status/upper_power_limit | R  | get currently set maximum power limit of inverter |     |
 | powerlimiter/cmd/upper_power_limit    | W  | set maximum power limit of inverter | 0..P_max_inverter [W] |
+| powerlimiter/status/target_power_consumption | R  | get currently set target grid consumption |     |
+| powerlimiter/cmd/target_power_consumption    | W  | set target grid consumption | -P_grid..P_grid [W] |
+
+
