@@ -31,7 +31,7 @@ The inverter should no longer turn off
 
 ## Compensation for shaded modules/inputs by overscaling
 
-This feature only applies to solar-powered inverters and is included in firmware starting from release 2024.05.?? (see #956).
+This feature only applies to solar-powered inverters and is included in firmware starting from release **2024.06.??**.
 
 By default the currently consumed energy reported by the power meter is set as the inverter limit to achieve zero feed in.
 When one or multiple inputs are delivering less power than others, e.g. because of shading on a module, the inverter limit will be too low to deliver the required amount of energy.
