@@ -99,6 +99,8 @@ Note that huawei.power needs to be set to an unused GPIO pin, otherwise communic
 Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. 
 The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
 
+`IMPORTANT: The example below shows an older ESP32 Version with 4MB Flash memory. The GPIOs of ESP32-S3 boards can have differences compared to the ESP32 board graphic below. For example, on some ESP32-S3 boards, GPIO 22 and 27 are not available (or used internally)`
+
 ![Wiring_ESP32_HUWAI ONLY - 5V3 3V](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/269bf79f-cf27-46a4-995b-f2ee15c0f93e)
 
 As mentioned previously the Joy-IT SBC-CAN01 has two power inputs, VCC1 and VCC
