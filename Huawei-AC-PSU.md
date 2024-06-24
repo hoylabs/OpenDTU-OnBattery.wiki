@@ -148,6 +148,8 @@ This decides how the relay establishes a connection:
 
 This behavior is controlled by a jumper at many relays - in the pictures above, this is the case for the red relay. The jumper "High//Low Level Trigger Selection" controls when the relay closes. "High" means that the relay closes (i.e. makes a connection from COM to NC) when there is a voltage difference between signal and GND/Minus.
 
+`IMPORTANT: The example below shows an older ESP32 Version with 4MB Flash memory. Since the second quarter of 2024 we strongly recommend to new users to procure the new version ESP32-S3 which has 8/16/32 MB Flash (many models available) because soon the OpenDTU-OnBattery Firmware will exceed the memory capacity of the normal ESP32 4MB boards. The GPIOs of ESP32-S3 boards can have differences compared to the ESP32 board graphic below. For example, on some ESP32-S3 boards, GPIO 22 and 27 are not available (or used internally). IF you allocate Pins that are not available on your ESP32-S3, your board will *FREEZE* when you activate the corresponding option`
+
 ![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300updRJ45](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/24e0969d-dfd7-4b21-bffd-b262d49ebc9d)
 
 
