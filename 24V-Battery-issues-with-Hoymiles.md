@@ -34,3 +34,12 @@ Basically at an input current >~10A it reaches a saturation point. No matter ho 
 > The input electrolytic capacitors on the hoymiles inverters are rated to 65V. Electrolytic capacitor lifetime is strongly affected by voltage. Rule of thumb - half the voltage doubles the lifetime.
 > The next issue is the max transient input voltage. e.g assume inverter is running at max power and BMS/switch/ or relay is opened. In this instance inductive kick will result in far higher voltage. It is plausible to vastly exceed the 65V rating.
 So if 48V is used I would be careful not to disconnect the input voltage when under output load.
+
+
+There is one more helpful hint, courtecy of member Tehzap:
+> I had a similar problem initially when operating both mppts on a 24V battery. 
+I observed different power input on both channels, although obviously the same is expected. Also the AC power output was fluctuating between the real and an odd number. 
+The real output was measured by a Shelly in series, which showed that actually only the measurement was fluctuating but not the real power output. 
+**What solved the issue for me was connecting the negative channels using a Y cable instead of leading two separate negative cables to my busbar.** 
+Since then I got identical power output and no more power fluctuations in openDTU.
+
