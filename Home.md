@@ -36,7 +36,7 @@ This project is still under development and adds following features:
 * Voltage correction that takes the voltage drop because of the current output load into account (not 100% reliable calculation)
 * Can read the current solar panel power from the Victron MPPT and adjust the limiter accordingly to not save energy in the battery (for increased system efficiency). Increases the battery lifespan and reduces energy loses
 * Settings can be configured in the UI
-* Battery support: Read the voltage from Victron MPPT charge controller or from the Hoymiles DC inputs and starts/stops the power producing based on configurable voltage thresholds
+* Battery support: Read the voltage from Victron MPPT charge controller or from the Hoymiles DC inputs and starts/stops the power producing based on configurable voltage thresholds (Battery voltage is indicator of the State of Charge (SOC) % percent.)
 * Battery support: Read the SOC% for starting/stopping the power output and provide the battery data:
   - via CAN bus (SN65HVD230 interface) for Pylontech/Pylontech compatible batteries
   - via Victron SmartShunt (using Ve.Direct protocol).
