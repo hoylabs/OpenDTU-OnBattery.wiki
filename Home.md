@@ -42,8 +42,8 @@ This project is still under development and adds following features:
   - via Victron SmartShunt (using Ve.Direct protocol).
   - via Jikong (JK) BMS (using serial connection)
   - via MQTT (Broker)  
-* Huawei R4850G2 power supply unit that can act as AC charger. Supports status shown on the web interface and options to set voltage and current limits on the web interface and via MQTT. Connection is done using CAN bus (needs to be separate from Pylontech CAN bus) via MCP2515/TJA1050 interface
-* Since Firmware Version 2024.03.23 it can handle connections from two Victron MPPTs simultaneously 
+* Huawei R4850G2 power supply unit that can act as AC charger. Supports status shown on the web interface and options to set voltage and current limits on the web interface and via MQTT. Connection is done using CAN bus (needs to be separate from Pylontech CAN bus) via MCP2515/TJA1050 interface. `Note: Huawei R4850G2 control is not currently possible with inverters with CMT2300A communication module`
+* Since Firmware Version 2024.06.03 it can handle connections from up to three Victron MPPTs simultaneously 
 
 ## Examples (illustrative)
 
