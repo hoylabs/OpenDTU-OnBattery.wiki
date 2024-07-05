@@ -44,6 +44,17 @@ Most probably, differences in length of the DC+ cables is less of concern as the
 
 ### User Experience
 
+(to be translated)
+https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/1084
+
+From spcqike: der gleichmäßige und gute / feste Anschluss aller Kabel ist sehr wichtig. Da reicht manchmal schon eine nicht ganz feste Mutter, eine schlechte MC4-Stecker-Crimpung oder ein minderwertiger Zwischenstecker/Adapter :)
+
+Zum technischen Hintergrund, was bei dir das Problem gewesen sein kann:
+
+die DC(-) Ausgänge am Wechselrichter sind intern alle verbunden. (lediglich die DC(+) sind einzeln oder, wie beim HM-1500, paarweise verbunden). Hat nun eine DC(-) Leitung zur Batterie einen höheren Widerstand, sucht sich der Strom halt den Weg des Geringsten. der Strom von DC3(+) kann dann auch über DC1(-) zurück fließen. Bei Solarpaneelen ist das technisch unmöglich, bei Batterien hingegen quasi immer der Fall. Nun messen die Wechselrichter die Eingangsleistung im DC(-) Strang eines jeden Strings.
+
+Dadurch passiert es, dass der Strom bspw. in DC3/4 rein kommt, durch vom MPPT umgesetzt wird aber über DC1/2 abfließt und dort als Leistung gezählt wird. Dadurch drosselt der WR die echte Leistung auf DC1/2, setzt dort weniger Strom um, er zählt ja aber noch den "Abfluss" von DC3/4 als imaginäre Produktion auf DC1/2.
+
 See here: https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/984
 
 One member describes: 
