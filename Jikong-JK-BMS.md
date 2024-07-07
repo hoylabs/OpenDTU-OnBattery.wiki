@@ -23,6 +23,6 @@ See [[the respective documentation|JK‐B* BMS]] for details on how to connect t
 
 ![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/a3ea295a-35ee-4358-b4c5-e18a5692e937)
 
-The new-style Inverter BMS `JK-PBxAxxSxxP` are also supported.
+The new-style Inverter BMS `JK-PBxAxxSxxP` are also supported (tested Hardware v15 and Firmware v15.10).
 
 See [[the respective documentation|JK‐PB* Inverter BMS]] for details on how to connect these models.
