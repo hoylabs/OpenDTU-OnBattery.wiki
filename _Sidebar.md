@@ -26,7 +26,8 @@
 * [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
 * [[Pylontech battery|Pylontech battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
-* [[Jikong JK BMS|Jikong JK BMS]]
+* [[JK-B* BMS|Jikong JK BMS]]
+* [[JK-PB* Inverter-BMS|JK Inverter-BMS]]
 * [[HOYMILES|HOYMILES]]
 * [[Einschaltstrombegrenzung für Balkonkraftwerke - Inrush current limiter|Einschaltstrombegrenzung-für-Balkonkraftwerke-‐-Inrush-current-limiter]]
 
