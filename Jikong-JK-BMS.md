@@ -25,4 +25,4 @@ See [[the respective documentation|JK‐B* BMS]] for details on how to connect t
 
 The new-style Inverter BMS `JK-PBxAxxSxxP` are also supported.
 
-See [[the respective documentation|JK‐PB* BMS]] for details on how to connect these models.
+See [[the respective documentation|JK‐PB* Inverter BMS]] for details on how to connect these models.
