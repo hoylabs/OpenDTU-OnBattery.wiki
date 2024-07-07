@@ -1,10 +1,10 @@
 # JK (Jikong) BMS support
 
-This project supports communication with a JK BMS using a wired medium. Parameters are polled at customizable intervals and displayed in the Web UI as well as published to the MQTT broker. The main benefit is usage of the battery State of Charge (SoC) value to control the Dynamic Power Limiter.
+This project supports communication with a JK BMS using a wired medium. Parameters are polled at customizable intervals and displayed in the Web UI as well as published to the MQTT broker. The main benefit is usage of the battery State of Charge (SoC) value and the battery voltage as measured by the BMS to control the Dynamic Power Limiter.
 
 ## Supported Devices
 
-This feature was tested against a JK-B1A24S15P model. It is assumed that all JK BMS implement the same protocol on their UART interface. The following models are listed in a manual that includes the tested model:
+This feature was developed against a JK-B1A24S15P model. It is assumed that all JK BMS (in this series) implement the same protocol on their UART interface. The following models are listed in a manual that includes the tested model:
 
 ```
 JK-BD6AxxS-6P  / JK-BD6AxxS-8P
@@ -13,11 +13,11 @@ JK-BD6AxxS-20P / JK-B1AxxS-15P
 JK-B2AxxS-15P  / JK-B2AxxS-20P
 ```
 
-Notice that buying the BMS with the CAN interface or the GPS feature might conflict with the UART interface.
+Notice that buying the BMS with the CAN interface or the GPS feature might conflict with this UART interface.
 
 ## RS485-TTL (UART) Jack
 
-This is the pinout of the RS485-TTL (UART) communication jack on a JK BMS (4 Pin, JST SH 1.25mm pitch), which is labeled "GPS":
+This is the pinout of the RS485-TTL (UART) communication jack on an JK BMS (4 Pin, JST SH 1.25mm pitch), which is labeled "GPS":
 
 ```
 ┌────  ─────  ────┐
@@ -61,7 +61,7 @@ Use this setup only over short distances as it is not robust against interferenc
 
 Use the `TTL-UART on MCU` interface type in the OpenDTU-OnBattery settings for this setup.
 
-### Untested: RS485 with Transceiver and UART-TTL
+### RS485 with Transceiver and UART-TTL
 
 Using the original JK BMS RS485 adapter, the wiring can be completed using an RS485 to UART-TTL converter board. Search for `DEBO TTL-RS485` on [reichelt.de](https://www.reichelt.de/entwicklerboard-uart-ttl-zu-rs485-converter-debo-ttl-rs485-p316262.html) for an example. For the UART receive pin on the ESP32 an input-only pin may be used.
 
