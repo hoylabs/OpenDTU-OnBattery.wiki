@@ -66,7 +66,7 @@ This setup also works over long distances for the RS485 lines.
 └────────┘         └───────────┘       └────────┘         └───────┘
 ```
 
-Use the `TTL-UART on MCU` interface type in the OpenDTU-OnBattery settings for this setup. The ESP32 will talk UART to the converter board. The RS485 transceiver is transparent to the ESP32. That also means it has no explicit control over the transmitter or receiver. That in turn might cause the ESP32 to read its own data. If that's the case, you will see errors in the message output (web console, serial interface), but the communication should still work. This is still to be tested.
+Use the `TTL-UART on MCU` interface type in the OpenDTU-OnBattery settings for this setup. The ESP32 will talk UART to the converter board. The RS485 transceiver is transparent to the ESP32. That also means it has no explicit control over the transmitter or receiver. That in turn might cause the ESP32 to read its own data (only for bad converter boards).
 
 ## RS485 with Transceiver only
 
