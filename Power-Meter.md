@@ -1,12 +1,12 @@
 Power Meter supports 6 different providers:
 
+* MQTT
 * SDM 1 phase (SDM120/220/230)
 * SDM 3 phase (SDM72/630)
 * HTTP(S)+JSON
-* SML (OBIS 16.7.0)
+* SML/OBIS over serial connection
 * SMA HomeManager 2.0
-* MQTT
-* Tibber Pulse (via Tibber Bridge) ([Work in Progress](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/915))
+* HTTP(S)+SML, e.g., Tibber Pulse (via Tibber Bridge)
 
 ### Examples for HTTP(S) + JSON: 
 
@@ -126,11 +126,11 @@ Messages like this imply that your MQTT Server refused the connection
 > 17:35:58.168  Disconnect reason:TCP_DISCONNECTED
 
 
-### Tibber Pulse ([Work in Progress](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/915))
+### Tibber Pulse (via Tibber Bridge)
 
-A member has built upon the "HTTP(S) + JSON" Power Meter to support the [Tibber Pulse](https://tibber.com/de/store/produkt/pulse-ir). The current power drawn from the grid is fetched using the local web server from the Tibber Bridge. No external requests through the internet (Tibber API) required.
+A member has built upon the "HTTP(S) + JSON" Power Meter to support the [Tibber Pulse](https://tibber.com/de/store/produkt/pulse-ir). The current power drawn from the grid is fetched using the local web server from the Tibber Bridge. No external requests through the Internet (Tibber API) required.
 
-To ensure that the consumption values from the Tibber Pulse are always up-to-date and can be read out independently of an Internet connection, the local web server of the Tibber Bridge must be permanently activated.
+To ensure that the consumption values from the Tibber Pulse are always up-to-date and can be read out independently of an Internet connection, the local web server of the Tibber Bridge must be permanently activated. The Tibber Bridge serves raw SML messages at a particular HTTP URL.
 
 **Activate the Tibber Bridge web server permanently:**
 1. Make a note of the password on the bridge (it is on the QR code), e.g. ABCD-AA11.
@@ -146,9 +146,9 @@ As soon as the Tibber-Bridge web server has been activated, the credentials can 
 
 **'http://{IP}/data.json?node_id=1'** must be entered as the URL.
 
-**'{IP}'** is to be replaced with the IP of the bridge, e.g. **'http://{IP}/data.json?node_id=1'**
+**'{IP}'** is to be replaced with the IP of the bridge, e.g. **'http://10.133.70.1/data.json?node_id=1'**
 
-**Username** is 'admin' and the **Password** here is also the password on the bridge.
+Select authorization type `Basic` and enter `admin` as Username and the password obtained in step 1 above.
 
 ### SDM & Serial SML
 
@@ -174,5 +174,3 @@ The serial SML power meter requires the `rx` pin to be set, as serial data is re
 The SDM power meter requires the `rx` and `tx` pins are set, as the SDM device is actively queried for data. The `dere` pin pin is optional and if set, this pin controls the driver enable and receiver enable pins of the RS485 transceiver (the SDM library handles this pin).
 
 Note that using a second Victron MPPT will also conflict with the SDM power meter, and that conflict is not detected (yet).
-
-
