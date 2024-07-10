@@ -25,4 +25,10 @@ See [[the respective documentation|JK‐B* BMS]] for details on how to connect t
 
 The new-style Inverter BMS `JK-PBxAxxSxxP` are also supported (tested Hardware v15 and Firmware v15.10).
 
+Non-exhaustive list of improvements on Inverter BMS compared to older models:
+* firmware upgrades
+* programmable dry contacts (relay switches)
+* voltage settings for 0% and 100% SoC (also available on older models, but only if they were shipped with newer firmware (depends on the date of purchase))
+* **to be explored:** Modbus-compatible RS485 communication, which carries much more settings and more info than the existing serial protocol
+
 See [[the respective documentation|JK‐PB* Inverter BMS]] for details on how to connect these models.
