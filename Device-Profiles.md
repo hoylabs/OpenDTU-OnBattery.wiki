@@ -166,7 +166,18 @@ See the [upstream project's documentation](https://www.opendtu.solar/firmware/de
 | powermeter.tx   | integer   | Serial power meter transmit pin (required for SDM, invalid for SML) |
 | powermeter.dere | integer   | Serial power meter "driver/receiver enable" pin (only for SDM, optional) |
 
-## Example configuration with most options
+## Information on GPIO Pins on ESP32-S3 Boards
+Since the second quarter of 2024 we strongly recommend to new users to procure the new version ESP32-S3 which has 8/16/32 MB Flash (many models available) because soon the OpenDTU-OnBattery Firmware will exceed the memory capacity of the normal ESP32 4MB boards.
+
+**IF you allocate GPIO Pins that are not available on your ESP32-S3, your board will *FREEZE* when you activate the corresponding option**
+
+On some ESP32-S3 boards, GPIO 22 and 27 are not available (or used internally). 
+
+On ESP32-S3 boards with Octal SPI flash/PSRAM memory embedded, the pins GPIO35, GPIO36 and GPIO37 are used for the internal communication between ESP32-S3 and SPI flash/PSRAM memory, thus not available for external use.
+
+![ESP32-S3 Not use GPIO 35-36-37](https://github.com/user-attachments/assets/645378e6-e1a6-4765-88d8-cae6a348a80a)
+
+## Example ESP32 Board configuration with most options (not ESP32-S3 Board)
 
 `IMPORTANT: The example below shows an older ESP32 Version with 4MB Flash memory. Since the second quarter of 2024 we strongly recommend to new users to procure the new version ESP32-S3 which has 8/16/32 MB Flash (many models available) because soon the OpenDTU-OnBattery Firmware will exceed the memory capacity of the normal ESP32 4MB boards. The GPIOs of ESP32-S3 boards can have differences compared to the ESP32 board graphic below. For example, on some ESP32-S3 boards, GPIO 22 and 27 are not available (or used internally). IF you allocate Pins that are not available on your ESP32-S3, your board will *FREEZE* when you activate the corresponding option`
 
