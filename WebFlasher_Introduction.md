@@ -34,3 +34,21 @@ Select the appropriate USB Serial Port and click Connect. / den zutreffenden USB
 
   
 ![WebFlasher Page 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fbb5a063-fa50-4207-9b73-76a5a9b21c68)
+
+## Subsequent Updates
+
+You can update the Firmware of your OpenDTU-OnBattery "Over The Air" by selecting Settings, Firmware Upgrade, Choose File and selecting the Firmware you have downloaded beforehand on your PC.
+
+![Firmware Upgrade](https://github.com/user-attachments/assets/b72066d5-a70e-436e-adb2-50301f96238e)
+
+Where to find the Firmware to download:
+
+The pre-compiled binary files can be found on the GitHub [Releases Page](https://github.com/helgeerbe/OpenDTU-OnBattery/releases) (under "Assets"). 
+
+Currently there are pre-compiled binaries for ESP32 and ESP32-S3 MCUs.
+
+Select the appropriate OTA ("Over The Air") file.
+
+![Overview PRe-Compiled Binaries STD OpenDTU](https://github.com/user-attachments/assets/db3b679b-6052-47bf-ae08-1064b043f42a)
+
+
