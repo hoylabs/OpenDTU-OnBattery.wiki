@@ -91,7 +91,6 @@ Als erstes, aktivieren Sie den Dynamic Power Limiter
 
 ***
 
-Translated with DeepL.com (free version)
 **Hysteresis** The OpenDTUonBattery regularly checks the power consumption data from the electricity meter and adjusts the power production if necessary. With this number (25W), the OpenDTUonBattery will tolerate changes of up to minus-25W to +25Watt from the "Target grid Consumption" (here minus-30W) before it starts to adjust the power of the inverter. So between -55W (-30-25) and -5W (-30+25) no adjustment of the inverter is made.
 
 **Hysterese für den angestrebten Netzbezug:** Die OpenDTUonBattery überprüft regelmäßig die Stromverbrauchsdaten vom Stromzähler und gegebenenfalls passt die Stromproduktion ein. Mit dieser Zahl (25W) wird die OpenDTUonBattery Änderungen von bis zu minus-25W bis +25Watt vom „Angestrebter Netzbezug“ (hier minus-30W) dulden, bevor sie anfängt die Leistung des Wechselrichters anzupassen. Also zwischen -55W (-30-25) und -5W (-30+25) wird keine Anpassung des Wechselrichters gemacht.
@@ -104,9 +103,11 @@ Translated with DeepL.com (free version)
 
 ***
 
-**Inverter is powered by solar modules** You have connected the inverter to a battery. This option must remain deactivated.
+**Inverter is powered by solar modules** You have connected the inverter to a battery: This option must remain deactivated. 
+You have no battery thus, the inverter is connected to solar panels: This option can be activated and the Dynamic Power Limiter will refrain from DEACTIVATING the inverter when there is no electricity consumption; the inverter will be set in that case according to the settings of "Base Load" (see below).
 
 **Wechselrichter wird von Solarmodulen gespeist** Sie haben den Wechselrichter an eine Batterie angeschlossen. Diese Option muss ausgeschaltet bleiben.
+Sie haben keine Batterie und der Wechselrichter ist an die Solarzellen angeschlossen: Diese Option kann aktiviert werden, daraufhin wird der dynamische Leistungsbegrenzer den Wechselrichter nicht DEAKTIVIEREN wenn kein Stromverbrauch vorhanden ist; der Wechselrichter wird in diesem Fall gemäß den Einstellungen von "Grundlast" (siehe unten) eingestellt.
 
 ***
 
