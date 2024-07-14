@@ -15,4 +15,8 @@ Important notice: The fuses this (crazy German) guy is playing with, THEY ARE NO
 The most important sentence you should know:
 **Current always goes through the point of lowest resistance** - And this is your charge controller! It is practically impossible that one string will be so shaded that the other string will manage to push electricity through it (instead of sending it to the charge controller).  
 
-And here is a video from the sdame guy explaining the difference between Bypass vs. Blocking diodes: [Bypass vs. Blocking Confusion and why solar panels DO NOT act as a diode!](https://www.youtube.com/watch?v=J9jqUwOdnEI)
+*However* what happens if one of your solar panels fails and shortcuts (**and the panel's diode does not work**)? Then you may have a new point of lowest resistance!
+Here is a short video explanation about how things can go terribly wrong in a parallel connection: [Solar Panels and Shade = Bypass Diodes](https://youtu.be/GFjL0-r6LbY?t=258)
+
+And here is a video explaining the difference between Bypass vs. Blocking diodes: [Bypass vs. Blocking Confusion and why solar panels DO NOT act as a diode!](https://www.youtube.com/watch?v=J9jqUwOdnEI)
+
