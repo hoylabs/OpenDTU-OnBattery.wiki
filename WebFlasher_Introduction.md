@@ -59,26 +59,26 @@ Most ESP32-S3 boards have two Type-C connection Ports, one USB and one USB-to-AR
 As a rule of the thumb, use the pre-compiled binaries with *_usb* at the end of the name (whether you flash with cable or OTA). 
 
 - **First Flash:**
-  - Use *opendtu-generic_esp32s3_usb.factory.bin* (For boards with integrated usb connection)
+  - Use *opendtu-onbattery-generic_esp32s3_usb.factory.bin* (For boards with integrated usb connection)
   - With cable, you can flash opendtu-generic_esp32s3_usb.factory.bin **using any of the two Ports.** 
   
 `Additional Information (for the nerds): If you are connected to the port with the USB-to-UART bridge, there will be no output after starting because the console's output is sent to the native USB port.`
 
 - **OTA Update:**
-  - Use *opendtu-generic_esp32s3_usb.bin* (For boards with integrated usb connection)
+  - Use *opendtu-onbattery-generic_esp32s3_usb.bin* (For boards with integrated usb connection)
 
 
 
-`Additional Information (for the nerds): The variant opendtu-generic_esp32s3.factory.bin / opendtu-generic_esp32s3.bin (For boards with usb-uart bridge) continues to write messages via UART, using a hardware UART, and this data is then translated to USB by the UART bridge.` 
+`Additional Information (for the nerds): The variant opendtu-onbattery-generic_esp32s3.factory.bin / opendtu-onbattery-generic_esp32s3.bin (For boards with usb-uart bridge) continues to write messages via UART, using a hardware UART, and this data is then translated to USB by the UART bridge.` 
 
 ## Extra information for users with Fusion DTU Boards
 
-Use the same pre-compiled binaries as for the ESP32-S3 boards i.e. opendtu-generic_esp32s3_usb.factory.bin / opendtu-generic_esp32s3_usb.bin
+Use the same pre-compiled binaries as for the ESP32-S3 boards i.e. opendtu-onbattery-generic_esp32s3_usb.factory.bin / opendtu-onbattery-generic_esp32s3_usb.bin
 
 ## Extra information for users with onBattery Pro PCB Boards
 
 The boards arrive already flashed. 
 
-For OTA Updates, use the opendtu-generic_esp32s3_usb.bin
+For OTA Updates, use the opendtu-onbattery-generic_esp32s3_usb.bin
 
 
