@@ -103,11 +103,11 @@ Als erstes, aktivieren Sie den Dynamic Power Limiter
 
 ***
 
-**Inverter is powered by solar modules** You have connected the inverter to a battery: This option must remain deactivated. 
-You have no battery thus, the inverter is connected to solar panels: This option can be activated and the Dynamic Power Limiter will refrain from DEACTIVATING the inverter when there is no electricity consumption; the inverter will be set in that case according to the settings of "Base Load" (see below).
+**Inverter is powered by solar modules** a.If you have connected the inverter to a battery= This option must remain deactivated. 
+b.If you have no battery thus the inverter is connected to your solar panels= If you activate this option, the Dynamic Power Limiter will NOT DEACTIVATE the inverter when there is no electricity consumption; instead, the inverter will be set to the limit according to the settings of "Base Load" (see below).
 
-**Wechselrichter wird von Solarmodulen gespeist** Sie haben den Wechselrichter an eine Batterie angeschlossen. Diese Option muss ausgeschaltet bleiben.
-Sie haben keine Batterie und der Wechselrichter ist an die Solarzellen angeschlossen: Diese Option kann aktiviert werden, daraufhin wird der dynamische Leistungsbegrenzer den Wechselrichter nicht DEAKTIVIEREN wenn kein Stromverbrauch vorhanden ist; der Wechselrichter wird in diesem Fall gemäß den Einstellungen von "Grundlast" (siehe unten) eingestellt.
+**Wechselrichter wird von Solarmodulen gespeist** a.Sie haben den Wechselrichter an eine Batterie angeschlossen= Diese Option muss ausgeschaltet bleiben.
+b.Sie haben keine Batterie und der Wechselrichter ist an die Solarzellen angeschlossen= Diese Option kann aktiviert werden, daraufhin wird der dynamische Leistungsbegrenzer den Wechselrichter NICHT DEAKTIVIEREN wenn kein Stromverbrauch vorhanden ist; der Wechselrichter wird in diesem Fall gemäß den Einstellungen von "Grundlast" (siehe unten) eingestellt.
 
 ***
 
