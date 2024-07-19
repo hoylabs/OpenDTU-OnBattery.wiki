@@ -2,7 +2,18 @@ Enable the switch "Inverter is powered by solar modules" in the DPL settings:
 
 ![image](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/3578416/3b5bafc8-cf9e-41dd-80cb-522dcd447b71)
 
-Other DPL settings (those that are still presented when this switch is enabled), apply to all systems and are described in the [parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter).
+Other DPL settings (those that are still presented when this switch is enabled), apply to all systems and are described in the [For all options look here (Dynamic-Power-Limiter)](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter).
+
+**Inverter is powered by solar modules:** a.If you have connected the inverter to a battery= This option must remain deactivated. 
+b.If you have no battery thus the inverter is connected to your solar panels= If you activate this option, the Dynamic Power Limiter will NOT DEACTIVATE the inverter when there is no electricity consumption; instead, the inverter will be set to the limit according to the settings of "Base Load" (see below).
+
+**Base Load:** Used in case of no PowerMeter/lost connection to PowerMeter. It will set inverter production (if possible) to this limit.
+
+**Wechselrichter wird von Solarmodulen gespeist:** a.Sie haben den Wechselrichter an eine Batterie angeschlossen= Diese Option muss ausgeschaltet bleiben.
+b.Sie haben keine Batterie und der Wechselrichter ist an die Solarzellen angeschlossen= Diese Option kann aktiviert werden, daraufhin wird der dynamische Leistungsbegrenzer den Wechselrichter NICHT DEAKTIVIEREN wenn kein Stromverbrauch vorhanden ist; der Wechselrichter wird in diesem Fall gemäß den Einstellungen von "Grundlast" (siehe unten) eingestellt.
+
+**Grundlast:** Relevant beim Betrieb ohne oder beim Ausfall des Stromzaehlers. Solange es die sonstigen Bedienungen zulassen (insb. Batterieladung) wird dieses Limit am Wechselrichter eingestellt.
+
 
 ### IMPORTANT NOTE FOR USERS UPDATING THEIR SYSTEM FROM PREVIOUS VERSIONS
 
