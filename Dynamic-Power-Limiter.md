@@ -117,7 +117,16 @@ b.Sie haben keine Batterie und der Wechselrichter ist an die Solarzellen angesch
 
 ***
 
-**Minimum Power Limit:** Only if it has to produce at least this value (10W in this example) the inverter will be enabled. Otherwise, the inverter will remain disabled (yellow color https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters ). A number between 30W and 50W is recommended. As a rule of thumb, calculate the number of MPPTs of your inverter times 10 (HM-1500 = 2 MPPT = 2x10 = 20W)
+**Minimum Power Limit:** Only if it has to produce at least this value (10W in this example) the inverter will be enabled. 
+Otherwise, the inverter will remain disabled (yellow color https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters ). 
+`CAUTION!: Too low values (eg 10W in this example) risk of "blocking" your inverter, thus requiring a restart.`
+As a rule of thumb, calculate 12W for every MPPT your inverter has e.g. for HM-1500 (2 MPPT) the minimum should be 2x12 = 24W
+`Important Update: Minimum Power Limit is transfered as percentage % to the inverter. For the HM-1500, 24W would mean 1,6% percent.`
+`UNFORTUNATELY the Hoymiles accepts only the integer part of the relayed command: 1,6% percent becomes 1% = 15W! This is much less than the 24W we mentionned - there is risk your inverter may freeze and require restart!!!`
+`SOLUTION: Calculate the minimum value (number of MPPTS multiplied by 12W) your inverter must have, e.g. for the HM-1500, 2 MPPT x 12W = 24W.
+Calculate what this value represent in percent for this inverter, e.g. for the HM-1500 24W divided by 1500W = 1,6% percent.
+Round this percent to the next highest integer value, e.g. 1,6% should be 2% percent.
+Calculate the Watt value based on the new percentage, e.g. 2% percent of the HM-1500 is 2% x 1500 = 30W. Subsequently, enter 30W as Minimum Power Limit (instead of the 24W calculated initially).`
 
 **Minimales Leistungslimit:** Nur wenn er mindestens diesen Wert (in diesem Beispiel 10 W) erzeugen muss, wird der Wechselrichter aktiviert. Andernfalls bleibt der Wechselrichter deaktiviert (gelbe Farbe https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters )
 Eine Zahl zwischen 30W und 50W ist empfehlenswert. Als Faust-Regel, rechnen Sie als Zahl die Anzahl MPPTs Ihres Wechselrichters mal 10 (HM-1500 = 2 MPPT = 2x10 = 20W)
