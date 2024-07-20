@@ -116,7 +116,7 @@ b.Sie haben keine Batterie und der Wechselrichter ist an die Solarzellen angesch
 **Eingang für Spannungsmessungen** Wählen Sie den Eingang, an dem die Batterie hängt und von der OpenDTUonBattery benutzt wird um Informationen zu sammeln.
 
 ***
-
+###Minimum Power Limit - Minimales Leistungslimit
 **Minimum Power Limit:** Only if it has to produce at least this value (10W in this example) the inverter will be enabled. 
 Otherwise, the inverter will remain disabled (yellow color https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters ). <br/>
 `CAUTION!: Too low values (eg 10W in this example) risk of "blocking" your inverter, thus requiring a restart.`<br/>
