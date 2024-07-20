@@ -116,27 +116,29 @@ b.Sie haben keine Batterie und der Wechselrichter ist an die Solarzellen angesch
 **Eingang für Spannungsmessungen** Wählen Sie den Eingang, an dem die Batterie hängt und von der OpenDTUonBattery benutzt wird um Informationen zu sammeln.
 
 ***
-###Minimum Power Limit - Minimales Leistungslimit
+### Minimum Power Limit - Minimales Leistungslimit 
 **Minimum Power Limit:** Only if it has to produce at least this value (10W in this example) the inverter will be enabled. 
 Otherwise, the inverter will remain disabled (yellow color https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters ). <br/>
 `CAUTION!: Too low values (eg 10W in this example) risk of "blocking" your inverter, thus requiring a restart.`<br/>
 As a rule of thumb, calculate 12W for every MPPT your inverter has e.g. for HM-1500 (2 MPPT) the minimum should be 2x12 = 24W<br/>
 `Important Update: Minimum Power Limit is transfered as percentage % to the inverter. For the HM-1500, 24W would mean 1,6% percent.`
 `UNFORTUNATELY the Hoymiles accepts only the integer part of the relayed command: 1,6% percent becomes 1% = 15W! This is much less than the 24W we mentionned - there is risk your inverter may freeze and require restart!!!`<br/>
-SOLUTION: Calculate the minimum value (number of MPPTS multiplied by 12W) your inverter must have, e.g. for the HM-1500, 2 MPPT x 12W = 24W.<br/>
+**SOLUTION:** Calculate the minimum value (number of MPPTS multiplied by 12W) your inverter must have, e.g. for the HM-1500, 2 MPPT x 12W = 24W.<br/>
 Calculate what this value represent in percent for this inverter, e.g. for the HM-1500 24W divided by 1500W = 1,6% percent.<br/>
 Round this percent to the next highest integer value, e.g. 1,6% should be 2% percent.<br/>
-Calculate the Watt value based on the new percentage, e.g. 2% percent of the HM-1500 is 2% x 1500 = 30W. Subsequently, enter 30W as Minimum Power Limit (instead of the 24W calculated initially).
+Calculate the Watt value based on the new percentage, e.g. 2% percent of the HM-1500 is 2% x 1500 = 30W.<br/>
+Subsequently, enter 30W as Minimum Power Limit (instead of the 24W calculated initially).
 
 **Minimales Leistungslimit:** Nur wenn er mindestens diesen Wert (in diesem Beispiel 10 W) erzeugen muss, wird der Wechselrichter aktiviert. Andernfalls bleibt der Wechselrichter deaktiviert (gelbe Farbe https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Farbe-des-Wechselrichterfensters )<br/>
 `ACHTUNG! Bei zu niedrigen Werten (z.B. 10W in diesem Beispiel) besteht die Gefahr, dass Ihr Wechselrichter „blockiert“ und somit ein Neustart erforderlich wird.`<br/>
 Als Faustregel gilt: Berechnen Sie 12W für jeden MPPT, den Ihr Wechselrichter hat, z.B. für HM-1500 (2 MPPT) sollte das Minimum 2x12 = 24W sein.<br/>
 `Wichtiges Update: Die Mindestleistungsgrenze wird als Prozentsatz an den Wechselrichter weitergegeben. Für den HM-1500 würden 24W also 1,6% Prozent bedeuten.`
 `LEIDER akzeptiert der Hoymiles nur den ganzzahligen Teil des übermittelten Befehls: Aus 1,6% Prozent wird 1% = 15W! Das ist viel weniger als die erwähnten 24W - es besteht die Gefahr, dass der Wechselrichter einfriert und neu gestartet werden muss!!!`<br/>
-LÖSUNG: Berechnen Sie den Mindestwert (Anzahl der MPPTS multipliziert mit 12W), den Ihr Wechselrichter haben muss, z.B. für den HM-1500, 2 MPPT x 12W = 24W.<br/>
+**LÖSUNG:** Berechnen Sie den Mindestwert (Anzahl der MPPTS multipliziert mit 12W), den Ihr Wechselrichter haben muss, z.B. für den HM-1500, 2 MPPT x 12W = 24W.<br/>
 Berechnen Sie, was dieser Wert in Prozent für diesen Wechselrichter bedeutet, z.B. für den HM-1500 24W geteilt durch 1500W = 1,6% Prozent.<br/>
 Runden Sie diesen Prozentsatz auf den nächsthöheren ganzzahligen Wert, z.B. 1,6 % sind 2 %.<br/>
-Berechnen Sie den Wattwert auf der Grundlage des neuen Prozentsatzes, z.B. 2% Prozent des HM-1500 ist 2% x 1500 = 30W. Geben Sie anschließend 30 W als Mindestleistungsgrenze ein (anstelle der ursprünglich berechneten 24 W).
+Berechnen Sie den Wattwert auf der Grundlage des neuen Prozentsatzes, z.B. 2% Prozent des HM-1500 ist 2% x 1500 = 30W.<br/>
+Geben Sie anschließend 30 W als Mindestleistungsgrenze ein (anstelle der ursprünglich berechneten 24 W).
 
 ***
 
