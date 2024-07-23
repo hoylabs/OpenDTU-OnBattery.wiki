@@ -155,8 +155,8 @@ Ein Neustart braucht man nur bei einer angeschlossene Batterie (der Wechselricht
 
 ***
 
-**Full Solar-Passthrough Start Threshold**  90% or 95% is recommended, when the battery charge level reaches this value, the entire power of the VICTRON is fed into the mains. This prevents the battery from "overcharging". For a full explanation, as well as how to disable it, read https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough <br/>
-**Full-Solar-Passthrough Start-Schwellwert:** 90% oder 95% ist empfehlenswert. Erreicht der Ladestand der Batterie diesen Wert, danach wird die gesamte Leistung des VICTRON ins Stromnetz eingespeist. Dadurch wird ein „Überladen“ der Batterie vermieden. Eine ausführliche Erklärung und wie man sie deaktiviert, finden Sie unter https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough 
+**Full Solar-Passthrough Start Threshold**  90% or 95% is recommended, when the battery charge level reaches this value, the entire power of the VICTRON is fed into the mains. This prevents the battery from "overcharging". For a full explanation, as well as **how to disable it**, read https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough <br/>
+**Full-Solar-Passthrough Start-Schwellwert:** 90% oder 95% ist empfehlenswert. Erreicht der Ladestand der Batterie diesen Wert, danach wird die gesamte Leistung des VICTRON ins Stromnetz eingespeist. Dadurch wird ein „Überladen“ der Batterie vermieden. Eine ausführliche Erklärung und **wie man sie deaktiviert**, finden Sie unter https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter-%E2%80%90-Solar%E2%80%90Passthrough 
 
 **The battery SoC (State of Charge) values are only used if the battery communication interface reported SoC updates in the last minute. Otherwise the Battery Voltage Thresholds will be used as fallback:**
 
