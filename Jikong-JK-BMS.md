@@ -17,7 +17,7 @@ JK-B2AxxS-15P  / JK-B2AxxS-20P
 
 Notice that buying the BMS with the CAN interface or the GPS feature might conflict with this UART interface.
 
-See [[the respective documentation|JK‐B* BMS]] for details on how to connect these models.
+See [[the respective documentation|JK‐B-BMS]] for details on how to connect these models.
 
 ## JK-PB* Models (Inverter-BMS)
 
