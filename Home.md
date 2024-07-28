@@ -45,7 +45,7 @@ This project is still under development and adds following features:
 * Huawei R4850G2 power supply unit that can act as AC charger. Supports status shown on the web interface and options to set voltage and current limits on the web interface and via MQTT. Connection is done using CAN bus (needs to be separate from Pylontech CAN bus) via MCP2515/TJA1050 interface. `Note: Huawei R4850G2 control is not currently possible with inverters with CMT2300A communication module`
 * Since Firmware Version 2024.06.03 it can handle connections from up to three Victron MPPTs simultaneously 
 
-## Examples (illustrative)
+## Examples (illustrative, in reality all inverter Inputs must be connected to the battery)
 
 Zero feed-in (in German: Nulleinspeisung)
 
