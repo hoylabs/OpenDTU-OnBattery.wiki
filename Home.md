@@ -23,9 +23,12 @@ It adds on the same ESP32 board _(we recommend ESP32-S3)_ support for:
 - (BMS) Battery Management Systems (JK BMS, Pylontech CANBus Protocol) for LiFePO4 or even normal Batteries
 - Power Meters (Tasmota, Shelly, MQTT etc.)
 
-With the help of a [dynamic power limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter), the power production of your inverter can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
+With the help of the [dynamic power limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter) function, the power production of your inverter can be adjusted to match the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
 
-`Important Note: OpenDTU-OnBattery can control inverters with NRF24L01+ or CMT2300A communication modules; It can not control inverters with WiFi communication! Hoymiles has stopped active selling inverters of the HM-xxxx (NRF24L01+) series. Currently on offer are HMT-xxx (CMT2300A), HMS-xxx-xT (CMT2300A) which are OpenDTU-OnBattery compatible, but also HMS-xxxW-xT (WiFi=NOT OpenDTU-OnBattery COMPATIBLE) inverter series (stand 07.06.2024)`
+`Important Note: OpenDTU-OnBattery can control inverters with NRF24L01+ or CMT2300A communication modules; It can not control inverters with WiFi communication.`<br>
+_Hoymiles has stopped selling the HM-xxxx (NRF24L01+) inverters which are OpenDTU-OnBattery compatible. <br>
+Currently on offer are HMT-xxx (CMT2300A), HMS-xxx-xT (CMT2300A) inverters which are OpenDTU-OnBattery compatible.<br>
+Also on offer there are HMS-xxx**W**-xT (xxxW = WiFi) inverter series which are NOT OpenDTU-OnBattery compatible (stand 07.06.2024)_
 
 ## History of the project
 
