@@ -61,6 +61,10 @@ _On ESP32-S3-USB boards you can use up to three Victron MPPTs. If three MPPTs ar
 With Battery and DC charging via (up to two) Victron MPPT and (optional) Victron SmartShunt _(see conditions mentioned above)_<br>
 <img width="1024" alt="Schematic - how to charge a System with VICTRON+SHUNT+Battery" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/423f48d1-b42f-4470-abb1-1ffbb7210d87)">
 
+With JK BMS, Battery and DC charging via (up to two) Victron MPPT<br>
+![Schematic - how to charge a System with VICTRON+JK_BMS+Battery](https://github.com/user-attachments/assets/a447809d-cf10-4682-8dd2-b8cd819fb735)
+
+
 With Pylontech Battery and DC charging via (up to two) Victron MPPT
 
 <img width="1024" alt="Schematic - how to charge a System with VICTRON+Pylon" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8106c51d-24ee-4f97-81aa-1e09dff3d713)">
