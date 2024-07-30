@@ -23,7 +23,7 @@ It adds on the same ESP32 board _(we recommend ESP32-S3)_ support for:
 - (BMS) Battery Management Systems (JK BMS, Pylontech CANBus Protocol) for LiFePO4 or even normal Batteries
 - Power Meters (Tasmota, Shelly, MQTT etc.)
 
-With the help of the [Dynamic Power Limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter) function, the power production of your inverter can be adjusted to match the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
+With the help of the [Dynamic Power Limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter) function, the power production of your inverter can be continuously adjusted to match the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
 
 `Important Note: OpenDTU-OnBattery can control inverters with NRF24L01+ or CMT2300A communication modules; It can not control inverters with WiFi communication.`<br>
 _Hoymiles has stopped selling the HM-xxxx (NRF24L01+) inverters which are OpenDTU-OnBattery compatible. <br>
