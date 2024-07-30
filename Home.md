@@ -17,9 +17,15 @@ This is a fork of the Hoymiles project [OpenDTU](https://github.com/tbnobody/Ope
 
 ## What is OpenDTU-OnBattery
 
-OpenDTU-OnBattery is an extension of the original OpenDTU to support battery chargers, battery management systems (BMS) and power meters on a single ESP32. With the help of a [dynamic power limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter), the power production can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
+OpenDTU-OnBattery is an extension of the original OpenDTU.<br>
+It adds on the same ESP32 board _(we recommend ESP32-S3)_ support for:
+- DC Battery chargers (Victron MPPT), AC Battery chargers (Huawei 4850G2)
+- (BMS) Battery Management Systems (JK BMS, Pylontech CANBus Protocol) for LiFePO4 or even normal Batteries
+- Power Meters (Tasmota, Shelly, MQTT etc.)
 
-`Note: OpenDTU-OnBattery can control inverters with NRF24L01+ or CMT2300A communication modules; It can not control inverters with WiFi communication! Hoymiles has stopped active selling inverters of the HM-xxxx (NRF24L01+) series. Currently on offer are HMT-xxx (CMT2300A), HMS-xxx-xT (CMT2300A) which are OpenDTU-OnBattery compatible, but also HMS-xxxW-xT (WiFi=NOT OpenDTU-OnBattery COMPATIBLE) inverter series (stand 07.06.2024)`
+With the help of a [dynamic power limiter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter), the power production of your inverter can be adjusted to the actual consumption. In this way, it is possible to come as close as possible to the goal of zero feed-in.
+
+`Important Note: OpenDTU-OnBattery can control inverters with NRF24L01+ or CMT2300A communication modules; It can not control inverters with WiFi communication! Hoymiles has stopped active selling inverters of the HM-xxxx (NRF24L01+) series. Currently on offer are HMT-xxx (CMT2300A), HMS-xxx-xT (CMT2300A) which are OpenDTU-OnBattery compatible, but also HMS-xxxW-xT (WiFi=NOT OpenDTU-OnBattery COMPATIBLE) inverter series (stand 07.06.2024)`
 
 ## History of the project
 
