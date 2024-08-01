@@ -12,3 +12,5 @@ How to make a connection using CANbus is explained here: [can-bus-connection](ht
 ![PYTES Infopage](https://github.com/user-attachments/assets/6f1e9326-abee-46c4-a6e8-70c675d166a6)
 
 `Note regarding Abreviations: V = Volts, dV = DeciVolts, cV = CentiVolts, mV = MilliVolts`
+
+Have also a look there: [Battery Tipps](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps)
