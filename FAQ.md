@@ -135,7 +135,7 @@ Vorteil: man kann Phasenbedarfsunabhängig verschiedene WR steuern. Vielleicht i
 
 And here: https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/830#discussioncomment-9068160
 
-**Member @genmad has created a Test-script to handle many inverters, using a Shelly PRO 3EM (actually any Shelly with API Gen.2 is suitable to run it):** [shellyAPIGen2AndAboveScripts](https://github.com/genmad/shellyAPIGen2AndAboveScripts)
+**Note: Member @genmad has created a Test-script to handle many inverters, using a Shelly PRO 3EM (actually any Shelly with API Gen.2 is suitable to run it):** [shellyAPIGen2AndAboveScripts](https://github.com/genmad/shellyAPIGen2AndAboveScripts)
 
 
 
