@@ -66,19 +66,6 @@ Using the Huawei AC charger in combination with the CMT2300A radio board (for HM
 
 ***
 
-## Do I need separate Victron MPPTs if I place my Solar Panels in different directions? (the infamous East/West Question)
-You do not need to have separate Victron MPPTs for each direction.
-
-For more information:
-https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-battery-charger#east--west--panels-with-only-one-victron
-
-***
-## Huawei AC charger RG4850 with CMT2300A radio board (for HMT- HMS- Series Inverters) 
-
-Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is not supported at the moment https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
-
-***
-
 ## Can OpenDTU-onBattery Dynamic Power Limiter control more than one Inverter?
 
 No ....and Yes, there are solutions:
