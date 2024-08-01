@@ -1,6 +1,5 @@
 OpenDTU-OnBattery supports batteries communicating via CANbus using the "Pylontech Protocol"<br>
-If your battery has CANbus, you can try connecting it using its default configuration; If unsuccesful, switch to "Pylontech Protocol" and try again.<br>
-_(We have tested a GOBEL GP-SR1-RV150 Battery (280Ah 15kWh, 2022 model), its CANBus even in default "DEYE Configuration" is working with OpenDTU-OnBattery)_
+If your battery has CANbus, you can try connecting it using its default configuration; If unsuccesful, switch to "Pylontech Protocol" and try again. _(We have tested a GOBEL GP-SR1-RV150 Battery (280Ah 15kWh, 2022 model), its CANBus even in default "DEYE Configuration" is working with OpenDTU-OnBattery)_
 
 ![Pylontech Info EN-DE](https://github.com/user-attachments/assets/fff0a2d8-f3d6-41e1-b3dd-5903ea93c89b)
 
