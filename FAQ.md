@@ -68,76 +68,51 @@ Using the Huawei AC charger in combination with the CMT2300A radio board (for HM
 
 ## Can OpenDTU-onBattery Dynamic Power Limiter control more than one Inverter?
 
-No ....and Yes, there are solutions:
+No and... Yes!<br>
+there are solutions:
 
-> I am currently operating two OpenDTUonBattery with Dynamic Power Limiter on two 800W (HM-800) Inverters without batteries. So far it's working quite well and the controllers don't oscillate. Only when there are clouds and frequent changes between sun and shade does the regulation go off.
+**Note: Member @genmad has made available a Test-script to handle many inverters, using a Shelly PRO 3EM** _(actually, any Shelly with API Gen.2 is suitable to run the script)_: [shellyAPIGen2AndAboveScripts](https://github.com/genmad/shellyAPIGen2AndAboveScripts)
 
-> Also ich betreibe zwei OpenDTU-OnBattery Steuerungen mit aktiviertem Dynamic Power Limiter (Nulleinspeisung) für zwei 800W Balkonkraftwerte (HM-800) momentan noch ohne Akkus. Das läuft bislang ganz gut und die Regler schwingen sich auch nicht auf. 
-Nur wenn Wolken kommen und oft zwischen Sonne und Schatten wechselt, dann geht die Regelung ab. 
-
-> One Inverter and OpenDTUonBattery for each of the three electricity Phases (L1,L2,L3). Each Inverter is controlled by one OpenDTUonBattery. I have one DTU on Phase L1 and one on Phase L2, (these 2 phases make up the lion's share of the continuous load) and only let the respective DTU see this phase in the Shelly3EM (/emeter/0 and /emeter/1), this is a way of preventing unwanted oscillations
-
+> I am currently operating two OpenDTUonBattery with Dynamic Power Limiter on two 800W (HM-800) Inverters without batteries. So far it's working quite well and the controllers don't oscillate. Only when there are clouds and frequent changes between sun and shade does the regulation go off.<br>
+> Also ich betreibe zwei OpenDTU-OnBattery Steuerungen mit aktiviertem Dynamic Power Limiter (Nulleinspeisung) für zwei 800W Balkonkraftwerte (HM-800) momentan noch ohne Akkus. Das läuft bislang ganz gut und die Regler schwingen sich auch nicht auf. <br>
+Nur wenn Wolken kommen und oft zwischen Sonne und Schatten wechselt, dann geht die Regelung ab. <br>
+> One Inverter and OpenDTUonBattery for each of the three electricity Phases (L1,L2,L3). Each Inverter is controlled by one OpenDTUonBattery. I have one DTU on Phase L1 and one on Phase L2, (these 2 phases make up the lion's share of the continuous load) and only let the respective DTU see this phase in the Shelly3EM (/emeter/0 and /emeter/1), this is a way of preventing unwanted oscillations<br>
 > Jeder WR wird von einer DTU gesteuert. Ich habe allerdings bei mir jeweils eine DTU auf L1 und L2, (diese 2 Phasen machen den Löwenanteil an dauerlast aus) und lasse die jeweilige DTU auch nur diese Phase im Shelly3EM sehen (/emeter/0 und /emeter/1), vielleicht ist das ja eine Moeglichkeit, ungewollte Schwingereien zu unterbinden.
 
 ***
 [genmad] https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/830#discussioncomment-9014179
 
 Also ich habe das "steuern" des Leistungsbedarfs auf verschiedene virtuelle Leistungsmesser ausprobiert und es geht.
-Und hier die Einschränkungen dafür:
-**ShellyPro3EM wird benötigt ( Shelly 3 EM geht nicht)**
-Man lege sich ein Script an so wie dieses was ich auch nur geklaut habe:
+Und hier die Einschränkungen dafür:<br>
+**ShellyPro3EM wird benötigt ( Shelly 3 EM geht nicht)**<br>
+Man lege sich ein Script an so wie dieses was ich auch nur geklaut habe:<br>
 
-function GetPwr(request, response)
-
-{
-
-//print('Executing function open');
-
-let EMpower = Shelly.getComponentStatus("em:0");
-
+function GetPwr(request, response)<br>
+{<br>
+//print('Executing function open');<br>
+let EMpower = Shelly.getComponentStatus("em:0");<br>
 response.body = "PWR: " + JSON.stringify(EMpower.total_act_power); // hier noch etwas rechnen wieviel power soll von dieser Instanz benötigt werden, 
-wieviel soll die nächste Instanz liefern ...
+wieviel soll die nächste Instanz liefern ...<br>
+response.code = 200;<br>
+response.send();<br>
+}<br>
+HTTPServer.registerEndpoint('pwr1', GetPwr)<br>
+function GetPwr(request, response)<br>
+{<br>
+//print('Executing function open');<br>
+let EMpower = Shelly.getComponentStatus("em:0");<br>
+response.body = "PWR: " + JSON.stringify(EMpower.total_act_power); // hier noch etwas rechnen wieviel power soll von dieser Instanz benötigt werden, wieviel soll der vorgänger liefern ...<br>
+response.code = 200;<br>
+response.send();<br>
+}<br>
+HTTPServer.registerEndpoint('pwr2', GetPwr)<br>
+hier zwei mal dupliziert und dann kann man den via http://shellypro3em/script/2/pwr1 und http://shellypro3em/script/2/pwr2 abfragen.<br>
 
-response.code = 200;
+Dies ist eine sehr simple Lösung die einfach die Leistung in n PWR Teile aufteilt, so wie man das gerne mache möchte. Alles Gleichmäßig, oder kaskadierend oder ... ( nur die Aufteilung muss man noch schreiben).<br>
+Nachteil dieser Lösung ist, dass es nicht die momentane mögliche Erzeugungsleistung der verschiedenen Wechselrichter und der Batterien dahinter betrachtet. Kann man aber auch machen, wird dann nur noch komplizierter, da man dann mittels mqtt die Leitungs von Solar und BAterrie holen muss und entsprechend auswerten muss. Also n nichts für Programmieranfänger.<br>
 
-response.send();
-
-}
-
-HTTPServer.registerEndpoint('pwr1', GetPwr)
-
-function GetPwr(request, response)
-
-{
-
-//print('Executing function open');
-
-let EMpower = Shelly.getComponentStatus("em:0");
-
-response.body = "PWR: " + JSON.stringify(EMpower.total_act_power); // hier noch etwas rechnen wieviel power soll von dieser Instanz benötigt werden, wieviel soll der vorgänger liefern ...
-
-response.code = 200;
-
-response.send();
-
-}
-
-HTTPServer.registerEndpoint('pwr2', GetPwr)
-
-
-hier zwei mal dupliziert und dann kann man den via http://shellypro3em/script/2/pwr1 und http://shellypro3em/script/2/pwr2 abfragen.
-
-Dies ist eine sehr simple Lösung die einfach die Leistung in n PWR Teile aufteilt, so wie man das gerne mache möchte. Alles Gleichmäßig, oder kaskadierend oder ... ( nur die Aufteilung muss man noch schreiben).
-
-Nachteil dieser Lösung ist, dass es nicht die momentane mögliche Erzeugungsleistung der verschiedenen Wechselrichter und der Batterien dahinter betrachtet. Kann man aber auch machen, wird dann nur noch komplizierter, da man dann mittels mqtt die Leitungs von Solar und BAterrie holen muss und entsprechend auswerten muss. Also n nichts für Programmieranfänger.
-
-Vorteil: man kann Phasenbedarfsunabhängig verschiedene WR steuern. Vielleicht ist das für den einen oder anderen schon eine gangbare Lösung.
+Vorteil: man kann Phasenbedarfsunabhängig verschiedene WR steuern. Vielleicht ist das für den einen oder anderen schon eine gangbare Lösung.<br>
 
 And here: https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/830#discussioncomment-9068160
-
-**Note: Member @genmad has created a Test-script to handle many inverters, using a Shelly PRO 3EM (actually any Shelly with API Gen.2 is suitable to run it):** [shellyAPIGen2AndAboveScripts](https://github.com/genmad/shellyAPIGen2AndAboveScripts)
-
-
-
 
 ***
