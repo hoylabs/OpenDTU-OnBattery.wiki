@@ -1,0 +1,13 @@
+
+Soon (stand July 2024), OpenDTU-OnBattery will support Pytes V5 and Pytes 48100R batteries via CAN<br>
+_For those that can compile themselves, the feature is already available:_ https://github.com/helgeerbe/OpenDTU-OnBattery/pull/1088
+
+The Pytes protocol is based on BYDs CAN protocol. User @AndreasBoehm was kind enough to spend a lot of time reverse engineering it https://github.com/AndreasBoehm/PytesCANProtocol
+
+
+![Pytes V5 + 48100R](https://github.com/user-attachments/assets/5a78452a-8cc2-4d04-9f77-e5611f6ab7fc)
+
+
+![PYTES Infopage](https://github.com/user-attachments/assets/6f1e9326-abee-46c4-a6e8-70c675d166a6)
+
+`Note regarding Abreviations: V = Volts, dV = DeciVolts, cV = CentiVolts, mV = MilliVolts`
