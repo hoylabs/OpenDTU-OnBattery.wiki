@@ -179,6 +179,5 @@ Users have reported that even with 52,8V charging voltage, max. SOC % reaches 98
 
 -----------------
 
-Have also a look there:
-https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps
+Have also a look there: [Battery Tipps](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps)
 
