@@ -25,6 +25,7 @@
 * [[Victron Smart Battery Sense|Victron Smart Battery Sense]]
 * [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
 * [[Pylontech battery|Pylontech battery]]
+* [[Pytes battery|Pytes Battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[Jikong JK BMS|Jikong JK BMS]]
 * [[HOYMILES|HOYMILES]]
