@@ -62,7 +62,7 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-battery-charger
 ***
 ## Huawei AC charger RG4850 with CMT2300A radio board (for HMT- HMS- Series Inverters) 
 
-Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is not supported at the moment https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
+Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is not supported at the moment but will be very soon (stand: Aug.2024) https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Device-Profiles#other-information
 
 ***
 
