@@ -267,13 +267,13 @@ Currently, there are modules are "hardcoded" to one of the SPI buses:
 
 
 The MCP2515 is hardcoded to SPI 2, see https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#mcp2515-can-bus-module
-> Currently the SPI bus host is hardcoded to number 2. This may change in future. 
-> Please note: Using the Huawei AC charger in combination with the CMT2300A radio board is not supported at the moment.
+> Currently the SPI bus host is hardcoded to number 2. This will change soon (stand: Aug.2024).
+> Please note: Using the Huawei AC charger in combination with the CMT2300A radio board is not supported at the moment but will happen soon (stand: Aug.2024).
 
 The CMT2300A is also fixed to an SPI, see https://github.com/helgeerbe/OpenDTU-OnBattery/blob/development/docs/hardware_flash.md#cmt2300a-radio-board--see-inverter-table-above-for-supported-inverters
 > The CMT2300A uses 3-Wire half duplex SPI communication. 
 > Due to this fact it currently requires a separate SPI bus. 
-> If you want to run the CMT2300A module on the same ESP32 as a NRF24L01+ module or a PCD8544 display, make sure you get a ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. This may change in future.  
+> If you want to run the CMT2300A module on the same ESP32 as a NRF24L01+ module or a PCD8544 display, make sure you get a ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. This will change in the future.  
 
 In short, some combinations of controllers and displays are not supported at the moment.
 
