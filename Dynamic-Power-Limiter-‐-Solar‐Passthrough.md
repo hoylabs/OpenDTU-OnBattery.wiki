@@ -2,7 +2,7 @@
 
 Solar-Passthrough is a feature that, if activated, ensures that any available solar power is **first used to cover the needs of the household**. **Is there any surplus solar power left, it will be used to charge the battery.**
 
-See [definitions in parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter#definitions) to understand the battery charge and discharge cycle.
+See [definitions in parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Dynamic-Power-Limiter#definitions) to understand the battery **charge** and **discharge** cycle.
 
 # Solar-Passthrough is OFF
 
@@ -14,12 +14,12 @@ See [definitions in parent page](https://github.com/helgeerbe/OpenDTU-OnBattery/
 
 # Solar-Passthrough is ON
 
-As with Solar-Passthrough OFF, in general the inverter is disabled during a battery CHARGE cycle, and it is enabled during a battery DISCHARGE cycle.
-
-* In addition, solar power (if available) will be used to cover the household consumption
-  * The inverter may therefore be producing power even during a battery CHARGE cycle
-  * The inverter power limit is constrained to the **solar output**, such that discharging of the battery is avoided
-* Surplus solar power (solar output higher than household consumption) charges the battery
+As with Solar-Passthrough OFF, in general the inverter is disabled during a battery CHARGE cycle, and it is enabled during a battery DISCHARGE cycle.<br>
+The only difference happens during the battery CHARGE cycle:
+* If there is solar power available (Victron MPPT is producing power), it will be used first to cover the household consumption
+  * The inverter is thus enabled and producing power even though we are in a battery CHARGE cycle
+  * The inverter power limit is constrained to the **solar power**. This way, discharging of the battery is avoided
+* Surplus solar power (happens when solar output is greater than the household consumption) will be used to charge the battery
 
 ## Use battery at night even if only partially charged
 
