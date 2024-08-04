@@ -23,7 +23,9 @@ As with Solar-Passthrough OFF, in general the inverter is disabled during a batt
 
 ## Use battery at night even if only partially charged
 
-You can enable the switch "Use battery at night even if only partially charged". 
+You can enable the switch "Use battery at night even if only partially charged". <br>
+`Note: There seems to be a 'Bug' with the current Firmware version (stand: Jul.2024) and daytime operation. 
+IF your are experiencing erratic performance during daytime, please DISABLE the option 'Use battery at night even if only partially charged'. This will be fixed very soon.`
 
 * The battery switches to a discharge cycle "at night", even if the charge cycle did not complete 
   * Start Threshold for Battery Discharging % is not taken into account
