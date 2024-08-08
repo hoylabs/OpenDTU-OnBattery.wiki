@@ -45,6 +45,10 @@ The pin mapping json file for my PCB can be downloaded here.
 
 https://drive.google.com/file/d/1GLrT0aK9K-aRN6jij3oEBK_kOthwY1h1/view?usp=drive_link
 
+And for the S3 Version here:
+
+https://docs.google.com/document/d/1m-3FZVzABxJfsEXZBtcTJhnjyqLBD5Oyh-0H5jdUB_o/edit?usp=drive_link
+
 CANH from Pylontech is Pin4 from the RJ45
 
 CANL from Pylontech is Pin5 from the RJ45
