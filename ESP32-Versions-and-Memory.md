@@ -11,6 +11,12 @@ Preferred are boards with the ESP32-S3, and `-N8R`, `-N16R`, `-N32R` in their na
 
 ![ESP32-S3_DevKitC-1_pinlayout_v1 1](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/38cad069-c943-454a-8fb0-886ca8c67ed6)
 
+### Important info for those intending to use the 5V as Output
+At its default form, the 5V Pin is for Input current ONLY!
+There is a Solder Bridge marked IN-OUT near PINs 11-12 which you must close, if you want to have 5V OUTPUT
+![Wrong 5V - Solution - Copy](https://github.com/user-attachments/assets/5bbc7bb3-e6c7-4ed9-920a-319f44ef6438)
+
+
 
 ## Posibilities / Ready-Boards
 
