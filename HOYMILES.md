@@ -11,7 +11,7 @@ When connected to a battery the inverter will have all + and - connections conne
 
 ## Do I need to pre-charge my HOYMILES before connecting it to the Battery?
 Well, Yes and No.<br>
-![HM-600 ELKOs](https://github.com/user-attachments/assets/e5a85ba0-e41f-4557-aa19-47de71d84a02)
+![HM-600 ELKOs](https://github.com/user-attachments/assets/e5a85ba0-e41f-4557-aa19-47de71d84a02) <br>
 In Red you see the Capacitors of an HM-600. When empty, they have the capability to absord significant amount of current, initial calculations estimate that the initial charging current should easily be over 100A. <br>
 I think there is a lot of luck involved if you connect the battery without precharging.<br>
 In any case, it really affects the durability of the electrolytic capacitors. 
