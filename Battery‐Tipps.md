@@ -156,72 +156,94 @@ After a disconnect, I use a fuse/switch to connect the inverter to the battery w
 
 ### Why Pre-charging is so important
 
-rs3hc made some testing and shared his thoughts 
+rs3hc made some testing and shared his thoughts: 
 
-(to be translated into English soon)
+We all agree that the problem with connecting the battery directly is the high charging current of the electrolytic capacitors. This results from the "internal resistance" of the Hoymile, the cable connection and the internal resistance of the battery.<br>
+Wir sind uns einig, das Problem beim direkten Verbinden des Akkus ist der hohe Ladestrom der Elkos. Dieser resultiert aus dem "Innenwiderstand" des Hoymiles, der Kabelverbindung und dem Innenwiderstand der Batterie.<br>
 
-Wir sind uns einig, das Problem beim direkten Verbinden des Akkus ist der hohe Ladestrom der Elkos.
-Dieser resultiert aus dem "Innenwiderstand" des Hoymiles, der Kabelverbindung und dem Innenwiderstand der Batterie.
-
+The only thing we know halfway is the cable resistance and that of the battery.<br>
 Das einzige was wir halbwegs kennen ist der Kabelwiderstand und der der Batterie.
 
-Eine ordentliche AGM Batterie hat einen Innenwiderstand von 10-30 mOhm. (0,03 Ohm fürs bessere Rechnen)
-bei 4 Akkus (48V) hast du 120 mOhm (0,12 Ohm)
-Bei einem 48V System und voll geladenen Akkus hast du eine Spannung ca 54-56 V.
+A proper AGM battery has an internal resistance of 10-30 mOhm. (0.03 Ohm for better arithmetic) <br>
+with 4 batteries (48V) you have 120 mOhm (0.12 Ohm).<br>
+With a 48V system and fully charged batteries you have a voltage of approx. 54-56 V.<br>
+Eine ordentliche AGM Batterie hat einen Innenwiderstand von 10-30 mOhm. (0,03 Ohm fürs bessere Rechnen)<br>
+bei 4 Akkus (48V) hast du 120 mOhm (0,12 Ohm)<br>
+Bei einem 48V System und voll geladenen Akkus hast du eine Spannung ca 54-56 V.<br>
 
-Jetzt gehen wir mal einem vernünftigen aber kurzen Leitungsweg aus.
-**2m am Plus und 2m am Minus mit gutem 6 qmm.**
-Da hast du einen **Leitungswiderstand von nur 11,3 mOhm (0,0113 Ohm).**
+Now let's assume a reasonable but short cable path.<br> 
+2m at the plus and 2m at the minus with a good 6 qmm.<br> 
+This gives you a line resistance of only 11.3 mOhm (0.0113 Ohm).<br>
+Jetzt gehen wir mal einem vernünftigen aber kurzen Leitungsweg aus.<br>
+**2m am Plus und 2m am Minus mit gutem 6 qmm.**<br>
+Da hast du einen **Leitungswiderstand von nur 11,3 mOhm (0,0113 Ohm).**<br>
+
+I'll leave the resistance of the load breaker or fuse to one side :D <br>
+Den Widerstand vom Lasttrenner oder Sicherung lasse ich jetzt mal gekonnt bei Seite :D <br>
+
+This means that, apart from the Hoymiles, we only have 0.1313 ohms to oppose the 54V.<br>
+Das heist, abseits vom Hoymiles haben wir rechnerisch den 54V nur 0,1313 Ohm entgegenzusetzen.<br>
+
+This gives us a short-circuit current of 426.5 A!<br>
+Hier kommen wir zu einem Kurzschlussstrom von 426,5 A !!<br>
 
 
-
-Den Widerstand vom Lasttrenner oder Sicherung lasse ich jetzt mal gekonnt bei Seite :D .
-
-Das heist, abseits vom Hoymiles haben wir rechnerisch den 54V nur 0,1313 Ohm entgegenzusetzen.
-
-Hier kommen wir zu einem Kurzschlussstrom von 426,5 A !!
-
-**Ich bin mal zu meinem HMS-600-2T gewandert und habe mal die Elkos gemessen --> 11,85 mF**
+I went to my HMS-600-2T and measured the electrolytic capacitors --> 11.85 mF<br>
+**Ich bin mal zu meinem HMS-600-2T gewandert und habe mal die Elkos gemessen --> 11,85 mF**<br>
 
 ![01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/4cdd5ef7-1555-475f-93ba-cd171edb84ca)
 
-Dann habe ich mal den Widerstand eines PV-Eingangs gemessen.
-Der Wiederstand steigt mit der Aufladung des Elkos und der Versorgung der Steuerelektronik dahinter.
+Then I measured the resistance of a PV input.<br>
+The resistance increases with the charging of the electrolytic capacitor and the supply of the control electronics behind it.<br>
+Dann habe ich mal den Widerstand eines PV-Eingangs gemessen.<br>
+Der Wiederstand steigt mit der Aufladung des Elkos und der Versorgung der Steuerelektronik dahinter.<br>
 
-Den ersten Messwert hatte ich nach ca 0,5s mit 28,54 Ohm und nach einer Sekunde schon über 150 Ohm und nach 3 Sekunden über 380 Ohm.
+I had the first measured value after approx. 0.5s with 28.54 Ohm and after one second already over 150 Ohm and after 3 seconds over 380 Ohm.<br>
+Den ersten Messwert hatte ich nach ca 0,5s mit 28,54 Ohm und nach einer Sekunde schon über 150 Ohm und nach 3 Sekunden über 380 Ohm.<br>
 
-`Hier muss man aber die Trägheit der Messtechnik mit einbeziehen und das, obwohl ich die Range schon vorgewählt hatte.`
+`But here you have to take into account the inertia of the measurement technology, even though I had already preselected the range.
 
-Ich bin mir sicher, dass der Anfangswiderstand um einiges geringer sein wird.
-In den ersten Nano/Milli-Sekunden ist der Widerstand faktisch nahe Null.
+Hier muss man aber die Trägheit der Messtechnik mit einbeziehen und das, obwohl ich die Range schon vorgewählt hatte.`
 
-Daher denke ich dass der Anfängliche Ladestrom locker über 100A liegen dürfte, dass ich aber ohne Hochstromzange mit Inrush-Messung nicht nachweisen kann.
+I am sure that the initial resistance will be much lower.<br>
+In the first nano/milliseconds, the resistance is in fact close to zero.<br>
+Ich bin mir sicher, dass der Anfangswiderstand um einiges geringer sein wird.<br>
+In den ersten Nano/Milli-Sekunden ist der Widerstand faktisch nahe Null.<br>
 
+I therefore think that the initial charging current should easily be over 100A, but I can't prove that without a high-current clamp with inrush measurement.<br>
+Daher denke ich dass der Anfängliche Ladestrom locker über 100A liegen dürfte, dass ich aber ohne Hochstromzange mit Inrush-Messung nicht nachweisen kann.<br>
+
+I have uploaded the video here in Drive<br>
 Das Video dazu habe ich hier in Drive hochgeladen ([Link](https://drive.google.com/file/d/1EhoR98hbUwEHZnEwWGZFv9qPDwi8WLz7/view?usp=sharing))
 
 https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/82733731-b152-4445-9a99-754b6b0f0652
 
-Ich habe im Netz noch ein paar Fotos vom Innenleben samt Elkos des HM-800 gefunden.
+I found a few photos of the inner workings of the HM-800, including the electrolytic capacitors.<br>
+Ich habe im Netz noch ein paar Fotos vom Innenleben samt Elkos des HM-800 gefunden.<br>
 
 ![02](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/51876314-fae0-45d3-af7f-e4cb732a237a)
 
-Beim 800er sind je Eingang 4x 2.700 uF für 63V, ergeben 10.800 uF
-Das deckt sich mit dem gemessenen und dem +-20% Rating.
+The 800 has 4x 2,700 uF per input for 63V, resulting in 10,800 uF. This corresponds to the measured and the +-20% rating.<br>
+Beim 800er sind je Eingang 4x 2.700 uF für 63V, ergeben 10.800 uF. Das deckt sich mit dem gemessenen und dem +-20% Rating.<br>
 
-Auf den Fotos sieht man schön, dass nach den Lötstellen der String-Eingänge direkt die Elkos kommen.
+In the photos you can see that the electrolytic capacitors come directly after the solder joints of the string inputs.<br>
+Auf den Fotos sieht man schön, dass nach den Lötstellen der String-Eingänge direkt die Elkos kommen.<br>
 
-Ich denke da ist viel Glück dabei, wenn man die Batterie ohne Vorladung zuschaltet.
+I think there is a lot of luck involved if you connect the battery without precharging.<br>
+Ich denke da ist viel Glück dabei, wenn man die Batterie ohne Vorladung zuschaltet.<br>
 
-Auf jeden Fall geht es sehr auf die Haltbarkeit der Elkos.
+In any case, it really affects the durability of the electrolytic capacitors.<br>
+Auf jeden Fall geht es sehr auf die Haltbarkeit der Elkos.<br>
 
-**Fazit**
+**Conclusion - Fazit**
+With AGM batteries, I would proceed as follows:
 Bei AGM Akkus würde ich wie folgt vorgehen:
-- Den WR an den Victron MPPT schalten.
-- Die PV Strings am Victrom MPPT zuschalten.
-- Jetzt fährt der MTTP hoch und startet sanft den WR.
-- Bitte in der App des Victron SmartSolar MPPT prüfen welche Systemspannung eingestellt ist!!!
-- nun die Batterie zuschalten
+- Den WR an den Victron MPPT schalten - Connect the inverter to the Victron MPPT.
+- Die PV Strings am Victrom MPPT zuschalten - Connect the PV strings to the Victrom MPPT.
+- Jetzt fährt der MTTP hoch und startet sanft den WR - Now the MTTP starts up and gently starts the inverter.
+- Bitte in der App des Victron SmartSolar MPPT prüfen welche Systemspannung eingestellt ist!!! - Please check which system voltage is set in the Victron SmartSolar MPPT app!!!
+- nun die Batterie zuschalten - Now connect the battery
 
-Note: If you have a battery that has a "Soft-Start" function, you do not need to do the above
-
+Note: If you have a battery that has a "Soft-Start" function, you do not need to do the above<br>
+Hinweis: Wenn Sie eine Batterie mit einer "Soft-Start"-Funktion haben, müssen Sie die oben genannten Schritte nicht durchführen.
 ***
