@@ -9,6 +9,21 @@ The HM Hoymiles inverter series are build using 1 or 2 independent power stages 
 
 When connected to a battery the inverter will have all + and - connections connected. There will be small resistance differences in the shunts and the cables / plugs used to make this connection. This causes current to flow over the ground connection between both power stages which will provide an incorrect current reading to the power stages. This will lead to unequal power generation in both stages.
 
+## Do I need to pre-charge my HOYMILES before connecting it to the Battery?
+Well, Yes and No.<br>
+We have never heard (yet) of anyone having destroyed his inverter due to inrush of current from the battery.<br>
+However:<br>
+-Your Inverter Manual as well as panels advice to never connect/disconnet the cables while there is solar power to the panels<br>
+-It is dokumented everywhere that one must pre-charge the capacitors before connecting a battery<br>
+-It is actually "piece of cake" you can achieve this using a 3EUR resistance or even with a 230V incandescent light Bulb!
+
+There are many videos explaining the reasons and how to do it:
+https://youtu.be/ZlrtmJRfSP8?t=72‌
+<br>One with a 48V light bulb: https://www.youtube.com/watch?v=DOrJ5AH9yjM‌
+<br>... and one with a 230V light bulb: https://youtu.be/0M_7s39E3Ds?t=313 
+
+If you have a Battery with "Soft-Start" like Pylontech and many otherbrands, you do not need pre-charge.<br>
+
 ## Does HOYMILES overheat?
 
 According to Hoymiles, the inverters have a:
