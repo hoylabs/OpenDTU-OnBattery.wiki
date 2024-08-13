@@ -11,18 +11,25 @@ When connected to a battery the inverter will have all + and - connections conne
 
 ## Do I need to pre-charge my HOYMILES before connecting it to the Battery?
 Well, Yes and No.<br>
-We have never heard (yet) of anyone having destroyed his inverter due to inrush of current from the battery.<br>
-However:<br>
--Your Inverter Manual as well as panels advice to never connect/disconnet the cables while there is solar power to the panels<br>
--It is dokumented everywhere that one must pre-charge the capacitors before connecting a battery<br>
--It is actually "piece of cake" you can achieve this using a 3EUR resistance or even with a 230V incandescent light Bulb!
+![HM-600 ELKOs](https://github.com/user-attachments/assets/e5a85ba0-e41f-4557-aa19-47de71d84a02)
+In Red you see the Capacitors of an HM-600. When empty, they have the capability to absord significant amount of current, initial calculations estimate that the initial charging current should easily be over 100A. <br>
+I think there is a lot of luck involved if you connect the battery without precharging.<br>
+In any case, it really affects the durability of the electrolytic capacitors. 
+
+* We have never heard (yet) of anyone having destroyed his inverter due to inrush of current from the battery.<br>
+* However:
+  * Your Inverter Manual as well as panels advice to never connect/disconnet the cables while there is solar power to the panels
+  * It is documented everywhere that one must pre-charge the capacitors before connecting a battery
+  * It is actually "piece of cake" you can achieve this using a 3EUR resistance or even with a 230V incandescent light Bulb!
+
+For a full explanation, look here https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Battery%E2%80%90Tipps#do-i-need-to-pre-charge-my-hoymiles-before-connecting-it-to-the-battery
 
 There are many videos explaining the reasons and how to do it:
 https://youtu.be/ZlrtmJRfSP8?t=72‌
 <br>One with a 48V light bulb: https://www.youtube.com/watch?v=DOrJ5AH9yjM‌
 <br>... and one with a 230V light bulb: https://youtu.be/0M_7s39E3Ds?t=313 
 
-If you have a Battery with "Soft-Start" like Pylontech and many otherbrands, you do not need pre-charge.<br>
+If you have a Battery with "Soft-Start" (like Pylontech and many other brands), you do not need pre-charge.<br>
 
 ## Does HOYMILES overheat?
 
