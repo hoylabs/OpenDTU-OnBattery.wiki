@@ -141,11 +141,19 @@ Also, the charging process has some losses. If we take for example a 90% efficie
 (The number of hours with **sufficient** light for your PV Panels is **lower** than the number of daylight hours shown on the table)
 
 
-### Pre-charge before connecting the battery
+### Do I need to pre-charge my HOYMILES before connecting it to the Battery?
+Well, Yes and No:
+- We have never heard (yet) of anyone having destroyed his inverter due to inrush of current from the battery.
+- However,
+  * Your Inverter Manual as well as panels advice to never connect/disconnet the cables while there is solar power to the panels
+  * It is documented everywhere that one must pre-charge the capacitors before connecting a battery
+  * It is actually "piece of cake" *you can achieve this using a 3EUR resistance or even with a 230V incandescent light Bulb!*
 
-(I park this comment here before it gets lost...)
+There are many videos explaining the reasons and how to do it: [https://youtu.be/ZlrtmJRfSP8?t=72‌](https://youtu.be/ZlrtmJRfSP8?t=72%E2%80%8C)<br>
+One with a 48V light bulb: [https://www.youtube.com/watch?v=DOrJ5AH9yjM‌](https://www.youtube.com/watch?v=DOrJ5AH9yjM%E2%80%8C)<br>
+... and one with a 230V light bulb: https://youtu.be/0M_7s39E3Ds?t=313<br>
 
-If you have a battery that does not have a "Soft-Start" function, it is important ot know this:
+If you have a battery without "Soft-Start" function, it is important to know this:
 
 > If the BMS cuts the connection to protect the battery, e.g., because of overcharging, you will need to pre-charge, unless your charge controller is still alive and outputs a respective voltage/current to feed the inverter.
 > This is a tricky problem. The consensus is to avoid BMS intervention (for a couple of reasons) whenever possible.
