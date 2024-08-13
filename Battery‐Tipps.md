@@ -202,7 +202,6 @@ I had the first measured value after approx. 0.5s with 28.54 Ohm and after one s
 Den ersten Messwert hatte ich nach ca 0,5s mit 28,54 Ohm und nach einer Sekunde schon über 150 Ohm und nach 3 Sekunden über 380 Ohm.<br>
 
 `But here you have to take into account the inertia of the measurement technology, even though I had already preselected the range.
-
 Hier muss man aber die Trägheit der Messtechnik mit einbeziehen und das, obwohl ich die Range schon vorgewählt hatte.`
 
 I am sure that the initial resistance will be much lower.<br>
@@ -235,7 +234,7 @@ Ich denke da ist viel Glück dabei, wenn man die Batterie ohne Vorladung zuschal
 In any case, it really affects the durability of the electrolytic capacitors.<br>
 Auf jeden Fall geht es sehr auf die Haltbarkeit der Elkos.<br>
 
-**Conclusion - Fazit**
+**Conclusion - Fazit**<br>
 With AGM batteries, I would proceed as follows:
 Bei AGM Akkus würde ich wie folgt vorgehen:
 - Den WR an den Victron MPPT schalten - Connect the inverter to the Victron MPPT.
