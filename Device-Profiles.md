@@ -189,52 +189,6 @@ VE.Direct cable connection (red/white cables) is shown as "Direct" cable, instea
 
 ![ESP32 IO - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/2d47edde-2bd1-463f-afff-b609df572441)
 
-The picture above and the Pinout examples are illustrative. You can choose which ESP32 PINs you want to use as you like.
-
-Please be aware, however, that you have to take care not to use the input-only pins for output tasks (ESP32 "input-only" pins are: GPIO 34/35/36/39, see picture).
-
-U0 TX/RX and U2 TX/RX may require some attention, too.
-
-U0 TX might be used as output PIN for example but, during Boot, there is debug output on the PIN. Subsequently, an Add-On connected to that PIN may receive unwanted erroneous commands during boot. Just a word of caution.
-
-```{
-        "name": "Victron Pylontech HUAWEI NodeMCU 38 pin",
-        "nrf24": {
-            "miso": 19,
-            "mosi": 23,
-            "clk": 18,
-            "irq": 16,
-            "en": 4,
-            "cs": 5
-        },
-        "victron": {
-            "rx": 22,
-            "tx": 21
-        },
-        "battery": {
-            "rx": 27,
-            "tx": 14
-        },
-        "huawei": {
-            "miso": 12,
-            "mosi": 13,
-            "clk": 26,
-            "irq": 25,
-            "power": 33,
-            "cs": 15
-        },
-        "eth": {
-            "enabled": false,
-            "phy_addr": -1,
-            "power": -1,
-            "mdc": -1,
-            "mdio": -1,
-            "type": -1,
-            "clk_mode": -1
-        }
-    },
-```
-
 ## Known Limitations
 ### 2xVictron MPPT + (Victron SmartShunt or JK BMS)
 Even though support for two Victron SmartSolar MPPTs is implemented, using both **and** a serial battery interface (Victron SmartShunt or JK BMS) at the same time is currently not supported on all platforms. All of these peripherals (currently) need a hardware serial port, and since ESP32 provide only three, where one is reserved for serial messages/debugging and programming, there is a resource conflict: The second VE.Direct MPPT will collide with the serial battery interface.
