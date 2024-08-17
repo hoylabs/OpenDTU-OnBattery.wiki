@@ -71,8 +71,8 @@ Als erstes, aktivieren Sie den Dynamic Power Limiter
 
 ***
 
-**Target Grid Consumption** How many watts of electricity may be used from the grid? With for example minus 30W (-30W), your inverter will try to feed up to 30 Watt to the grid (the current german legal limit is 800W today).<br/>
-**Angestrebter Netzbezug:** Wieviel Watt Strom darf vom Netz gebraucht werden? Mit minus 30W (-30W) wie hier zum Beispiel, wird Ihr Wechselrichter versuchen bis zu 30 Watt ins Stromnetz einzuspeisen (das z.Zeit gesetzlich erlaubte Limit ist 800W heute).
+**Target Grid Consumption** How many watts of electricity may be used from the grid? With for example minus 30W (-30W), your inverter will try to feed up to 30 Watt to the grid.<br/>
+**Angestrebter Netzbezug:** Wieviel Watt Strom darf vom Netz gebraucht werden? Mit minus 30W (-30W) wie hier zum Beispiel, wird Ihr Wechselrichter versuchen bis zu 30 Watt ins Stromnetz einzuspeisen.
 
 ***
 
