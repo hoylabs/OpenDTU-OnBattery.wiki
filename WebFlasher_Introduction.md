@@ -35,7 +35,18 @@ Select the appropriate USB Serial Port and click Connect. / den zutreffenden USB
   
 ![WebFlasher Page 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fbb5a063-fa50-4207-9b73-76a5a9b21c68)
 
-## Subsequent Updates
+---
+
+## Alternative: Manual Installation using Espressif Flash Download Tool (Windows), esptool.py (Linux) 
+
+A full explanation is available at the [upstream Project](https://github.com/tbnobody/OpenDTU/wiki/Binary-Installation) <br>
+Only difference, you need to use the Binaries from the **OpenDTU-OnBattery** [Releases page](https://github.com/helgeerbe/OpenDTU-OnBattery/releases)
+
+---
+<br>
+<br>
+
+# Subsequent Updates
 
 You can update the Firmware of your OpenDTU-OnBattery "Over The Air" by selecting Settings, Firmware Upgrade, Choose File and selecting the Firmware you have downloaded beforehand on your PC.
 
