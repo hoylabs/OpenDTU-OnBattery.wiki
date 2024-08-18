@@ -126,13 +126,6 @@ Die "galvanische Trennung" **ADUM1201** zwischen ESP32 und Victron zu installier
 https://youtu.be/slAlCC5aIq4?t=310
 **IMPORTANT COMMENT** If you are using a Levelshifter or ADUM, *you must* also connect the 5V cable from the Victron. Connecting only GND will not be sufficient. 
 
-
-***
-
-
-![Raspi Serial Port](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/00c503ce-90da-44d1-8a82-fa59686ea357)
-
-
 ***
 
 # Victron VE.Direct emulator for Linux
