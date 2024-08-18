@@ -1,16 +1,10 @@
 
-SmartSHUNT is a choice under BATTERY (not under Victron):
+In the web UI, SmartSHUNT is a choice under BATTERY (not under VE.Direct):
 ![SmartSHUNT](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/ead9e625-fa00-4594-bc65-9119dcfda67c)
 
-Subsequently the PINOUT Configuration is put under BATTERY (not Victron).
+Subsequently the [PINOUT Configuration](https://opendtu-onbattery.net/firmware/device_profiles/) is put under BATTERY (not Victron).
 
-***
-
-In Principle (for more information look under [VE.Direct](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface) ):
-- You need the "Transmit" (TX) from the Victron Device to connect to the GPIO Pin on the ESP32 that is defined as "Receive" (RX)
-- It is not required to also connect the "Receive" (RX) of the Victron Device as the later does not receive anything from the ESP32
-- You need to connect "Ground" (GND) of Victron Device and ESP32
-- IF you are using an ADUM or Levelshifter as explained under [VE.Direct](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/VE.Direct-Interface), you also need to connect the Power between Victron-ADUM/Levelshjifter-ESP32
+The SmartShunt is connected as a [VE.Direct device](https://opendtu-onbattery.net/hardware/vedirect/).
 
 ***
 
