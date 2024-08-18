@@ -28,17 +28,6 @@ e.g. HM-800 (two MPPTs/two Inputs) 2x10=20W, HMS-1600 (four MPPTs/four Inputs) 4
 Based on the above conditions, OpenDTUonBattery will scale the limit appropriately.
 
 ***
-
-## Why is OpenDTU-onBattery only able to manage five inverters (instead of ten)?
-
-**UPDATE: As of Firmware 2024.03.23 the full number of inverters is supported.**
-
-If you are using a Firmware Version older than 2024.03.23, you are limited to 5 inverters. 
-You can change that however, for more information look here:
-https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Compile-your-own-Firmware-with-Visual-Studio-Code#the-most-often-raised-question
-
-
-***
 ## Can OpenDTU-onBattery handle the information of multiple Victron MPPTs?
 
 As of Firmware 2024.03.23, OpenDTUonBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
