@@ -152,6 +152,9 @@ Well, Yes and No:
 There are many videos explaining the reasons and how to do it: [https://youtu.be/ZlrtmJRfSP8?t=72‌](https://youtu.be/ZlrtmJRfSP8?t=72%E2%80%8C)<br>
 One with a 48V light bulb: [https://www.youtube.com/watch?v=DOrJ5AH9yjM‌](https://www.youtube.com/watch?v=DOrJ5AH9yjM%E2%80%8C)<br>
 ... and one with a 230V light bulb: https://youtu.be/0M_7s39E3Ds?t=313<br>
+If you need a permanent solution and want to look "elegant", member DDvO has a good solution:<br>
+<img width="400" alt="Pre-Charge Solution for Inverter" src="https://github.com/user-attachments/assets/c8d2189f-9357-4a57-b4a0-a1b2ecec054d">
+
 
 If you have a battery without "Soft-Start" function, it is important to know this:
 
