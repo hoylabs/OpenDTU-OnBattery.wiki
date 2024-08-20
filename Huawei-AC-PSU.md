@@ -95,8 +95,8 @@ After connecting the 5 pins to the ESPs GPIO, the mapping needs to be set. Easie
 ]
 ```
 
-**Note: Even if you do not plan to use it, the huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work.** 
-Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set. 
+**Note: Even if you do not plan to use it, the huawei.power needs to be set to an unused GPIO pin, otherwise communication won't work.** <br>
+Also, the terminating resistor (jumper next to the CANH/CANL output) needs to be set.  <br>
 The physical connection to the power supply CAN terminal can be done using simple twisted wire ("Klingeldraht"), as long as the distance isn't too long.
 
 ![Wiring_ESP32_HUWAI ONLY - 5V3 3V](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/269bf79f-cf27-46a4-995b-f2ee15c0f93e)
