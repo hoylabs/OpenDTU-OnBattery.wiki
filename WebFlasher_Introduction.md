@@ -14,7 +14,16 @@ If the existing ESP board appears in the list, click on the Install Release/Deve
 
 Select the appropriate USB Serial Port and click Connect. / den zutreffenden USB Serial Port auswählen, und auf Verbinden klicken.
 
-**Note**: For OpenDTU Fusion boards, the `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) is installed automatically, and does not need to be uploaded to OpenDTU afterwards. / **Anmerkung**: Bei OpenDTU Fusion Boards wird die `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) automatisch installiert, und muss nicht nachträglich in die OpenDTU hochgeladen werden.
+---
+
+**Note #1**: Before starting the flash process you may have to manually put the ESP into bootloader mode. <br>
+**Most boards are able to do this automatically**, _**but sometimes that is not working**_ . If so, then you have to do it manually:
+
+- Connect GPIO0 to GND before booting the device (often there is a BOOT or similar button which does this when pressed)
+- Power-on or reset the ESP32 while GPIO0 is connected to GND
+- Start the flash process
+
+**Note #2**: For OpenDTU Fusion boards, the `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) is installed automatically, and does not need to be uploaded to OpenDTU afterwards. / **Anmerkung**: Bei OpenDTU Fusion Boards wird die `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) automatisch installiert, und muss nicht nachträglich in die OpenDTU hochgeladen werden.
 
   
 ![WebFlasher Page 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fbb5a063-fa50-4207-9b73-76a5a9b21c68)
