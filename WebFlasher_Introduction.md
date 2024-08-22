@@ -23,12 +23,15 @@ Select the appropriate USB Serial Port and click Connect. / den zutreffenden USB
 - Power-on or reset the ESP32 while GPIO0 is connected to GND
 - Start the flash process
 
-**Note #2**: For OpenDTU Fusion boards, the `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) is installed automatically, and does not need to be uploaded to OpenDTU afterwards. / **Anmerkung**: Bei OpenDTU Fusion Boards wird die `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) automatisch installiert, und muss nicht nachträglich in die OpenDTU hochgeladen werden.
+
 
   
 ![WebFlasher Page 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fbb5a063-fa50-4207-9b73-76a5a9b21c68)
 
 ---
+
+## Extra Information for OpenDTU Fusion Users
+For OpenDTU Fusion boards, the `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) is installed automatically, and does not need to be uploaded to OpenDTU afterwards. / **Anmerkung**: Bei OpenDTU Fusion Boards wird die `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) automatisch installiert, und muss nicht nachträglich in die OpenDTU hochgeladen werden.
 
 ## Extra Information for ESP32-S3 Users using pre-compiled binaries
 
