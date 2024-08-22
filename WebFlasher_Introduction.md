@@ -23,7 +23,7 @@ Select the appropriate USB Serial Port and click Connect. / den zutreffenden USB
 - Power-on or reset the ESP32 while GPIO0 is connected to GND
 - Start the flash process
 
-
+**Note #2**: Before starting the flash process **remove any connected hardware** you may have on your board. There have been cases where the flash process could not start without removing connected HW.
 
   
 ![WebFlasher Page 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fbb5a063-fa50-4207-9b73-76a5a9b21c68)
