@@ -69,7 +69,6 @@ The picture above and the Pinout examples are illustrative.
 
 Please be aware, however, that you have to take care not to use the input-only pins for output tasks (ESP32 "input-only" pins are: GPIO 34/35/36/39, see picture). ESP32-S3 has no input-only pins.
 
-U0 TX/RX and U2 TX/RX may require some attention, too. TODO(schlimmchen): why exactly?
-
+U0 TX/RX and U2 TX/RX may require some attention, too: <br>
 Only on ESP32-S3 with USB CDC enabled (`generic-esp32s3_usb`): U0 TX (UART0 transmit) might be used as output PIN for example but, while booting, there is output on the pin by the bootloader. 
 Subsequently, a peripheral connected to that PIN may receive unwanted or erroneous data during boot.
