@@ -25,13 +25,17 @@ Select the appropriate USB Serial Port and click Connect. / den zutreffenden USB
 
 **Note #2**: Before starting the flash process **remove any connected hardware** you may have on your board. There have been cases where the flash process could not start without removing connected HW.
 
+**Note #3**: If you have an ESP32-S3, you can use either of the two USB Type-C Ports, **in theory** it should not make a difference. <br>
+Many users however have experienced problems! If you do, switch USB Port and try again.
+
+---
   
 ![WebFlasher Page 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/fbb5a063-fa50-4207-9b73-76a5a9b21c68)
 
 ---
 
 ## Extra Information for OpenDTU Fusion Users
-For OpenDTU Fusion boards, the `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) is installed automatically, and does not need to be uploaded to OpenDTU afterwards. / **Anmerkung**: Bei OpenDTU Fusion Boards wird die `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) automatisch installiert, und muss nicht nachträglich in die OpenDTU hochgeladen werden.
+You are installing opendtu-onbattery-generic_esp32s3_usb.factory.bin (ofcourse). For OpenDTU Fusion boards, the `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) is installed automatically, and does not need to be uploaded to OpenDTU afterwards. / **Anmerkung**: Bei OpenDTU Fusion Boards wird die `pin_mapping.json` (see [device profile](https://opendtu-onbattery.net/firmware/device_profiles/)) automatisch installiert, und muss nicht nachträglich in die OpenDTU hochgeladen werden.
 
 ## Extra Information for ESP32-S3 Users using pre-compiled binaries
 
