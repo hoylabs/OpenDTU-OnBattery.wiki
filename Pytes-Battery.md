@@ -3,21 +3,15 @@ Since version [2024.08.18](https://github.com/helgeerbe/OpenDTU-OnBattery/releas
 
 User @AndreasBoehm was kind enough to spend a lot of time reverse engineering the Pytes Victron CAN protocol at https://github.com/AndreasBoehm/PytesCANProtocol
 
-It is also possible to use the Pylontech CAN protocol with Pytes batteries.
+DIP Switches should be in their default position (Victron setting) and nothing should be adjusted in the console.
 
-To configure the CAN protocol via the Pytes Battery serial console:
+![Screenshot 2024-08-23 at 12 40 41](https://private-user-images.githubusercontent.com/1270749/360898800-4ca6680d-1353-4fa2-922f-d17849876037.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjQ0MTIyMDcsIm5iZiI6MTcyNDQxMTkwNywicGF0aCI6Ii8xMjcwNzQ5LzM2MDg5ODgwMC00Y2E2NjgwZC0xMzUzLTRmYTItOTIyZi1kMTc4NDk4NzYwMzcucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgyMyUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MjNUMTExODI3WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ODc1OWExNTdkNzBiYmI1NWI5MWRiODJjMjU5MTc0YmI4ZmQ2MDBmMmRjY2Y1MGM3YzI5ODZjNmUwMjY0ZmMyNCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.7QJZAMi7lzs6lnTmeb0Fo-9JWQFM-GDPT-q6utHLWAg)
 
-For Victron CAN protocol (commonly default on delivery, preferred since additional information like minimum and maximum cell voltage is available):
+For advanced users, it is also possible to configure the CAN protocol via the Pytes Battery serial console:
+
 ```
 login config
 setprt VICTRON
-logout
-```
-
-For Pylontech CAN protocol:
-```
-login config
-setprt PYLON
 logout
 ```
 
