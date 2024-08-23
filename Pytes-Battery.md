@@ -1,8 +1,25 @@
 
-Soon (stand July 2024), OpenDTU-OnBattery will support Pytes V5 and Pytes 48100R batteries via CAN<br>
-_For those who know how to compile themselves, the feature is already available:_ [1088](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/1088)
+Since version [2024.08.18](https://github.com/helgeerbe/OpenDTU-OnBattery/releases/tag/2024.08.18), OpenDTU-OnBattery supports using Pytes V5, Pytes 48100R and Pytes 4850 batteries using the Victron protocol via CAN<br>
 
-The Pytes protocol is based on BYDs CAN protocol. User @AndreasBoehm was kind enough to spend a lot of time reverse engineering it https://github.com/AndreasBoehm/PytesCANProtocol
+User @AndreasBoehm was kind enough to spend a lot of time reverse engineering the Pytes Victron CAN protocol at https://github.com/AndreasBoehm/PytesCANProtocol
+
+It is also possible to use the Pylontech CAN protocol with Pytes batteries.
+
+To configure the CAN protocol via the Pytes Battery serial console:
+
+For Victron CAN protocol (commonly default on delivery):
+```
+login config
+setprt VICTRON
+logout
+```
+
+For Pylontech CAN protocol:
+```
+login config
+setprt PYLON
+logout
+```
 
 How to make a connection using CANbus is explained here: [can-bus-connection](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Pylontech-battery#can-bus-connection) <br>
 
