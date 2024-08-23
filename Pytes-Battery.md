@@ -7,7 +7,7 @@ It is also possible to use the Pylontech CAN protocol with Pytes batteries.
 
 To configure the CAN protocol via the Pytes Battery serial console:
 
-For Victron CAN protocol (commonly default on delivery):
+For Victron CAN protocol (commonly default on delivery, preferred since additional information like minimum and maximum cell voltage is available):
 ```
 login config
 setprt VICTRON
