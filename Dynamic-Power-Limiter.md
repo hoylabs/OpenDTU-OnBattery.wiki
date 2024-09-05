@@ -30,3 +30,13 @@ Inverters whose MPPTs control more than one Input (e.g. HM-1500 with two MPPTs f
 - Prerequisite #1: The total power of the inverter is higher than the number of Inputs times 10. e.g. HM-800 (two MPPTs/two Inputs) 2x10=20W, HMS-1600 (four MPPTs/four Inputs) 4x10=40W
 - Prerequisite #2: Only the Inputs that deliver more than 2W will be taken into account.<br/>
 Based on the above conditions, OpenDTUonBattery will scale the limit appropriately.
+
+# What is the fastest/most accurate Dynamic Power Limiter setup?
+
+* One inverter only
+* latest OpenDTU-OnBattery Firmware installed
+* power meter polling interval at 1 second or even better MQTT power meter interface where the values are published once a second (faster power meters are not really available, AFAIK), 
+* DTU polling interval set to 1 second 
+* Also, the wireless connection to your inverer must be good, i.e., not too far away, not too close, little packet drop. <br> 
+See if the data age in the live view is often larger than 1 second when the DTU interval is 1s, then it should only ever be 1s in the ideal case. Then you can expect your inverter to react in the range of 2 to 3 seconds.
+
