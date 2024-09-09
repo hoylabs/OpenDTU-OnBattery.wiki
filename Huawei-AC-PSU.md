@@ -119,10 +119,10 @@ The manual shows a voltage differentiation when connecting the board to a Raspbe
 ![Turn PSU on - No Precharge](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/abba1a47-7e6b-4033-abec-a4070977fe8b)
 
 So, the easiest way is: <br>
-Note: Although you can do a solution yourself, there are ready made "connectors" to plug into the back of the R4850. There are two versions, only difference is the AC connection, here is an example <br>
+You can do a solution yourself but, there are ready-made "connectors" to plug into the back of the R4850. There are two versions, only difference is the AC connection, here is an example <br>
 ![Huawei R4850 Connector](https://github.com/user-attachments/assets/d3ffa195-ad7f-4f90-a079-d26373523841)
+<br>
 ![Connect to start](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/73ff2270-18b6-40bc-929c-451d873fadfc)
-
 
 Note: If you use a connector mentionned above, you will also need one male and one female JST SM 2Pin connector, here is an example <br>
 ![Huawei R4850 JST SM 2PIN](https://github.com/user-attachments/assets/cba7ff4a-4927-4297-b4ed-e8bf059f131e)
