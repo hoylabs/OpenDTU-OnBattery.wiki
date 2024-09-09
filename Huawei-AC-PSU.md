@@ -124,7 +124,7 @@ You can do a solution yourself but, there are ready-made "connectors" to plug in
 <br>
 ![Connect to start](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/73ff2270-18b6-40bc-929c-451d873fadfc)
 
-Note: If you use a connector mentionned above, you will also need one male and one female JST SM 2Pin connector, here is an example <br>
+Note: If you use a connector mentionned above, you will also need one male and one female JST SM 2Pin connector for "Slot detect" und "CAN", here is an example <br>
 ![Huawei R4850 JST SM 2PIN](https://github.com/user-attachments/assets/cba7ff4a-4927-4297-b4ed-e8bf059f131e)
 
 
