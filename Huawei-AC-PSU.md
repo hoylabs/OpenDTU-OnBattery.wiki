@@ -35,7 +35,7 @@ openDTU-onBattery supports three operation modes for the Huawei PSU:
 
 For OpenDTU communication, a MCP2515/TJA1050 CAN shield is needed. This CAN bus operates at 125kbit/s.
 
-The module is connected via SPI and currently requires a separate SPI bus. If you want to use the Huawei AC charger make sure to get an ESP which supports 2 SPI busses. Currently the SPI bus host is hardcoded to number 2. Please note: Using the Huawei AC charger in combination with the CMT2300A radio board is not supported at the moment, this will change soon (stand Aug.2024), see [test version](https://github.com/helgeerbe/OpenDTU-OnBattery/pull/1144#issuecomment-2265175272) 
+Please note: Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- and HMS-inverters) is supported as of Firmware Version 2024.09.11
 
 Please note that the smaller/cheaper 4-pin shields (SN65HVD230) used for Pylontech battery communication will not work!
 
