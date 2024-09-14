@@ -1,7 +1,7 @@
 # OpenDTU-OnBattery
 
 OpenDTU-OnBattery is a fork of [OpenDTU](https://github.com/tbnobody/OpenDTU) by Thomas Basler (tbnobody). <br>
-The main idea behind this project is to limit the amount of unused solar energy that is otherwise injected into the electricity newtwork (for which, in Germany, the user does not receive any money). This unused solar energy can now be stored into a battery and used later.<br>
+The main idea behind this project is to limit the amount of unused solar energy from small solar installations (in German "Balkonkraftwerke") that is otherwise injected into the electricity network (for which, in Germany, the user does not receive any money). This unused solar energy can now be stored into a battery and used later.<br>
 OpenDTU-OnBattery supports a multitude of battery/battery-charger combinations, always using the HOYMILES inverter series for electricity production.
 
 The canonical documentation of OpenDTU-OnBattery is hosted at [https://opendtu-onbattery.net](https://opendtu-onbattery.net).
