@@ -4,6 +4,7 @@ Please also have a look at the installation documentation in the [canonical docu
 
 ## Community WebFlasher
 
+[Community WebFlasher](https://opendtu-onbattery.net/firmware/webinstall/) <br>
 **Quick guide:** Please connect the ESP module to be flashed to a Mac, Linux PC or Windows PC using a USB cable (for Windows, please wait until the drivers have been installed, this may take a few minutes). / **Kurzanleitung:** Bitte das zu flashende ESP-Modul per USB-Kabel an einen Mac, Linux PC, oder Windows PC anstecken (bei Windows bitte warten, bis die Treiber installiert wurden, dies kann einige Minuten dauern).
 
 Select the desired firmware version (Stable Release/Dev) and the language (if available) / Die gewünschte Firmware Version wählen (Stable Release/Dev) sowie die Sprache auswählen (falls verfügbar)
