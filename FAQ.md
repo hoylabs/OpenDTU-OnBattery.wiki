@@ -53,6 +53,7 @@ The OpenDTU-OnBattery checks presence of the modules and allocates SPI to them i
 
 If the OpenDTU-OnBattery finds a PIN definition in the config, it assigns one of the two available SPI.<br>
 If all three modules are present, the OpenDTU-OnBattery will allocate the first two with an SPI and the third will be denied, without hanging up.
+If you have all three modules "present" on your PCB board, you need to disable one of them: Change your Pin-Out configuration and define with -1 the pins of the module you want to have disabled.
 
 ***
 
