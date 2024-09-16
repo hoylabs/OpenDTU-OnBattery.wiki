@@ -1,5 +1,17 @@
 # Huawei R4850G2 power supply
 
+**Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is supported as of the latest Firmware (stand: Sep.2024)**<br>
+Please Note: Due to the fact that the ESP32 has only two SPI resources available, ONLY TWO OF THREE (NRF24, CMT23000, MC2515) modules can run simultanously.<br>
+The OpenDTU-OnBattery checks presence of the modules and allocates SPI to them in fixed sequence:<br>
+1. NRF24<br>
+2. CMT2300<br>
+3. HuaweiCAN (MC2515)<br>
+
+If the OpenDTU-OnBattery finds a PIN definition in the config, it assigns one of the two available SPI.<br>
+If all three modules are present, the OpenDTU-OnBattery will allocate the first two with an SPI and the third will be denied, without hanging up.
+
+***
+
 The Huawei Rxxxx lineup is a series of industrial grade power rectifier modules for professional usage. Their naming scheme is pretty straightforward:
 
 - R -> Rectifier
