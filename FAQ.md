@@ -45,7 +45,7 @@ https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Victron-MPPT-battery-charger
 ## Huawei AC charger RG4850 with CMT2300A radio board (for HMT- HMS- Series Inverters) 
 
 Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- HMS- Inverters) is supported as of the latest Firmware (stand: Sep.2024)<br>
-Please Note: Due to the fact that the ESP32 has only two SPI available, ONLY TWO OF THREE (NRF24, CMT23000, MC2515) modules can run simultanously.<br>
+Please Note: Due to the fact that the ESP32 has only two [SPI available](https://opendtu-onbattery.net/hardware/limitations/#spi-busses), ONLY TWO OF THREE (NRF24, CMT23000, MC2515) modules can run simultanously.<br>
 The OpenDTU-OnBattery checks presence of the modules and allocates SPI to them in fixed sequence:<br>
 1. NRF24<br>
 2. CMT2300<br>
