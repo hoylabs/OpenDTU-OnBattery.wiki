@@ -48,6 +48,11 @@ Im **Absorption** Zustand stellt sich der Strom von selbst ein, weil die Spannun
 
 Wenn der Strom dann klein geworden ist, geht es in den Zustand **Floating**. Dazu muss der Laderegler nichts über die Batterie wissen außer der Zielspannung.
 
+## Using more than one Victrons with OpenDTU-OnBattery
+
+You can (there are constraints) connect up to three Victron MPPTs with OpenDTU-OnBattery.<br>
+**Keep in mind that you should also have the Victrons communicate among themselves!** <br>
+If you have Smartsolar Victrons, it is very easy: [Hier schließe Ich meine 3 Laderegler von Victron Parallel zusammen](https://www.youtube.com/watch?v=rkDQcIBGIUA)
 
 ## How many panels can I connect to one Victron MPPT? <a name="number">
 
