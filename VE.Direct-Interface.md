@@ -8,7 +8,7 @@ Please consult [the documentation](https://opendtu-onbattery.net/hardware/vedire
 Cables
 The pin header is an off-the-shelf JST PH 2.0 4-pin header, often called "4Pin MiniMicro JST 2.0 PH". It is easy to source just the plug (Male and Female). <br>
 It might be easier to buy an original VE.Direct cable, **slice the cable, and wire its individual wires** up to the ESP32.<br>
-WARNING #1: The original Victron cable without slicing will NOT work with Fusion V2 mit CAN / Iso Shield (more explanations below).
+WARNING #1: **The original Victron cable without slicing will NOT work with Fusion V2 mit CAN / Iso Shield** (more explanations below).
 
 WARNING #2: VE.Direct cable colors. Beware that the wire colors in VE.Direct cables may be misleading: Red might be GND, black might be VCC, and the other two change their meaning on one end of the cable versus the other end, as the cable is a "cross-over" cable. Test each wire and confirm to which pin it connects, e.g., using a multimeter.
 
