@@ -3,6 +3,32 @@
 Please consult [the documentation](https://opendtu-onbattery.net/hardware/vedirect/).
 
 ***
+# Original Victron VE.Direct Cable with Fusion V2 mit CAN / Iso Shield
+
+Cables
+The pin header is an off-the-shelf JST PH 2.0 4-pin header, often called "4Pin MiniMicro JST 2.0 PH". It is easy to source just the plug (Male and Female). <br>
+It might be easier to buy an original VE.Direct cable, **slice the cable, and wire its individual wires** up to the ESP32.<br>
+WARNING #1: The original Victron cable without slicing will NOT work with Fusion V2 mit CAN / Iso Shield (more explanations below).
+
+WARNING #2: VE.Direct cable colors. Beware that the wire colors in VE.Direct cables may be misleading: Red might be GND, black might be VCC, and the other two change their meaning on one end of the cable versus the other end, as the cable is a "cross-over" cable. Test each wire and confirm to which pin it connects, e.g., using a multimeter.
+
+This is the usion V2 mit CAN / Iso Shield board:<br>
+<img width="640" alt="OpenDTU-Fusion CAN" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e8737f3e-e311-491b-a7ff-0751e0800729">
+
+and these the Victron PINs<br>
+![Victron PINS](https://github.com/user-attachments/assets/c11dc47d-f884-4c9e-98d4-72957efce9d4)
+
+The TRANSMIT (TX) from Victron MPTT has to go to RECEIVE (RX) of the Fusion V2 CAN / Iso Shield.
+
+Inside the original Victron cable however, the TX/RX are already switched (crossover cable)<br>
+You cable colors may look different in the below example but you can still see the difference between a self-made cable and an original:<br>
+![t](https://github.com/user-attachments/assets/1cb62240-596a-4aeb-89c1-8151130cb38f)
+
+This means, if you are using an original Victron VE.Direct cable, the TX from Victron MPTT has to go to the TX of the auf die Fusion V2 CAN / Iso Shield <br>
+and the RX from Victron MPTT has to go to the RX of the auf die Fusion V2 CAN / Iso Shield
+
+
+***
 
 # Victron VE.Direct emulator for Linux
 
