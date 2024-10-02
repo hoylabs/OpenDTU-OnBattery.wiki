@@ -8,9 +8,9 @@ Power Meter supports 6 different providers:
 * SMA HomeManager 2.0
 * HTTP(S)+SML, e.g., Tibber Pulse (via Tibber Bridge)
 
-Note: Some user experience connection failure while trying to access a device on the same WiFi network. <br> 
-If you experience this, please ensure that your WiFi router is configured to "allow WLAN devices in the network to communicate with each other".<br>
-This is a typical problem (no communication between WiFi devices) if you run your OpenDTU-OnBattery on the Guest-WLAN of your Router.
+`Note: Some user experience connection failure while trying to access a device on the same WiFi network.` <br> 
+`If you experience this, please ensure that your WiFi router is configured to "allow WLAN devices in the network to communicate with each other".`<br>
+`This is a typical problem (no communication between WiFi devices) if you run your OpenDTU-OnBattery on the Guest-WLAN of your Router.`
 
 ### Examples for HTTP(S) + JSON: 
 
