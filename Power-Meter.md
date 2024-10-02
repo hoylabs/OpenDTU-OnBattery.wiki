@@ -28,8 +28,7 @@ Discussion: [#331](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/33
 
 Tasmota returns values and names based on the definitions you put in the script.
 
-The standard command http://192.168.xxx.xxx/cm?cmnd=status%208 (where 192.168.xxx.xxx is the IP Adress of your Tasmota)
-will return the values that are available, for example:
+The standard command http://192.168.xxx.xxx/cm?cmnd=status%208 (where 192.168.xxx.xxx is the IP Adress of your Tasmota) which, when entered in your Web Browser, will return the values that are available, for example:
 
 **{    "StatusSNS": {**
         "Time": "2023-12-10T20:17:41",
