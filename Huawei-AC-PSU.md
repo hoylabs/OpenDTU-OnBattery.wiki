@@ -145,7 +145,7 @@ This of course makes the fan keep turning and it is _noisy_... (the guy who desi
 
 Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and let OpenDTU control it through Power PIN (default is PIN 33)
 
-![Relais 3 3V   5V - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/898a49ab-5fac-44f5-b121-15c46dcce296)
+![Relais 3 3V   5V - High-Low Trigger](https://github.com/user-attachments/assets/f1e9adae-95e5-4c8f-9809-d7adde1ed5fc)
 
 [bf4ed](https://github.com/bf4ed)'s short and precise explanation:
 
