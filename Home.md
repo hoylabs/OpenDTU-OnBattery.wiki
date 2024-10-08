@@ -12,9 +12,8 @@ Hoymiles Inverters will work **best** with 48V/51V LiFePO4 batteries.<br>
 Hoymiles Inverters work **poorly** with 24V batteries.<br> 
 Hoymiles Inverters do **not work** with 12V batteries.
 
-The canonical documentation of OpenDTU-OnBattery is hosted at [https://opendtu-onbattery.net](https://opendtu-onbattery.net).
-
-This community-driven Wiki may contain additional helpful information.
+**The canonical documentation of OpenDTU-OnBattery is hosted at [https://opendtu-onbattery.net](https://opendtu-onbattery.net)**
+<br> This community-driven Wiki may contain additional helpful information.
 
 ## Examples 
 (illustrative, in reality all inverter Inputs must be connected to the battery)
