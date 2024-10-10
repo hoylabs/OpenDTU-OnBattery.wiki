@@ -54,13 +54,15 @@ Please note that the smaller/cheaper 4-pin shields (SN65HVD230) used for Pylonte
 
 ![MCP2515 CAN-Bus-Modul 2 - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c24be7ff-d54f-4d4d-b451-e094f6a7cb81)
 
-Since the ESP generally operates at 3.3V power level, these boards also need to be modified in order to output a 5V signal. This can be done by cutting through a circuit path at the back of the board, as documented [in this discussion](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/299) ([more details here](https://forums.raspberrypi.com/viewtopic.php?t=141052)). Please be careful not to scratch the surrounding area, otherwise you risk a short circuit to ground.
+Since the ESP generally operates at 3.3V power level, these boards also need to be modified in order to output a 5V signal. This can be done by cutting through a circuit path at the back of the board, as documented [in this discussion](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/299) ([more details here](https://forums.raspberrypi.com/viewtopic.php?t=141052)).<br> 
+Please be careful not to scratch the surrounding area, otherwise you risk a short circuit to ground.
 
-**If the above is too complicated, a (more expensive) version of this with two voltage inputs is also available, the _Joy-IT SBC-CAN01_** (available at AMAZON, Conrad, Reichelt and other online shops).
+<img width="300" alt="Umbau RICHTIG" src="https://github.com/user-attachments/assets/7802c82d-23d3-48e0-8497-41203bfd3d15">
 
-**IMPORTANT UPDATE:** There are two versions of the Joy-IT SBC-CAN01 on the market. One has 8MHz clock and the other 16MHz clock.
+<br>
 
-[Energy Geek](https://www.akkudoktor.net/member/energy-geek/) from Akkudoktor Forum tested the 16Mhz version and reported OpenDTUonBattery versions before November 2023 are only working with 8MHz versions. Newer versions work with both 8MHz/16MHz (you have to manually select the MHz speed in the setup menu). 
+**If doing the modifications above is too complicated, with a little more money you can buy a ready made version with two voltage inputs, the Joy-IT SBC-CAN01** (available at AMAZON, Conrad, Reichelt and other online shops).<br>
+There are two versions of the Joy-IT SBC-CAN01 on the market, one has 8MHz clock and the other 16MHz clock. You have to manually select the MHz speed of your board in the setup menu. 
 
 ![Solved 8-16MHz](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e45135a9-4aed-4db2-a47d-0bbf0aa93724)
 
