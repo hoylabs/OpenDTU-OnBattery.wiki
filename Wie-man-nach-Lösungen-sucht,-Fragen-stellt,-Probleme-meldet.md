@@ -7,6 +7,9 @@ Wenn Sie auf ein Problem stoßen oder Schwierigkeiten haben, etwas zu verstehen,
 
 Hier ist eine Liste mit einigen, die nach Benutzerfreundlichkeit geordnet sind:
 
+## #0 Die 10 Gebote von OpenDTU
+![Die 10 Gebote von OpenDTU - AHOY](https://github.com/user-attachments/assets/f248980e-721c-4926-85b6-0e4c9a5daf60)
+
 ## #1 Wiki
 Durchsuchen Sie das Wiki https://github.com/helgeerbe/OpenDTU-OnBattery/wiki
 Das Wiki enthält eine Vielzahl von Informationen, die zwar nicht perfekt sortiert sind, aber mit hoher Wahrscheinlichkeit eine kurze Beschreibung dessen enthalten, was Sie suchen.
