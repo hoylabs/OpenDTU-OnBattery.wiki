@@ -6,7 +6,7 @@ Instead of giving it away, this **unused solar energy can now be stored into a b
 OpenDTU-OnBattery can also be used without a battery installed: It can dynamically adjust the power output the inverter in order to avoid surplus solar energy being sent to the electricity network.<br>
 
 OpenDTU-OnBattery supports a multitude of battery/battery-charger combinations, always using the HOYMILES inverter series for electricity production.<br>
-It will use the information from VICTRON MPPT chargers or dynamically control the HUAWEI R4850 Series rectifiers in order to charge the battery (there sare forks of this projects that support other rectifiers as well). <br> 
+It will use the information from VICTRON MPPT chargers or dynamically control the HUAWEI R4850 Series rectifiers in order to charge the battery (other  forks of this projects support other rectifiers as well). <br> 
 
 Please keep in mind:<br>
 Hoymiles Inverters will work **best** with 48V/51V LiFePO4 batteries.<br>
