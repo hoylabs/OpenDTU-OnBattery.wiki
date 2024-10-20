@@ -1,20 +1,21 @@
 # OpenDTU-OnBattery
 
+**The canonical documentation of OpenDTU-OnBattery is hosted at [https://opendtu-onbattery.net](https://opendtu-onbattery.net)**
+<br> If you experience specific problems, please check there first! In this community-driven Wiki you may find additional information.
+
 OpenDTU-OnBattery is a fork of [OpenDTU](https://github.com/tbnobody/OpenDTU) by Thomas Basler (tbnobody). <br>
 The main idea behind this project is to limit the amount of unused solar energy from small solar installations (in German "Balkonkraftwerke") that is otherwise injected into the electricity network without the user receiving any money. <br>
 Instead of giving it away, this **unused solar energy can now be stored into a battery for later use.**<br>
 OpenDTU-OnBattery can also be used without a battery installed: It can dynamically adjust the power output the inverter in order to avoid surplus solar energy being sent to the electricity network.<br>
 
 OpenDTU-OnBattery supports a multitude of battery/battery-charger combinations, always using the HOYMILES inverter series for electricity production.<br>
-It will use the information from VICTRON MPPT chargers or dynamically control the HUAWEI R4850 Series rectifiers in order to charge the battery (other  forks of this projects support other rectifiers as well). <br> 
+It will use the information from VICTRON MPPT chargers or dynamically control the HUAWEI R4850 Series rectifiers in order to charge the battery (other  forks of this project support other rectifiers as well). <br> 
 
 Please keep in mind:<br>
 Hoymiles Inverters will work **best** with 48V/51V LiFePO4 batteries.<br>
 Hoymiles Inverters work **poorly** with 24V batteries (for loads above 250W-300W).<br> 
 Hoymiles Inverters do **not work** with 12V batteries.
 
-**The canonical documentation of OpenDTU-OnBattery is hosted at [https://opendtu-onbattery.net](https://opendtu-onbattery.net)**
-<br> This community-driven Wiki may contain additional helpful information.
 
 ## Examples 
 (illustrative, in reality all inverter Inputs must be connected to the battery)
