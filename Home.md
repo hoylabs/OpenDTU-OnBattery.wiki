@@ -1,7 +1,7 @@
 # OpenDTU-OnBattery
 
 **The canonical documentation of OpenDTU-OnBattery is hosted at [https://opendtu-onbattery.net](https://opendtu-onbattery.net)**
-<br> If you experience specific problems, **you must check the canonical documentation first!** <br> 
+<br> If you experience specific problems, you must **check the canonical documentation first!** <br> 
 This community-driven Wiki contains additional information.
 
 OpenDTU-OnBattery is a fork of [OpenDTU](https://github.com/tbnobody/OpenDTU) by Thomas Basler (tbnobody). <br>
