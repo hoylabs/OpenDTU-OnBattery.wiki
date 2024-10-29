@@ -60,8 +60,9 @@ Please be careful not to scratch the surrounding area, otherwise you risk a shor
 <img width="300" alt="Umbau RICHTIG" src="https://github.com/user-attachments/assets/7802c82d-23d3-48e0-8497-41203bfd3d15">
 
 <br>
-**Very IMPORTANT for users with ESP32-S3 boards:** At its default form, the 5V Pin of the ESP32-S3 board is for **Input current ONLY!** <br> 
-There is a Solder Bridge marked IN-OUT near PINs 11-12 which **you must close, if you want to have 5V OUTPUT**<br>
+
+**Very IMPORTANT for users with ESP32-S3 boards**: At its default form, the 5V Pin of the ESP32-S3 board is for **Input current ONLY!** <br> 
+There is a Solder Bridge marked IN-OUT near PINs 11-12 which **you must close, if you want to have 5V OUTPUT!**<br>
 For more information: [Important info for those intending to use the 5V as Output](https://github.com/hoylabs/OpenDTU-OnBattery/wiki/ESP32-Versions-and-Memory#important-info-for-those-intending-to-use-the-5v-as-output)
 
 **If doing the modifications above is too complicated, with a little more money you can buy a ready made version with two voltage inputs, the Joy-IT SBC-CAN01** (available at AMAZON, Conrad, Reichelt and other online shops).<br>
