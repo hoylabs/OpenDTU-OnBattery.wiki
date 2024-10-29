@@ -27,6 +27,7 @@
 * [[Pylontech battery|Pylontech battery]]
 * [[Pytes battery|Pytes Battery]]
 * [[Huawei AC PSU|Huawei AC PSU]]
+* [[SBS Unipower Battery|SBS-Unipower-Battery]]
 * [[Jikong JK BMS|Jikong JK BMS]]
 * [[HOYMILES|HOYMILES]]
 * [[Einschaltstrombegrenzung für Balkonkraftwerke - Inrush current limiter|Einschaltstrombegrenzung-für-Balkonkraftwerke-‐-Inrush-current-limiter]]
