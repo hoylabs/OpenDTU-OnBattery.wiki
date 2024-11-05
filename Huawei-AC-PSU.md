@@ -153,6 +153,10 @@ Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and
 
 ![Relais 3 3V   5V - High-Low Trigger](https://github.com/user-attachments/assets/f1e9adae-95e5-4c8f-9809-d7adde1ed5fc)
 
+The Relais above are mechanical relais. Although there is no proof yet, they could cause an issue if the mechanical relais draws too much power from the ESP32 while closing. <br> For this reason, if you can afford, it is preferable to use a Solid State Relais (S.S.R.) as the later has no mechanical parts thus draws less power. <br>
+![Solid State Relais S S R  ist besser - Copy](https://github.com/user-attachments/assets/ada272e0-7dd7-462e-b304-46c3d19087a1)
+
+
 [bf4ed](https://github.com/bf4ed)'s short and precise explanation:
 
 ![Example bf3ed - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8d53e24a-cb26-4f1a-9bd3-df78ee2fc4be)
