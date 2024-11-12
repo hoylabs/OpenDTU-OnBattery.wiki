@@ -170,6 +170,9 @@ Here is somebody explaining (in German) how he remote controls the powering up o
 
 [Solar – Pylontech Akku (C-Serie) über Konsole aufwecken](https://www.rustimation.eu/index.php/solar-pylontech-akku-ueber-konsole-aufwecken/)
 
+Instructions in English are available on Github:
+[Pylontech C Series Monitoring & Wakeup] (https://github.com/Rustimation/Pylontech-Battery-Monitoring/)
+
 ![IMG_8625-225x300](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/3ddeac82-5da4-4075-bfd4-368e199d3432)
 
 Just in case it is of use for somebody.
