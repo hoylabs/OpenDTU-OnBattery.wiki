@@ -149,7 +149,8 @@ Note: If you use a connector mentionned above, you will also need one male and o
 
 This of course makes the fan keep turning and it is _noisy_... (the guy who designed this fan should be barred from entering Paradise... On the other side this is an industrial 24/7 system not designed for home use so do not complain).
 
-Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and let OpenDTU control it through Power PIN (default is PIN 33)
+Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and let OpenDTU control it through Power PIN. <br>
+**Note: OpenDTU-OnBattery Power is LOW when Huawei is active; HIGH when HUAWEI is inactive**
 
 ![Relais 3 3V   5V - High-Low Trigger](https://github.com/user-attachments/assets/f1e9adae-95e5-4c8f-9809-d7adde1ed5fc)
 
