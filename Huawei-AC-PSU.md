@@ -179,7 +179,7 @@ This behavior is controlled by a jumper at many relays - in the pictures above, 
 
 OpenDTU-OnBattery uses the Power GPIO as follows:<br>
 Power is **LOW** when Huawei has to be active/ON<br>
-Power is **HIGH** when HUAWEI has to be inactive/OFF<br>
+Power is **HIGH** when Huawei has to be inactive/OFF<br>
 
 `IMPORTANT: The example below shows an older ESP32 Version with 4MB Flash memory. Since the second quarter of 2024 we strongly recommend to new users to procure the new version ESP32-S3 which has 8/16/32 MB Flash (many models available) because soon the OpenDTU-OnBattery Firmware will exceed the memory capacity of the normal ESP32 4MB boards. The GPIOs of ESP32-S3 boards can have differences compared to the ESP32 board graphic below. For example, on some ESP32-S3 boards, GPIO 22 and 27 are not available (or used internally). IF you allocate Pins that are not available on your ESP32-S3, your board will *FREEZE* when you activate the corresponding option`
 
