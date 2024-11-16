@@ -213,7 +213,7 @@ Power consumption in this situation (Huawei is switched-off via slot-detect) is 
 
 - [Example Huawei R4850G2 power supply solution](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Huawei-R4850G2-power-supply-solution-(Example))
 
-- [HUAWEI Relais problem](https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1393#discussioncomment-11276509)
+- [HUAWEI Relais problem](https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1393)
 
 ----------------------
 
