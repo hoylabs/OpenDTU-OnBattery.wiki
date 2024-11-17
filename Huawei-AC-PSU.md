@@ -143,20 +143,8 @@ You can do a solution yourself but, there are ready-made "connectors" to plug in
 <br>
 ![Connect to start](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/73ff2270-18b6-40bc-929c-451d873fadfc)
 
-Note: If you use a connector mentionned above, you will also need one male and one female JST SM 2Pin connector for "Slot detect" und "CAN", here is an example <br>
+Note: If you use a connector mentioned above, you will also need one male and one female JST SM 2Pin connector for "Slot detect" und "CAN", here is an example: <br>
 ![Huawei R4850 JST SM 2PIN](https://github.com/user-attachments/assets/cba7ff4a-4927-4297-b4ed-e8bf059f131e)
-
-
-This of course makes the fan keep turning and it is _noisy_... (the guy who designed this fan should be barred from entering Paradise... On the other side this is an industrial 24/7 system not designed for home use so do not complain).
-
-Another option is to use a Relais 3.3V or 5V (5V probably with Optocoupler?) and let OpenDTU control it through Power PIN. <br>
-**Note: OpenDTU-OnBattery Power is LOW when Huawei is active; HIGH when HUAWEI is inactive**
-
-![Relais 3 3V   5V - High-Low Trigger](https://github.com/user-attachments/assets/f1e9adae-95e5-4c8f-9809-d7adde1ed5fc)
-
-The Relais above are mechanical relais. Although there is no proof yet, they could cause an issue if the mechanical relais draws too much power from the ESP32 while closing. <br> For this reason, if you can afford, it is preferable to use a Solid State Relais (S.S.R.) as the later has no mechanical parts thus draws less power. <br>
-![Solid State Relais S S R  ist besser - Copy](https://github.com/user-attachments/assets/ada272e0-7dd7-462e-b304-46c3d19087a1)
-
 
 [bf4ed](https://github.com/bf4ed)'s short and precise explanation:
 
@@ -166,20 +154,48 @@ The Relais above are mechanical relais. Although there is no proof yet, they cou
 
 * **Small Blue and small orange cables SlotDetect1 and SlotDetect2 go to NO (Normally Open)**
 
-### Relais NO (Normally Open) / NC (Normally Closed) / High/low level trigger
-[CaCu15](https://github.com/CaCu15) was kind enough to write some explanations: It is important whether you connect the two SlotDetect lines to NC or NO. 
 
-This decides how the relay establishes a connection:
+This of course makes the fan keep turning and it is _noisy_... (the guy who designed this fan should be barred from entering Paradise... On the other side this is an industrial 24/7 system not designed for home use so do not complain).
 
-* If you connect them to NC (normally closed), then there is a connection between COM (-48V) and the two SlotDetects when there is NO voltage at the signal PIN. If then the ESP applies a voltage to the SignalPIN, then the relay switches and then COM (-48V) is no longer connected to the SlotDetects.
+-----------------
 
-* If you connect the SlotDetect to NO (normally open), then it is the other way round: If there is no voltage at the SignalPIN, then there is no connection between COM (-48V) and the SlotDetects. Only if the ESP applies a voltage at the SignalPIN, then the relay switches and establishes a connection.
-
-This behavior is controlled by a jumper at many relays - in the pictures above, this is the case for the red relay. The jumper "High//Low Level Trigger Selection" controls when the relay closes. "High" means that the relay closes (i.e. makes a connection from COM to NC) when there is a voltage difference between signal and GND/Minus.
+With OpenDTU-OnBattery you have the possibility to make use of the "Power GPIO" to turn OFF the HUAWEI when it is not used and turn it ON when there is enough solar power.<br>
 
 OpenDTU-OnBattery uses the Power GPIO as follows:<br>
 Power is **LOW** when Huawei has to be active/ON<br>
 Power is **HIGH** when Huawei has to be inactive/OFF<br>
+
+It will be further discussed below but, keep in mind: <br>
+You need to set your relais to HIGH TRIGGER and connect your HUAWEI cable to the relais at NO NORMALLY OPEN
+
+There are at least three possibilities to use "Power GPIO" with:
+* One option is to use a *mechanical Relais* 3.3V or 5V <br>
+
+![Relais 3 3V   5V - High-Low Trigger](https://github.com/user-attachments/assets/f1e9adae-95e5-4c8f-9809-d7adde1ed5fc)
+
+Although there is no proof yet, there is some risk that, if the mechanical relais draws too much power from the ESP32 while closing, this may cause problems to your ESP32. <br>
+
+### Relais NO (Normally Open) / NC (Normally Closed) / High/low level trigger
+[CaCu15](https://github.com/CaCu15) was kind enough to write some explanations: <br>
+It is important whether you connect the two SlotDetect lines to NC or NO. <br>
+This decides how the relay establishes a connection:<br>
+1. If you connect them to NC (normally closed), then there is a connection between COM (-48V) and the two SlotDetects when there is NO voltage at the signal PIN. If then the ESP applies a voltage to the SignalPIN, then the relay switches and then COM (-48V) is no longer connected to the SlotDetects.
+
+2. If you connect the SlotDetect to NO (normally open), then it is the other way round: If there is no voltage at the SignalPIN, then there is no connection between COM (-48V) and the SlotDetects. Only if the ESP applies a voltage at the SignalPIN, then the relay switches and establishes a connection.
+
+This behavior is controlled by a jumper at many relays - in the pictures above, this is the case for the red relay: The jumper "High//Low Level Trigger Selection" controls when the relay closes.<br>
+"High" means that the relay closes (i.e. makes a connection from COM to NC) when there is a voltage difference between signal and GND/Minus.
+
+ 
+* Another option is to use a Solid State Relais (S.S.R.) as the later has no mechanical parts thus draws less power. <br>
+![Solid State Relais S S R  ist besser - Copy](https://github.com/user-attachments/assets/ada272e0-7dd7-462e-b304-46c3d19087a1)
+
+The Solid State Relais is definitively better than using a mechanical relais.
+
+* A third option is to use an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler. Make sur to use a 3V-5V Optokoppler.
+![1-Kanal-Optokoppler-Isolationsmodul pc817 3V-5V - Copy](https://github.com/user-attachments/assets/ed9e0640-4574-49d2-b176-1062f7b76bfe)
+
+-------
 
 `IMPORTANT: The example below shows an older ESP32 Version with 4MB Flash memory. Since the second quarter of 2024 we strongly recommend to new users to procure the new version ESP32-S3 which has 8/16/32 MB Flash (many models available) because soon the OpenDTU-OnBattery Firmware will exceed the memory capacity of the normal ESP32 4MB boards. The GPIOs of ESP32-S3 boards can have differences compared to the ESP32 board graphic below. For example, on some ESP32-S3 boards, GPIO 22 and 27 are not available (or used internally). IF you allocate Pins that are not available on your ESP32-S3, your board will *FREEZE* when you activate the corresponding option`
 
