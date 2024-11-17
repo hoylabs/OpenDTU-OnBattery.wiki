@@ -192,7 +192,7 @@ This behavior is controlled by a jumper at many relays - in the pictures above, 
 
 The Solid State Relais is definitively better than using a mechanical relais.
 
-* A third option is to use an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler. Make sure to use a 3V-5V Optokoppler.
+* A third option is to use an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler (3V-5V). On the Output-side you only need to connect OUT and GND, no need for VCC.
 
 ![1-Kanal-Optokoppler-Isolationsmodul pc817 3V-5V - Copy](https://github.com/user-attachments/assets/ed9e0640-4574-49d2-b176-1062f7b76bfe)
 
