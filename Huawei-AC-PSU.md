@@ -165,8 +165,8 @@ OpenDTU-OnBattery uses the Power GPIO as follows:<br>
 Power is **LOW** when Huawei has to be active/ON<br>
 Power is **HIGH** when Huawei has to be inactive/OFF<br>
 
-It will be further discussed below but, keep in mind: <br>
-You need to set your relais to HIGH TRIGGER and connect your HUAWEI cable to the relais at NO NORMALLY OPEN
+_It will be further discussed below but, keep in mind: <br>_
+_You need to set your relais to HIGH TRIGGER and connect your HUAWEI cable to the relais at NC NORMALLY CLOSED_
 
 There are at least three possibilities to use "Power GPIO" with:
 * One option is to use a *mechanical Relais* 3.3V or 5V <br>
