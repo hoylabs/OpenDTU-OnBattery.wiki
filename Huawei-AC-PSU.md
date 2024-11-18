@@ -190,6 +190,8 @@ This behavior is controlled by a jumper at many relays - in the pictures above, 
 * Another option is to use a Solid State Relais (S.S.R.) as the later has no mechanical parts thus draws less power. <br>
 ![Solid State Relais S S R  ist besser - Copy](https://github.com/user-attachments/assets/ada272e0-7dd7-462e-b304-46c3d19087a1)
 
+_WARNING: The relais in the picture above has no NC/NO capability and is for illustrative purposes only!<br>_
+_You need to a relais that you can set to NC (normally closed) so that, when it receives the HIGH TRIGGER from the Power GPIO, it will OPEN (stopping the HUAWEI)<br>_
 The Solid State Relais is definitively better than using a mechanical relais.
 
 * A third option was mentionned by member Solarteur: The use of an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler (3V-5V). On the Output-side you only need to connect OUT and GND, no need for VCC.
