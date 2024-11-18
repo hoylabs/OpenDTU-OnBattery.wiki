@@ -195,11 +195,16 @@ The Solid State Relais is definitively better than using a mechanical relais.<br
 _WARNING: The relais in the picture above has HIGH TRIGGER and no NC/NO capability and is for illustrative purposes only!<br>_
 _You need to a relais that is either: LOW TRIGGER! Alternatively, you can use a HIGH TRIGGER which you can set to NC (normally closed) so that, when it receives the HIGH TRIGGER from the Power GPIO, it will OPEN (stopping the HUAWEI)<br>_
 
+Here is an example of a LOW TRIGGER module:<br>
+![Solid State Relais S S R  LOW LEVEL Triggeer](https://github.com/user-attachments/assets/a323388f-e444-4295-8340-b344c463c9a3)
+
 
 * A third option was mentionned by member Solarteur: The use of an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler (3V-5V). On the Output-side you only need to connect OUT and GND, no need for VCC.
 
 ![1-Kanal-Optokoppler-Isolationsmodul pc817 3V-5V - Copy](https://github.com/user-attachments/assets/ed9e0640-4574-49d2-b176-1062f7b76bfe)
-
+Trigger Modul des niedrigen Niveaus:<br>
+0-1.5VDC Relais ist eingeschaltet ist (auf) <br>
+3-5VDC Relais ist aus (aus)<br>
 -------
 
 `IMPORTANT: The example below shows an older ESP32 Version with 4MB Flash memory. Since the second quarter of 2024 we strongly recommend to new users to procure the new version ESP32-S3 which has 8/16/32 MB Flash (many models available) because soon the OpenDTU-OnBattery Firmware will exceed the memory capacity of the normal ESP32 4MB boards. The GPIOs of ESP32-S3 boards can have differences compared to the ESP32 board graphic below. For example, on some ESP32-S3 boards, GPIO 22 and 27 are not available (or used internally). IF you allocate Pins that are not available on your ESP32-S3, your board will *FREEZE* when you activate the corresponding option`
