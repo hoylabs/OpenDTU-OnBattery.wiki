@@ -202,7 +202,10 @@ Trigger Modul des niedrigen Niveaus:<br>
 0-1.5VDC Relais ist eingeschaltet ist (auf) <br>
 3-5VDC Relais ist aus (aus)<br>
 
-* A third option was mentionned by member Solarteur: The use of an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler (3V-5V). On the Output-side you only need to connect OUT and GND, no need for VCC.
+* A third option was mentionned by member Solarteur: The use of an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler (3V-5V). On the Output-side you only need to connect OUT and GND, no need for VCC.<br>
+- Output-side: connect "OUT" and "GND", "VCC" stays unsused <br>
+- Input-side: "Input+" connect to +3,3V or +5V. The "Input-" connects to "Power GPIO". This way it works as LOW TRIGGER.
+
 
 ![1-Kanal-Optokoppler-Isolationsmodul pc817 3V-5V - Copy](https://github.com/user-attachments/assets/ed9e0640-4574-49d2-b176-1062f7b76bfe)
 
