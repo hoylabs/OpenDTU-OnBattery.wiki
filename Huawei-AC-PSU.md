@@ -203,7 +203,7 @@ Trigger Modul des niedrigen Niveaus:<br>
 3-5VDC Relais ist aus (aus)<br>
 
 * A third option was mentionned by member Solarteur and Andreas70: The use of an Optocoppler. As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler (3V-5V). <br>
-  Output-side: connect "OUT" and "GND", "VCC" stays unused <br>
+  Output-side: connect "Slot detect" to "OUT" and "Huawei -48V" to "GND", "VCC" stays unused. <br>
   Input-side: "Input+" connect to +3,3V or +5V. The "Input-" connects to "Power GPIO". This way it works as LOW TRIGGER.
 
 
