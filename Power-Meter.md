@@ -29,7 +29,9 @@ Discussion: [#331](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/33
 
 ### Tasmota
 
-Tasmota returns values and names based on the definitions you put in the script.
+Tasmota returns values and names based on the definitions you put in the script.<br>
+(In the script, you need to give your meter a name. Whatever, doesn’t matter, e.g try +1,3,s,0,9600,Wohnung )
+
 
 The standard command http://192.168.xxx.xxx/cm?cmnd=status%208 (where 192.168.xxx.xxx is the IP Adress of your Tasmota) which, when entered in your Web Browser, will return the values that are available, for example:
 
