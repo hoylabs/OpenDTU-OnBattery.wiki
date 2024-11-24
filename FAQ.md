@@ -19,20 +19,20 @@ The limit is then probably adjust itself and gradually/possibly(?) might still s
 
 Keep in mind, above applies when you connect the two panels to one MPPT, and the battery to the other MPTT (HM-1500 has two MPTTs each handling two inputs).
 
-Actually, OpenDTUonBattery has an embeded algorithm trying to estimate the number of active inputs and "scale" the commands given to the inverter.
+Actually, OpenDTU-OnBattery has an embeded algorithm trying to estimate the number of active inputs and "scale" the commands given to the inverter.
 "Scaling" works only for inverters which have one MPTT pro Input (e.g. HM-800 and HMS-1600 models). Inverters whose MPPTs control more than one Input (e.g. HM-1500 with two MPPTs for four Inputs) cannot be scaled for the time being:
 - Prerequisite #1: The total power of the inverter is higher than the number of Inputs times 10. 
 e.g. HM-800 (two MPPTs/two Inputs) 2x10=20W, HMS-1600 (four MPPTs/four Inputs) 4x10=40W
 - Prerequisite #2: Only the Inputs that deliver more than 2W will be taken into account.
 
-Based on the above conditions, OpenDTUonBattery will scale the limit appropriately.
+Based on the above conditions, OpenDTU-OnBattery will scale the limit appropriately.
 
 ***
-## Can OpenDTU-onBattery handle the information of multiple Victron MPPTs?
+## Can OpenDTU-OnBattery handle the information of multiple Victron MPPTs?
 
-As of Firmware 2024.03.23, OpenDTUonBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
+As of Firmware 2024.03.23, OpenDTU-OnBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
 
-As of Firmware 2024.06.03, OpenDTUonBattery supports up to three Victron MPPT charge controllers on ESP32-S3-USB boards (this fiddles with the available hardware UARTs to make it possible to use a third Victron MPPT. If three MPPTs are defined int the pin mapping, you will not be able to use the SmartShunt and JK BMS battery interfaces).
+As of Firmware 2024.06.03, OpenDTU-OnBattery supports up to three Victron MPPT charge controllers on ESP32-S3-USB boards (this fiddles with the available hardware UARTs to make it possible to use a third Victron MPPT. If three MPPTs are defined int the pin mapping, you will not be able to use the SmartShunt and JK BMS battery interfaces).
 
 ***
 ## Do I need separate Victron MPPTs if I place my Solar Panels in different directions? (the infamous East/West Question)
@@ -57,7 +57,7 @@ If you have all three modules "present" on your PCB board, you need to disable o
 
 ***
 
-## Can OpenDTU-onBattery Dynamic Power Limiter control more than one Inverter?
+## Can OpenDTU-OnBattery Dynamic Power Limiter control more than one Inverter?
 
 Yes!<br>
 As of Release 2024.11.20 OpenDTU-OnBattery can dynamically adjust the power output of many inverters<br>
