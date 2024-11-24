@@ -8,6 +8,7 @@ OpenDTU-OnBattery is a fork of [OpenDTU](https://github.com/tbnobody/OpenDTU) by
 The main idea behind this project is to limit the amount of unused solar energy from small solar installations (in German "Balkonkraftwerke") that is otherwise injected into the electricity network without the user receiving any money. <br>
 Instead of giving it away, this **unused solar energy can now be stored into a battery for later use.**<br>
 OpenDTU-OnBattery can also be used without a battery installed: It can dynamically adjust the power output the inverter in order to avoid surplus solar energy being sent to the electricity network.<br>
+As of Release 2024.11.20 OpenDTU-OnBattery can dynamically adjust the power output of **many inverters** (previous Releases can dynamically adjust the power output of only one inverter).
 
 OpenDTU-OnBattery supports a multitude of battery/battery-charger combinations, always using the HOYMILES inverter series for electricity production.<br>
 It will use the information from VICTRON MPPT chargers or dynamically control the HUAWEI R4850 Series rectifiers in order to charge the battery (other  forks of this project support other rectifiers as well). <br> 
