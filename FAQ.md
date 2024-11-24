@@ -59,8 +59,12 @@ If you have all three modules "present" on your PCB board, you need to disable o
 
 ## Can OpenDTU-onBattery Dynamic Power Limiter control more than one Inverter?
 
-No and... Yes!<br>
-there are solutions:
+Yes!<br>
+As of Release 2024.11.20 OpenDTU-OnBattery can dynamically adjust the power output of many inverters<br>
+(Releases before 2024.11.20 can dynamically adjust the power output of only one inverter).
+
+
+For older releases before 2024.11.20 there are alternatives:
 
 **Note: Member @genmad has made available a Test-script to handle many inverters, using a Shelly PRO 3EM** _(actually, any Shelly with API Gen.2 is suitable to run the script)_: [shellyAPIGen2AndAboveScripts](https://github.com/genmad/shellyAPIGen2AndAboveScripts)
 
