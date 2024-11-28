@@ -165,12 +165,21 @@ OpenDTU-OnBattery uses the Power GPIO as follows:<br>
 Power is **LOW** when Huawei has to be active/ON<br>
 Power is **HIGH** when Huawei has to be inactive/OFF<br>
 
-_It will be further discussed below but, keep in mind: <br>_
+_It will be further discussed below but, keep in mind if you use a relais with High/Low trigger and NC (normally closed)/ NO (normally open): <br>_
 _You need to set your relais to HIGH TRIGGER and connect your HUAWEI cable to the relais at NC NORMALLY CLOSED_
 
 There are at least three possibilities to use "Power GPIO" with:
-* **One option** is to use a *mechanical Relais* 3.3V or 5V <br>
-_Although there is no confirmed proof yet, there is risk, if the mechanical relais draws too much power from the ESP32 while closing, this may cause problems to your ESP32._ <br>
+
+* The **easiest option** was mentionned by members Solarteur, Knopers1 and Andreas70: The use of an Optocoppler!<br> 
+As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple 1,70EUR Optocoppler (3V-5V). <br>
+  Input-side: "Input+" connect to +3,3V or +5V. The "Input-" connects to "Power GPIO". This way it works as LOW TRIGGER.<br>
+  Output-side: connect "Slot detect" to "OUT" and "Huawei -48V" to "GND", "VCC" stays unused. <br>
+
+![Anleitung Optokoppler setup Wiki](https://github.com/user-attachments/assets/8d0522af-6649-4671-b590-1d88d443d694)
+
+
+* **Second option** is to use a *mechanical Relais* 3.3V or 5V <br>
+_Although there is no confirmed proof yet, there is risk, if the mechanical relais draws too much power from the ESP32 while closing, the sudden draw of power may cause problems to your ESP32._ <br>
 
 ![Relais 3 3V   5V - High-Low Trigger](https://github.com/user-attachments/assets/f1e9adae-95e5-4c8f-9809-d7adde1ed5fc)
 
@@ -186,7 +195,7 @@ This behavior is controlled by a jumper at many relays - in the pictures above, 
 "High" means that the relay closes (i.e. makes a connection from COM to NC) when there is a voltage difference between signal and GND/Minus.
 
  
-* A **second option** is to use a Solid State Relais (S.S.R.) as the later has no mechanical parts thus draws less power. <br>
+* A **third option** is to use a Solid State Relais (S.S.R.) as the later has no mechanical parts thus draws less power. <br>
 ![Solid State Relais S S R  ist besser - Copy](https://github.com/user-attachments/assets/ada272e0-7dd7-462e-b304-46c3d19087a1)
 
 The Solid State Relais is definitively better than using a mechanical relais.<br>
@@ -201,12 +210,6 @@ Trigger Modul des niedrigen Niveaus:<br>
 0-1.5VDC Relais ist eingeschaltet ist (auf) <br>
 3-5VDC Relais ist aus (aus)<br>
 
-* A **third option** was mentionned by member Solarteur, Knopers1 and Andreas70: The use of an Optocoppler!<br> 
-As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple Optocoppler (3V-5V). <br>
-  Input-side: "Input+" connect to +3,3V or +5V. The "Input-" connects to "Power GPIO". This way it works as LOW TRIGGER.<br>
-  Output-side: connect "Slot detect" to "OUT" and "Huawei -48V" to "GND", "VCC" stays unused. <br>
-
-![Anleitung Optokoppler setup](https://github.com/user-attachments/assets/936925f7-55f8-42f3-b687-f83da28c27e4)
 
 
 <br>
