@@ -170,20 +170,20 @@ _You need to set your relais to HIGH TRIGGER and connect your HUAWEI cable to th
 
 There are at least three possibilities to use "Power GPIO" with:
 
-* The **easiest option** was mentionned by members Solarteur, Knopers1 and Andreas70: The use of an Optocoppler!<br> 
-As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple 1,70EUR Optocoppler (3V-5V). <br>
+* The **easiest option** was mentionned by members Solarteur, Knopers1 and Andreas70: The use of an Optocoupler!<br> 
+As there are no serious currents when connecting the minus 48V with SlotDetect1 and SlotDetect, you can use a simple 1,70EUR Optocoupler (3V-5V). <br>
   Input-side: "Input+" connect to +3,3V or +5V. The "Input-" connects to "Power GPIO". This way it works as LOW TRIGGER.<br>
   Output-side: connect "Slot detect" to "OUT" and "Huawei -48V" to "GND", "VCC" stays unused. <br>
 
 ![Anleitung Optokoppler setup Wiki](https://github.com/user-attachments/assets/8d0522af-6649-4671-b590-1d88d443d694)
 
 
-* **Second option** is to use a *mechanical Relais* 3.3V or 5V <br>
-_Although there is no confirmed proof yet, there is risk, if the mechanical relais draws too much power from the ESP32 while closing, the sudden draw of power may cause problems to your ESP32._ <br>
+* **Second option** is to use a *mechanical relay* 3.3V or 5V <br>
+_Although there is no confirmed proof yet, there is risk, if the mechanical relay draws too much power from the ESP32 while closing, the sudden draw of power may cause problems to your ESP32._ <br>
 
 ![Relais 3 3V   5V - High-Low Trigger](https://github.com/user-attachments/assets/f1e9adae-95e5-4c8f-9809-d7adde1ed5fc)
 
-### Relais NO (Normally Open) / NC (Normally Closed) / High/low level trigger
+### Relay NO (Normally Open) / NC (Normally Closed) / High/low level trigger
 [CaCu15](https://github.com/CaCu15) was kind enough to write some explanations: <br>
 It is important whether you connect the two SlotDetect lines to NC or NO. <br>
 This decides how the relay establishes a connection:<br>
@@ -200,8 +200,8 @@ This behavior is controlled by a jumper at many relays - in the pictures above, 
 
 The Solid State Relais is definitively better than using a mechanical relais.<br>
 
-_WARNING: The relais in the picture above has HIGH TRIGGER and no NC/NO capability and is for illustrative purposes only!<br>_
-_You need to a relais that is either: LOW TRIGGER! Alternatively, you can use a HIGH TRIGGER which you can set to NC (normally closed) so that, when it receives the HIGH TRIGGER from the Power GPIO, it will OPEN (stopping the HUAWEI)<br>_
+_WARNING: The relay in the picture above has HIGH TRIGGER and no NC/NO capability and is for illustrative purposes only!<br>_
+_You need to a relay that is either: LOW TRIGGER! Alternatively, you can use a HIGH TRIGGER which you can set to NC (normally closed) so that, when it receives the HIGH TRIGGER from the Power GPIO, it will OPEN (stopping the HUAWEI)<br>_
 
 Here is an example of a LOW TRIGGER module:<br>
 ![Solid State Relais S S R  LOW LEVEL Triggeer](https://github.com/user-attachments/assets/a323388f-e444-4295-8340-b344c463c9a3)
