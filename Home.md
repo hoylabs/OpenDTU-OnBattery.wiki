@@ -24,29 +24,31 @@ Hoymiles Inverters do **not work** with 12V batteries.
 
 Zero feed-in (in German: Nulleinspeisung)
 
-<img width="1024" alt="Schematic - Nulleinspeisung" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/f1cbfaf1-7407-4b48-93ca-6d116b14c662">
+<img width="1024" alt="Schematic - Nulleinspeisung" src="https://github.com/user-attachments/assets/4b58934d-20ee-48db-b909-c8275713ff75">
 
 With Battery and DC charging via (up to two/three) Victron MPPT<br>
 _Note: Due to the limitation of most ESP32 boards, you can only use two out of three Victron units, i.e. two Victron MPPTs or one Victron MPPT and a Victron SmartShunt. You can not use two Victron MPPTs and a Victron SmartShunt at the same time. Using a second MPPT will also conflict with the SDM powermeter._ <br>
 _On ESP32-S3-USB boards you can use up to three Victron MPPTs. If three MPPTs are defined in the pin mapping, you will not be able to use the SmartShunt and JK BMS battery interfaces._
 
-<img width="1024" alt="Schematic - how to charge a System with VICTRON+Battery" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/6292bfbe-3004-46c7-9eb9-d793833d7c7e">
+<img width="1024" alt="Schematic - how to charge a System with VICTRON+Battery" src="https://github.com/user-attachments/assets/58174929-2864-4a20-b590-cccedb61db13">
 
 
 With Battery and DC charging via (up to two) Victron MPPT and (optional) Victron SmartShunt _(see conditions mentioned above)_<br>
-<img width="1024" alt="Schematic - how to charge a System with VICTRON+SHUNT+Battery" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/423f48d1-b42f-4470-abb1-1ffbb7210d87)">
+<img width="1024" alt="Schematic - how to charge a System with VICTRON+SHUNT+Battery" src="https://github.com/user-attachments/assets/fa06987d-a257-413a-a31e-89ba8bdd31b0">
 
 With JK BMS, Battery and DC charging via (up to two) Victron MPPT<br>
-![Schematic - how to charge a System with VICTRON+JK_BMS+Battery](https://github.com/user-attachments/assets/a447809d-cf10-4682-8dd2-b8cd819fb735)
+<img width="1024" alt="Schematic - how to charge a System with VICTRON+JK_BMS+Battery" src="https://github.com/user-attachments/assets/4d1718a2-9d5a-4957-8b9d-675fb02ac085">
 
 
 With Pylontech/Pytes/SBS Unipower/Pylontech-Protocol Battery and DC charging via (up to two) Victron MPPT
 
-<img width="1024" alt="Schematic - how to charge a System with VICTRON+Pylon" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/8106c51d-24ee-4f97-81aa-1e09dff3d713)">
+<img width="1024" alt="Schematic - how to charge a System with VICTRON+Pylon" src="https://github.com/user-attachments/assets/d3359f1c-6042-4e78-9ece-0fdbd8c14f01">
+
 
 With Battery and AC charging via Huawei Rectifier <br>
 `using the Huawei AC charger in combination with the CMT2300A radio board for HMT- and HMS-inverters is supported as of Firmware Version 2024.09.11` <br>
-<img width="1024" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/4b9fbe5d-deb8-457a-86fd-79c22b15b3e5)">
+<img width="1024" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/user-attachments/assets/f6568e72-651d-4bed-908f-81bbb93ff119">
+
 
 
 
