@@ -47,7 +47,7 @@ https://drive.google.com/file/d/1GLrT0aK9K-aRN6jij3oEBK_kOthwY1h1/view?usp=drive
 
 And for the S3 Version here:
 
-https://drive.google.com/file/d/1AlcByuxJ6_drpST3FDdZi2S8wGOqDgqE/view?usp=drive_link
+https://drive.google.com/file/d/1AlcByuxJ6_drpST3FDdZi2S8wGOqDgqE/view?usp=drivesdk
 
 CANH from Pylontech is Pin4 from the RJ45
 
