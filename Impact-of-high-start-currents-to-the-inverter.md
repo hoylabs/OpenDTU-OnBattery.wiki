@@ -1,7 +1,9 @@
 (to be translated soon)
 
-a very interesting discussion 
+a very interesting discussion <br>
 https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/528#discussioncomment-9233280
+<br>
+https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1552
 
 Without "Soft-Start", significant currents pass through the inverter when you connect it. Member DDvO did the measurement: **bei meinem 24 V System in den ersten 1-2 Millisekunden bis zu 260 A (pro Eingang) sind**
 
