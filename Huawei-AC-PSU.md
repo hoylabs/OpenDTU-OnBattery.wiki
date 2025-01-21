@@ -34,6 +34,13 @@ This power supply can output over 50A at most voltages, which will most definite
 
 This being said, the Huawei unit itself was meant to work in network environments 24/7 for many many years, so it features high quality internal components, many internal monitoring circuits and several official certifications. In my opinion, this makes it a way better and safer option than most, if not any of the generic china-made power supplies available.
 
+### Cooling fan
+
+The fan in the Huawei R4850G2 power supply is not particularly quiet due to its size (40x40x28mm), but in the event of bearing damage it is unbearably loud. In my R4850G2 an AVC Model DBTB0428B2S fan is installed . A suitable replacement fan with the right connection cable can easily be found on the Internet.
+
+
+![AVC_DBTB0428B2S](https://github.com/user-attachments/assets/bb750075-8d1d-4831-b23a-e93dd884776e)
+
 ### Operation modes
 
 openDTU-onBattery supports three operation modes for the Huawei PSU:
