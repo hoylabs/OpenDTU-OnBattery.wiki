@@ -36,7 +36,7 @@ This being said, the Huawei unit itself was meant to work in network environment
 
 ### Cooling fan
 
-The fan in the Huawei R4850G2 power supply is not particularly quiet due to its size (40x40x28mm), but in the event of bearing damage it is unbearably loud. In my R4850G2 an AVC Model DBTB0428B2S fan is installed . A suitable replacement fan with the right connection cable can easily be found on the Internet.
+The fan in the Huawei R4850G2 power supply is not particularly quiet due to its size (40x40x28mm), but in the event of bearing damage it is unbearably loud. In my R4850G2 an AVC Model DBTB0428B2S fan is installed. A suitable replacement fan with the right connection cable can easily be found on the Internet.
 
 
 ![AVC_DBTB0428B2S](https://github.com/user-attachments/assets/bb750075-8d1d-4831-b23a-e93dd884776e)
