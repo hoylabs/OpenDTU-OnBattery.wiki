@@ -23,6 +23,7 @@ Hoymiles Inverters do **not work** with 12V batteries.
 
 ## Examples 
 (illustrative, in reality all inverter Inputs must be connected to the battery)
+Please also see: https://github.com/hoylabs/OpenDTU-OnBattery/wiki/Builds-%26-Examples
 
 Zero feed-in (in German: Nulleinspeisung)
 
