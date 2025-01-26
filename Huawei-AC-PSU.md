@@ -53,6 +53,12 @@ openDTU-onBattery supports three operation modes for the Huawei PSU:
 
 ## CANbus communication with OpenDTU
 
+**As of Firmware 2025.01.10 you have the capability to control the HUAWEI with a VP230 board (e.g. the SN65HVD230 CAN-Board).** <br>
+The practical advantage of this feature is that you can use the OpenDTU Fusion board with CAN/Iso shield without requiring additional HW.<br>
+Due to programming limitations of the ESP32 however, you will not be able to use the CAN for other functions like CAN control of the Pylontech and compatible batteries.<br>
+If you want to control your HUAWEI **AND** want to have CAN connection to Pylontech & compatible batteries, you must allocate the VP230 board (e.g. the SN65HVD230 CAN-Board) for the batteries communication and use a MCP2515/TJA1050 CAN shield for the Huwai (description below).
+
+
 For OpenDTU communication, a MCP2515/TJA1050 CAN shield is needed. This CAN bus operates at 125kbit/s.
 
 Please note: Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- and HMS-inverters) is supported as of Firmware Version 2024.09.11
