@@ -1,3 +1,13 @@
+## Many OpenDTU-OnBattery in Homeassistant
+
+...may experience reporting dififculties. Stand today (end 2024), the MQTT reporting module does not differentiate the batteries between different DTUs.<br>
+Instead, you will find the same Topic "dtu_battery_0001" for every Battery. 
+
+The only solution currently available is:
+
+> Ja, das ist Mist. Das sollte natürlich nicht "dtu_battery_0001" sein für alle Batterien.<br>
+Das kannst du vorerst nur durch eine eigene Firmware lösen, wo du diesen Namen anpasst oder die hart kodierte "Seriennummer" in **MqttHandleBatteryHass.h**
+
 
 ## Pylontech in Home Assistant Energy Dashboard
 
