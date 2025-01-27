@@ -1,6 +1,7 @@
-## Many OpenDTU-OnBattery in Homeassistant
+## More than one OpenDTU-OnBattery reporting to Homeassistant
 
-...may experience reporting dififculties. Stand today (end 2024), the MQTT reporting module does not differentiate the batteries between different DTUs.<br>
+If you have more than one OpenDTU-OnBattery delivering data to your Homeassistant, you may experience difficulties trying to identify your batteries.<br>
+Stand today (end 2024), the MQTT reporting module does not differentiate the batteries between different DTUs.<br>
 Instead, you will find the same Topic "dtu_battery_0001" for every Battery. 
 
 The only solution currently available is:
