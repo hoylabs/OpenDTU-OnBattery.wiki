@@ -14,7 +14,7 @@
 
  
 
-_Gerne könnt ihr mich bei Fragen kontaktieren: https://github.com/[Josef1966](https://github.com/Josef1966)_
+_Gerne könnt ihr mich bei Fragen kontaktieren: <https://github.com/Josef1966>_
 
 ## System-Verkabelung / Verknüpfung
 ![image](https://github.com/user-attachments/assets/2e2f0697-c3ea-440a-8f65-50ddfc08ab15) 
