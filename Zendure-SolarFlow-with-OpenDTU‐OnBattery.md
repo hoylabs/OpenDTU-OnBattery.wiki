@@ -107,14 +107,24 @@ Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl ü
 
 ## Live-Bilder (Hub 2000) 
 
+**Ladevorgang Akku, keine Energieabgabe an den Wechselrichter** 
+
 ![image](https://github.com/user-attachments/assets/37318ccb-cc57-4a48-992e-0e40578ae710) 
 ![image](https://github.com/user-attachments/assets/fb20f3ca-1117-4d3c-9e3a-fa6b38677282) 
+
+**Entladevorgang Akku, Energieabgabe an den Wechselrichter** 
+
 ![image](https://github.com/user-attachments/assets/49f21447-fe18-4a83-973e-dcb181aefc9e) 
 ![image](https://github.com/user-attachments/assets/0a3b9bab-9ed3-4d35-be30-398f5b095c19) 
 
 ## Live-Bilder (OpenDTU-onbattery) 
 
+**maximale Leistungsabgabe am WR-Ausgang** 
+
 ![image](https://github.com/user-attachments/assets/0da6c57c-b5a5-4543-ab72-75e86d05a4d8) 
+
+**"Nulleinspeisung"** 
+
 ![image](https://github.com/user-attachments/assets/0069f275-d38e-455d-9b29-c03d13104a30) 
 
 
