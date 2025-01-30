@@ -31,15 +31,15 @@ Eine Aufteilung auf alle 4 WR-Eingänge habe ich (bisher) noch nicht mit DPL ans
 
 ![image](https://github.com/user-attachments/assets/b25c60a8-8d46-44e2-9342-99b24ff150d0) 
 
-Die Sendeleistung ist bei mir auf max gestellt, weil die DTU doch etwas weit vom Wechselrichter aufgestellt ist und es nur so eine stabile Verbindung gibt. 
+Die Sendeleistung ist bei mir auf max gestellt, weil die DTU doch etwas weiter vom Wechselrichter aufgestellt ist und es nur so eine stabile Verbindung gibt. 
 
 ## Einstellungen openDTU-onbattery 
 
 **Wechselrichter HMS-1600-4T anlegen:**
 
-Im Menü „Wechselrichter Einstellungen“ Wechselrichter anlegen. Dazu den Wechselrichter mit der Seriennummer eintragen und schauen, ob er sich damit verbindet. Ansonsten im Menü unter "DTU-Einstellungen" ggf. die "CMT2300A Sendeleistung" erhöhen.
-Wichtig: Es darf parallel keine Hoymiles-DTU WLite-S o.ä. laufen
-Hinweis: Es kann bis zu 15 Minuten dauern, bis die OpenDTU den Wechselrichter gefunden hat.
+Im Menü „Wechselrichter Einstellungen“ Wechselrichter anlegen. Dazu den Wechselrichter mit der Seriennummer eintragen und schauen, ob er sich damit verbindet. Ansonsten im Menü unter "DTU-Einstellungen" ggf. die "CMT2300A Sendeleistung" erhöhen. 
+Wichtig: Es darf parallel keine Hoymiles-DTU WLite-S o.ä. laufen 
+Hinweis: Es kann bis zu 15 Minuten dauern, bis die OpenDTU den Wechselrichter gefunden hat. 
 
 Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl über „Stift“): 
 
