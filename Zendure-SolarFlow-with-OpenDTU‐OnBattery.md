@@ -38,7 +38,9 @@ Die Sendeleistung ist bei mir auf max gestellt, weil die DTU doch etwas weiter v
 **Wechselrichter HMS-1600-4T anlegen:**
 
 Im Menü „Wechselrichter Einstellungen“ Wechselrichter anlegen. Dazu den Wechselrichter mit der Seriennummer eintragen und schauen, ob er sich damit verbindet. Ansonsten im Menü unter "DTU-Einstellungen" ggf. die "CMT2300A Sendeleistung" erhöhen. 
+
 Wichtig: Es darf parallel keine Hoymiles-DTU WLite-S o.ä. laufen 
+
 Hinweis: Es kann bis zu 15 Minuten dauern, bis die OpenDTU den Wechselrichter gefunden hat. 
 
 Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl über „Stift“): 
