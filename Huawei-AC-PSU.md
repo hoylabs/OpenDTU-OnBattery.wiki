@@ -259,7 +259,8 @@ i.e. your configuration script will look like this:
         "power":-1<br>
     }<br>
 
-
+Keep in mind, you need to power the extra board with both 3V and 5V. <br>
+A 3V PIN is available on the FusionDTU; For 5V you could solder a wire to the underside where the jumper takes the 5V for the board either from the USB socket or from the terminal.
 
 
 ## Other observations:
