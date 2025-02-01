@@ -242,22 +242,22 @@ Users keep asking about available PINs for the FusionDTU with CAN/ISO Shield att
 
 One solutions is to use the available 
 
-miso=TDI=41
-mosi=TDO=40
-clk=TCK=39,
-cs=TMS=42
-irq=URX=44
+miso=TDI=41<br>
+mosi=TDO=40<br>
+clk=TCK=39<br>
+cs=TMS=42<br>
+irq=URX=44<br>
 
 i.e. your configuration script will look like this:
 
- "huawei": {
-        "miso": 41
-        "mosi": 40,
-        "clk": 39,
-        "cs": 42,
-        "irq":44
-        "power":-1
-    }
+ "huawei": {<br>
+        "miso": 41<br>
+        "mosi": 40,<br>
+        "clk": 39,<br>
+        "cs": 42,<br>
+        "irq":44,<br>
+        "power":-1<br>
+    }<br>
 
 
 
