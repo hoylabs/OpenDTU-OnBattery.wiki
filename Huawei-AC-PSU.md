@@ -236,6 +236,29 @@ Since the second quarter of 2024 we strongly recommend to new users to procure t
 
 ![Wiring_ESP32_Symbol - Victr1Victr2PylontechHuaweiRelaisCMT2300updRJ45](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/24e0969d-dfd7-4b21-bffd-b262d49ebc9d)
 
+## Fusion DTU Pinout
+
+Users keep asking about available PINs for the FusionDTU with CAN/ISO Shield attached.
+
+One solutions is to use the available 
+
+miso=TDI=41
+mosi=TDO=40
+clk=TCK=39,
+cs=TMS=42
+irq=URX=44
+
+i.e. your configuration script will look like this:
+
+ "huawei": {
+        "miso": 41
+        "mosi": 40,
+        "clk": 39,
+        "cs": 42,
+        "irq":44
+        "power":-1
+    }
+
 
 
 
