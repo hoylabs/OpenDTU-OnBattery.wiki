@@ -264,7 +264,8 @@ i.e. your configuration script will look like this:
         "power":-1<br>
     }<br>
 
-As of Firmware xxxx.xx.xx you do not need to define a PIN for "power" (if you do not use a relais). For older versions, you must (use any of the remaining available RTX, SDA or SCL).
+As of Firmware 2025.01.10 you do not need to define a PIN for "power" (if you do not plan to use a relais).<br> 
+For older versions, you must define a "power" PIN, even if you do not use it (you can use any of the remaining available RTX, SDA or SCL).
 
 Keep in mind, you need to power the extra board with both 3V and 5V. <br>
 A 3V PIN is available on the FusionDTU; For 5V you could solder a wire to the underside where the jumper takes the 5V for the board either from the USB socket or from the terminal.
