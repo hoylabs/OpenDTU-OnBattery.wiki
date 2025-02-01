@@ -245,7 +245,7 @@ Users keep asking about available PINs for the FusionDTU with CAN/ISO Shield att
 with CANBus/VE.Direct add-on board for Battery CANbus and Victron MPPT/SHUNT communication:
 <img width="640" alt="OpenDTU-Fusion CAN" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e8737f3e-e311-491b-a7ff-0751e0800729">
 
-One solution is to use the available 
+As an **example**, one solution is to use the available 
 
 miso=TDI=41<br>
 mosi=TDO=40<br>
