@@ -256,12 +256,12 @@ irq=URX=44<br>
 i.e. your configuration script will look like this:
 
  "huawei": {<br>
-        "miso": 41<br>
-        "mosi": 40,<br>
         "clk": 39,<br>
         "cs": 42,<br>
-        "irq":44,<br>
-        "power":-1<br>
+        "irq": 44,<br>
+        "miso": 41,<br>
+        "mosi": 40,<br>
+        "power": -1<br>
     }<br>
 
 As of Firmware 2025.01.10 you do not need to define a PIN for "power" (if you do not plan to use a relais).<br> 
