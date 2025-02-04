@@ -245,24 +245,10 @@ Users keep asking about available PINs for the FusionDTU with CAN/ISO Shield att
 with CANBus/VE.Direct add-on board for Battery CANbus and Victron MPPT/SHUNT communication:
 <img width="640" alt="OpenDTU-Fusion CAN" src="https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/e8737f3e-e311-491b-a7ff-0751e0800729">
 
-As an **example**, one solution is to use the available 
+As an **example:**
 
-miso=TDI=41<br>
-mosi=TDO=40<br>
-clk=TCK=39<br>
-cs=TMS=42<br>
-irq=URX=44<br>
+<img width="640" alt="Schlimchen_FusionDTU_1" src="https://github.com/user-attachments/assets/0266d31c-8fa2-4dc2-9cb3-3682e8ea4bad">
 
-i.e. your configuration script will look like this:
-
- "huawei": {<br>
-        "clk": 39,<br>
-        "cs": 42,<br>
-        "irq": 44,<br>
-        "miso": 41,<br>
-        "mosi": 40,<br>
-        "power": -1<br>
-    }<br>
 
 As of Firmware 2025.01.10 you do not need to define a PIN for "power" (if you do not plan to use a relais).<br> 
 For older versions, you must define a "power" PIN, even if you do not use it (you can use any of the remaining available RTX, SDA or SCL).
