@@ -8,6 +8,10 @@ The battery's profile enables deduction of the battery SoC from its voltage. Exa
 
 ![PowerQueen Capacity-Voltage](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/31a9e8a1-a6f1-4017-a1b0-e4f1d4088301)
 
+And 15 Cells 48V (Pylontech) or 16 Cells (51V) Batteries:
+![image](https://github.com/user-attachments/assets/6548034d-916c-4c75-ade7-a869e01fd13c)
+
+
 ## Loading the Battery
 
 The correlation between battery voltage and SoC is only valid while the battery is idle, i.e., while it does not deliver energy.
