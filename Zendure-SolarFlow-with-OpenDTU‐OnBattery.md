@@ -1,1 +1,0 @@
-https://github.com/hoylabs/OpenDTU-OnBattery/wiki/Zendure-SolarFlow-with-Hoymiles-Inverter
