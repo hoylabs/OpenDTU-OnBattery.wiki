@@ -31,7 +31,7 @@
 * [[Jikong JK BMS|Jikong JK BMS]]
 * [[HOYMILES|HOYMILES]]
 * [[Einschaltstrombegrenzung für Balkonkraftwerke - Inrush current limiter|Einschaltstrombegrenzung-für-Balkonkraftwerke-‐-Inrush-current-limiter]]
-* [[Zendure SolarFlow with OpenDTU‐OnBattery|Zendure-SolarFlow-with-OpenDTU‐OnBattery]]
+* [[Zendure SolarFlow with OpenDTU‐OnBattery|Zendure-SolarFlow-with-Hoymiles-Inverter]]
 
 ## Software
 
