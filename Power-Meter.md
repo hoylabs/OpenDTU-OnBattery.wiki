@@ -178,3 +178,11 @@ The serial SML power meter requires the `rx` pin to be set, as serial data is re
 The SDM power meter requires the `rx` and `tx` pins are set, as the SDM device is actively queried for data. The `dere` pin pin is optional and if set, this pin controls the driver enable and receiver enable pins of the RS485 transceiver (the SDM library handles this pin).
 
 Note that using a second Victron MPPT will also conflict with the SDM power meter, and that conflict is not detected (yet).
+
+### SMA HomeManager 2.0
+
+OpenDTU-OnBattery kann den SMA Home Manager als PowerMeter unterstützen.<br>
+Vielleicht muss man ihm noch sagen, dass er seine Daten ins Netzwerk posaunen soll, aber das sollte es dann gewesen sein.<br> 
+Diese UDP Pakete kommen dann auch an OpenDTU-OnBattery an und werden verarbeitet, wenn SMA Home Manager als PowerMeter eingestellt ist.<br>
+OpenDTU-OnBattery und der SMA Home Manager müssen dann im gleichen Netzwerk sein, wenn ich diese Multicast-Nachrichten richtig einschätze.<br>
+
