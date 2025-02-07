@@ -186,3 +186,4 @@ Vielleicht muss man ihm noch sagen, dass er seine Daten ins Netzwerk posaunen so
 Diese UDP Pakete kommen dann auch an OpenDTU-OnBattery an und werden verarbeitet, wenn SMA Home Manager als PowerMeter eingestellt ist.<br>
 OpenDTU-OnBattery und der SMA Home Manager müssen dann im gleichen Netzwerk sein, wenn ich diese Multicast-Nachrichten richtig einschätze.<br>
 
+https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1616
