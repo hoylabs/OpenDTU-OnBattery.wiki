@@ -1,6 +1,6 @@
 # Konfiguration Solar-System „Zendure-OpenDTU-oB“ 
 
-## System-Zusammensetzung (Status: 01/2025)
+## System-Zusammensetzung (Status: 02/2025)
 
 • Speichersystem Zendure SolarFlow mit Hub 2000 und Akku AB2000 
 
@@ -10,18 +10,18 @@
 
 • Energiezähler Shelly Pro 3EM 
 
-• OpenDTU-onBattery mit DPL („Nulleinspeisung“), Firmware: 2025.01.23  
+• OpenDTU-onBattery mit DPL („Nulleinspeisung“), Firmware: Test-Version 2025.02.07 (#2098)  
 
 • System-Eigner: <https://github.com/Josef1966>
 
 ## System-Verkabelung / Verknüpfung
-![image](https://github.com/user-attachments/assets/2e2f0697-c3ea-440a-8f65-50ddfc08ab15) 
+![image](https://github.com/user-attachments/assets/24fe0c89-c132-4339-98a0-9122e3f5f557) 
+
 
 • Je 2 Solarmodule sind über 2 Y-Verteiler mit den beiden Eingängen am Hub 2000 verbunden. 
 
-• Der Ausgang am Hub 2000 wird über 4-fach-Y-Verteiler auf 3 Eingänge (1, 3 und 4) am HMS-1600 aufgeteilt, d.h. ein Strang am Y-Verteiler bleibt unbelegt bzw. wird nicht mit Eingang 2 verbunden. 
-Es funktioniert auch mit nur 2 Eingängen am WR (z.B. 1+3 oder 2+4), dann können aber auch nur max. 800W am WR-Ausgang erzeugt werden. 
-Eine Aufteilung auf alle 4 WR-Eingänge habe ich (bisher) noch nicht mit DPL ans Laufen gebracht. 
+• Der Ausgang am Hub 2000 wird über 4-fach-Y-Verteiler auf alle 4 Eingänge am HMS-1600 aufgeteilt.
+Es funktioniert auch mit nur 2 Eingängen am WR (z.B. 1+3 oder 2+4), dann können aber auch nur max. 800W am WR-Ausgang erzeugt werden. 3 Eingänge (z.B. 1, 3 und 4) können auch verwendet werden (max. 1200W am WR-Ausgang, genauso wie bei 4 Eingängen). 
 
 • Einrichtung des Shelly Pro 3EM erfolgt gemäß folgender Anleitung: https://support.efriends.at/hc/de/articles/19283009599005-Shelly-PRO-3EM 
 
@@ -29,9 +29,15 @@ Eine Aufteilung auf alle 4 WR-Eingänge habe ich (bisher) noch nicht mit DPL ans
 
 ## Einstellungen DTU 
 
-![image](https://github.com/user-attachments/assets/b25c60a8-8d46-44e2-9342-99b24ff150d0) 
+![image](https://github.com/user-attachments/assets/3c44f2c1-d36f-4244-92c9-1290c0f118c8) 
 
-Die Sendeleistung ist bei mir auf max gestellt, weil die DTU doch etwas weiter vom Wechselrichter aufgestellt ist und es nur so eine stabile Verbindung gibt. 
+Beim Abfrageintervall können auch kleinere (z.B. 3 Sekunden) oder größere Werte (z.B. 10 Sekunden) eingestellt werden. 
+
+Die Sendeleistung ist bei mir auf max gestellt, weil die DTU doch etwas weit vom Wechselrichter positioniert ist und es nur so eine stabile Verbindung gibt. 
+
+Bei der Frequenz kann auch 865 MHz ausprobiert werden. 
+
+Die Signalstärke sollte mindestens -80 dBm sein, diese ist in der Live-Ansicht bei „Funkstatistik“ unter „RSSI des zuletzt empfangenen Paketes“ ablesbar. Infos zu Signalstärke gibt es auch unter: [OpenDTU Signalstärke zum Wechselrichter auslesen](https://selbstbau-pv.de/blogs/opendtu/opendtu-signalstaerke-zum-wechselrichter-auslesen) 
 
 ## Einstellungen openDTU-onbattery 
 
@@ -45,8 +51,7 @@ Hinweis: Es kann bis zu 15 Minuten dauern, bis die OpenDTU den Wechselrichter ge
 
 Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl über „Stift“): 
 
-![image](https://github.com/user-attachments/assets/1e708538-3495-484e-883c-9db2645f96af) 
-![image](https://github.com/user-attachments/assets/c4eacef5-d78d-4e07-a459-9a298c5599a6) 
+![image](https://github.com/user-attachments/assets/1e708538-3495-484e-883c-9db2645f96af) ![image](https://github.com/user-attachments/assets/c4eacef5-d78d-4e07-a459-9a298c5599a6) 
 
 **Stromzähler einrichten (Shelly Pro 3EM):** 
 
@@ -82,16 +87,15 @@ Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl ü
 
 • Stromzählermessung beinhaltet Wechselrichterleistung: aktiviert 
 
-• Wechselrichter wird von Solarmodulen gespeist: deaktiviert 
+• Stromquelle: Smart Buffer Batterie (Marstek B2500, Anker Solix, Zendure, etc.) 
 
-• Minimales Leistungslimit: 60W 
+• Minimales Leistungslimit: 52W 
 
 • Maximales Leistungslimit: 1600W 
 
 
-![image](https://github.com/user-attachments/assets/231abe99-2513-4630-9fee-ec7f50f730fc) 
-![image](https://github.com/user-attachments/assets/dcf25161-5594-4b48-97bc-342e45ce84aa) 
-![image](https://github.com/user-attachments/assets/42ef44be-7ba0-4bdb-9b55-4f1e0f984b9c)
+![image](https://github.com/user-attachments/assets/9171ede4-d240-40c4-aaa3-278a99996481) 
+
 
 
 ## Einstellungen SolarFlow (Zendure-App) 
@@ -123,11 +127,12 @@ Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl ü
 
 **maximale Leistungsabgabe am WR-Ausgang** 
 
-![image](https://github.com/user-attachments/assets/0da6c57c-b5a5-4543-ab72-75e86d05a4d8) 
+![image](https://github.com/user-attachments/assets/c110235e-de79-4d4f-bc9f-f5959d510dfa) 
+
 
 **"Nulleinspeisung"** 
 
-![image](https://github.com/user-attachments/assets/0069f275-d38e-455d-9b29-c03d13104a30) 
+![image](https://github.com/user-attachments/assets/544c2213-08c8-4660-b5fc-d380c3219bbd) 
 
 
 
