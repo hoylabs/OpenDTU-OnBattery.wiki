@@ -61,3 +61,7 @@ Please be aware, however, that you have to take care not to use the input-only p
 U0 TX/RX and U2 TX/RX may require some attention, too: <br>
 Only on ESP32-S3 with USB CDC enabled (`generic-esp32s3_usb`): U0 TX (UART0 transmit) might be used as output PIN for example but, while booting, there is output on the pin by the bootloader. 
 Subsequently, a peripheral connected to that PIN may receive unwanted or erroneous data during boot.
+
+### 1,8V Pins
+If you use ESP32-S3 with a V at the end, they have 1,8V SPI <br>
+This means that the GPIO47 and GPIO48 work on 1.8 V level. Avoid using these GPIO in your configuration as most additional HW requires at least 3,3V - 5V in order to operate!
