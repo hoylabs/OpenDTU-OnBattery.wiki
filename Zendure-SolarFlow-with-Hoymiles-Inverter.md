@@ -12,7 +12,7 @@
 
 • OpenDTU-onBattery mit DPL („Nulleinspeisung“), Firmware: Test-Version 2025.02.07 ([#2098](https://github.com/hoylabs/OpenDTU-OnBattery/actions/runs/13203601241))  
 
-• System-Eigner: <https://github.com/Josef1966>
+• System-Eigner: [Josef1966](<https://github.com/Josef1966>)
 
 ## System-Verkabelung / Verknüpfung
 ![image](https://github.com/user-attachments/assets/24fe0c89-c132-4339-98a0-9122e3f5f557) 
@@ -22,10 +22,11 @@
 
 • Der Ausgang am Hub 2000 wird über 4-fach-Y-Verteiler auf alle 4 Eingänge am HMS-1600 aufgeteilt.
 Es funktioniert auch mit nur 2 Eingängen am WR (z.B. 1+3 oder 2+4), dann können aber auch nur max. 800W am WR-Ausgang erzeugt werden. 3 Eingänge (z.B. 1, 3 und 4) können auch verwendet werden (max. 1200W am WR-Ausgang, genauso wie bei 4 Eingängen). 
+Bei der Verkabelung zwischen Hub und Wechselrichter ist darauf zu achten, dass gleich lange DC-Kabel mit identischem Querschnitt verwendet werden, siehe auch: [Hinweis zu DC-Kabellängen](<https://github.com/hoylabs/OpenDTU-OnBattery/wiki/Kabell%C3%A4nge%28n%29-zwischen-Batterie-und-Wechselrichter>) 
 
-• Einrichtung des Shelly Pro 3EM erfolgt gemäß folgender Anleitung: https://support.efriends.at/hc/de/articles/19283009599005-Shelly-PRO-3EM 
+• Einrichtung des Shelly Pro 3EM erfolgt gemäß folgender Anleitung: [Einrichtung Shelly-PRO-3EM](https://support.efriends.at/hc/de/articles/19283009599005-Shelly-PRO-3EM) 
 
-• Grundeinrichtung OpenDTU-onbattery erfolgt gemäß folgender Anleitung: https://opendtu-onbattery.net/ und https://github.com/hoylabs/OpenDTU-OnBattery 
+• Grundeinrichtung OpenDTU-onbattery erfolgt gemäß folgender Anleitung: [Einrichtung openDTU-onBattery (1)](https://opendtu-onbattery.net/) und [Einrichtung openDTU-onBattery (2)](https://github.com/hoylabs/OpenDTU-OnBattery) 
 
 ## Einstellungen DTU 
 
@@ -73,7 +74,7 @@ Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl ü
 ![image](https://github.com/user-attachments/assets/70644fdb-01af-4f17-8836-ab5b615ba0c9) 
 ![image](https://github.com/user-attachments/assets/2c5f7a68-d865-4d24-9fbd-893a7494b7ea) 
 
-(Weitere Infos: https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Power-Meter) 
+(Weitere Infos: [Einrichtung Power-Meter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Power-Meter) 
 
 **Dynamic Power Limiter (DPL) einrichten:** 
 
