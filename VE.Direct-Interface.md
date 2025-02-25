@@ -20,12 +20,7 @@ and these the Victron PINs<br>
 
 The TRANSMIT (TX) from Victron MPTT has to go to RECEIVE (RX) of the Fusion V2 CAN / Iso Shield.
 
-Inside the original Victron cable however, the TX/RX are already switched (crossover cable)<br>
-You cable colors may look different in the below example but you can still see the difference between a self-made cable and an original:<br>
-![t](https://github.com/user-attachments/assets/1cb62240-596a-4aeb-89c1-8151130cb38f)
-
-This means, if you are using an original Victron VE.Direct cable, the TX from Victron MPTT has to go to the TX of the auf die Fusion V2 CAN / Iso Shield <br>
-and the RX from Victron MPTT has to go to the RX of the auf die Fusion V2 CAN / Iso Shield
+Inside the original Victron cable however, the TX/RX are already switched (crossover cable). This means, if you are using an original Victron VE.Direct cable, the TX from Victron MPTT has to go to the TX of the auf die Fusion V2 CAN / Iso Shield and the RX from Victron MPTT has to go to the RX of the auf die Fusion V2 CAN / Iso Shield.
 
 
 ***
