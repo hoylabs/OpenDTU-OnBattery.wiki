@@ -1,4 +1,4 @@
-Power Meter supports 6 different providers:
+Power Meter supports 7 different providers:
 
 * MQTT
 * SDM 1 phase (SDM120/220/230)
@@ -7,6 +7,7 @@ Power Meter supports 6 different providers:
 * SML/OBIS over serial connection
 * SMA HomeManager 2.0
 * HTTP(S)+SML, e.g., Tibber Pulse (via Tibber Bridge)
+* Victron Modbus UDP
 
 `Note: Some user experience connection failure while trying to access a device on the same WiFi network.` <br> 
 `If you experience this, please ensure that your WiFi router is configured to "allow WLAN devices in the network to communicate with each other". This is a typical problem (no communication between WiFi devices) if you run your OpenDTU-OnBattery on the Guest-WLAN of your Router.`
