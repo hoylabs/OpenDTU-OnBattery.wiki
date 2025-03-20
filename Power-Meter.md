@@ -7,7 +7,7 @@ Power Meter supports 7 different providers:
 * SML/OBIS over serial connection
 * SMA HomeManager 2.0
 * HTTP(S)+SML, e.g., Tibber Pulse (via Tibber Bridge)
-* Victron Modbus UDP
+* Victron Modbus UDP (e.g. VM-3P75CT)
 
 `Note: Some user experience connection failure while trying to access a device on the same WiFi network.` <br> 
 `If you experience this, please ensure that your WiFi router is configured to "allow WLAN devices in the network to communicate with each other". This is a typical problem (no communication between WiFi devices) if you run your OpenDTU-OnBattery on the Guest-WLAN of your Router.`
@@ -188,3 +188,7 @@ Diese UDP Pakete kommen dann auch an OpenDTU-OnBattery an und werden verarbeitet
 OpenDTU-OnBattery und der SMA Home Manager müssen dann im gleichen Netzwerk sein, wenn ich diese Multicast-Nachrichten richtig einschätze.<br>
 
 https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1616
+
+### Victron Modbus UDP
+
+Enter the IP address of your Modbus power meter.
