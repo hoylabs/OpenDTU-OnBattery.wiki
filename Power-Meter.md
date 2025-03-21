@@ -199,6 +199,15 @@ Enter the IP address of your Modbus power meter.
 Die IP finden Sie in der Victron Connect-App oder in Ihrem Router.
 Victron empfiehlt die Einstellung unter IP-Konfiguration auf Automatisch (DHCP) zu belassen, da eine manuelle Konfiguration  nur in sehr seltenen Fällen erforderlich ist.  
 
+Die Kommunikation erfolgt per Modbus UDP Port 502. 
+
+Modbus
+* Industriestandard zur Gerätekommunikation
+* Master-Slave Protokoll
+* Liest/schreibt Daten aus Registern
+* Register sind wie Speicheradressen
+* Beispiel: Register 2603 = Gesamtleistung beim Victron
+
 UDP ist ein verbindungsloses Transportprotokoll in Computernetzwerken und einer der Kernbestandteile der Internet-Protokoll-Familie.
 
 Im Fall des Victron Smartmeters wird UDP für die Modbus-Kommunikation verwendet, weil:
