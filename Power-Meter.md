@@ -201,7 +201,7 @@ Enter the IP address of your Modbus power meter.
 UDP ist ein verbindungsloses Transportprotokoll in Computernetzwerken und einer der Kernbestandteile der Internet-Protokoll-Familie.
 
 Im Fall des Victron Smartmeters wird UDP für die Modbus-Kommunikation verwendet, weil:
-*Schnelle Übertragung von Messwerten wichtig ist
-*Gelegentlicher Datenverlust verkraftbar ist
-*Neue Messwerte regelmäßig gesendet werden
-*Geringe Latenz wichtiger ist als garantierte Zustellung
+* Schnelle Übertragung von Messwerten wichtig ist
+* Gelegentlicher Datenverlust verkraftbar ist
+* Neue Messwerte regelmäßig gesendet werden
+* Geringe Latenz wichtiger ist als garantierte Zustellung
