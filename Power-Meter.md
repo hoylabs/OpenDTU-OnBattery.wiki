@@ -191,8 +191,12 @@ https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1616
 
 ### Victron Modbus UDP
 
-<img width="984" alt="Bildschirmfoto 2025-03-21 um 01 00 09" src="https://github.com/user-attachments/assets/4570a115-43bb-47c0-8760-611b01c32eab" />
+
 Enter the IP address of your Modbus power meter.
+
+<img width="781" alt="Victron VM-3P65C Settings" src="https://github.com/user-attachments/assets/79698268-2444-4739-b54d-c0aedd32eb22" />
+
+
 
 UDP ist ein verbindungsloses Transportprotokoll in Computernetzwerken und einer der Kernbestandteile der Internet-Protokoll-Familie.
 
