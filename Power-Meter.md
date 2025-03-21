@@ -191,4 +191,13 @@ https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1616
 
 ### Victron Modbus UDP
 
+<img width="984" alt="Bildschirmfoto 2025-03-21 um 01 00 09" src="https://github.com/user-attachments/assets/4570a115-43bb-47c0-8760-611b01c32eab" />
 Enter the IP address of your Modbus power meter.
+
+UDP ist ein verbindungsloses Transportprotokoll in Computernetzwerken und einer der Kernbestandteile der Internet-Protokoll-Familie.
+
+Im Fall des Victron Smartmeters wird UDP für die Modbus-Kommunikation verwendet, weil:
+*Schnelle Übertragung von Messwerten wichtig ist
+*Gelegentlicher Datenverlust verkraftbar ist
+*Neue Messwerte regelmäßig gesendet werden
+*Geringe Latenz wichtiger ist als garantierte Zustellung
