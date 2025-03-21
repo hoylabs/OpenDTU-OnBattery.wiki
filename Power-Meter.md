@@ -196,8 +196,8 @@ Enter the IP address of your Modbus power meter.
 
 <img width="781" alt="Victron VM-3P65C Settings" src="https://github.com/user-attachments/assets/79698268-2444-4739-b54d-c0aedd32eb22" />
 
-Die IP finden Sie in der Victron Connect-App oder in Ihrem Router.
-Victron empfiehlt die Einstellung unter IP-Konfiguration auf Automatisch (DHCP) zu belassen, da eine manuelle Konfiguration  nur in sehr seltenen Fällen erforderlich ist.  
+Die IP-Adresse finden Sie in der Victron Connect-App oder in Ihrem Router.
+Victron empfiehlt die Einstellung unter IP-Konfiguration auf Automatisch (DHCP) zu belassen, da eine manuelle Konfiguration nur in sehr seltenen Fällen erforderlich ist.  
 
 Die Kommunikation erfolgt per Modbus UDP Port 502. 
 
