@@ -1,4 +1,8 @@
 
+## Warning Hoymiles Firmware V2.00.04
+
+See here: https://github.com/hoylabs/OpenDTU-OnBattery/wiki/Warning-Hoymiles-Firmware-V2.00.04
+
 ## Hoymiles inverter current readings
 
 The diagram shows 4 inputs and the 2 independent power stages (denoted as R Last) and the shunts (denoted as R Shunt) for the 4 inputs. The shunts are used for current measurement and power control such that the requested power is delivered by the two power stages.
