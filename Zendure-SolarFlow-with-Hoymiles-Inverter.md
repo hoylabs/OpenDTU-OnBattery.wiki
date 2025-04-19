@@ -10,7 +10,7 @@
 
 • Energiezähler Shelly Pro 3EM 
 
-• OpenDTU-onBattery mit DPL („Nulleinspeisung“), Firmware: 2025.02.10 ([2025.02.10](https://github.com/hoylabs/OpenDTU-OnBattery/releases/tag/2025.02.10))  
+• OpenDTU-onBattery mit DPL („Nulleinspeisung“), Firmware: 2025.04.17 ([2025.04.17](https://github.com/hoylabs/OpenDTU-OnBattery/releases/tag/2025.04.17))  
 
 • System-Eigner: [Josef1966](<https://github.com/Josef1966>)
 
