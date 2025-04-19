@@ -1,6 +1,6 @@
 # Konfiguration Solar-System „Zendure-OpenDTU-oB“ 
 
-## System-Zusammensetzung (Status: 02/2025)
+## System-Zusammensetzung (Status: April 2025)
 
 • Speichersystem Zendure SolarFlow mit Hub 2000 und Akku AB2000 
 
