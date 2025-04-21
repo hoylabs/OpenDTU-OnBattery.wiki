@@ -74,7 +74,7 @@ Danach noch den Wechselrichter in der Wechselrichterliste bearbeiten (Auswahl ü
 ![image](https://github.com/user-attachments/assets/70644fdb-01af-4f17-8836-ab5b615ba0c9) 
 ![image](https://github.com/user-attachments/assets/2c5f7a68-d865-4d24-9fbd-893a7494b7ea) 
 
-(Weitere Infos: [Einrichtung Power-Meter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Power-Meter) 
+Weitere Infos: [Einrichtung Power-Meter](https://github.com/helgeerbe/OpenDTU-OnBattery/wiki/Power-Meter) 
 
 **Dynamic Power Limiter (DPL) einrichten:** 
 
