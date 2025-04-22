@@ -56,18 +56,25 @@ openDTU-onBattery supports three operation modes for the Huawei PSU:
 **As of Firmware 2025.01.10 you have the capability to control the HUAWEI with a VP230 board (e.g. the SN65HVD230 CAN-Board).** <br>
 The practical advantage of this feature is that you can use the OpenDTU Fusion board with CAN/Iso shield without requiring additional HW.<br>
 Due to programming limitations of the ESP32 however, you will not be able to use the CAN for other functions like CAN control of the Pylontech and compatible batteries.<br>
-If you want to control your HUAWEI **AND** want to have CAN connection to Pylontech & compatible batteries, you must allocate the VP230 board (e.g. the SN65HVD230 CAN-Board) for the batteries communication and use a MCP2515/TJA1050 CAN shield for the Huwai (description below).
+If you want to control your HUAWEI **AND** want to have CAN connection to Pylontech & compatible batteries, you must allocate the VP230 board (e.g. the SN65HVD230 CAN-Board) for the batteries communication and use a MCP2515/TJA1050 CAN or Joy-IT SBC-CAN01 board for the HUAWEI (description below).
 
 
-For OpenDTU communication, a MCP2515/TJA1050 CAN shield is needed. This CAN bus operates at 125kbit/s.
+`CAN Controller and CAN Transceiver are two different things. `
+`- The MCP2515 boards have both a CAN controller (MCP2515) and a CAN transceiver (e.g. VP230) integrated`
+`- The SN65HVD230 boards have only a CAN transceiver (e.g. VP230)`
 
-Please note: Using the Huawei AC charger in combination with the CMT2300A radio board (for HMT- and HMS-inverters) is supported as of Firmware Version 2024.09.11
+`The ESP32 has an Internal CAN controller (TWAI is the name).`
+`- If you use a SN65HVD230 board (which is only a Tranceiver), the Internal CAN controller of the ESP32 will be used.`
+`In this case the HUAWEI will be controlled by the SN65HVD230 board and the ESP32 internal-CAN Controller. You have a functioning system!`
+`In this case, it is no longer possible to also connect using CANBus to a Pylontech-compatible battery (instead, you will have to control the battery based on voltage readings).`
+`- If you use a MCP2515 board (which is CAN-Controller and a Tranceiver), the internal CAN controller of the ESP32 will not be used and it is free to be used (with a SN65HVD230 board) for the CANBus communication with a battery.`
+ 
 
-Please note that the smaller/cheaper 4-pin shields (SN65HVD230) used for Pylontech battery communication will not work!
+For OpenDTU communication, a MCP2515/TJA1050 CAN or Joy-IT SBC-CAN01 board is needed. This CAN bus operates at 125kbit/s.
 
-![MCP2515 CAN-Bus-Modul 2 - Copy](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/c24be7ff-d54f-4d4d-b451-e094f6a7cb81)
+![Both MCP2515 CAN boards](https://github.com/user-attachments/assets/cc34c0a7-e744-4291-85b3-192335782527)
 
-Since the ESP generally operates at 3.3V power level, these boards also need to be modified in order to output a 5V signal. This can be done by cutting through a circuit path at the back of the board, as documented [in this discussion](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/299) ([more details here](https://forums.raspberrypi.com/viewtopic.php?t=141052)).<br> 
+Since the ESP generally operates at 3.3V power level, the  MCP2515/TJA1050 CAN boards also need to be modified in order to output a 5V signal. This can be done by cutting through a circuit path at the back of the board, as documented [in this discussion](https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/299) ([more details here](https://forums.raspberrypi.com/viewtopic.php?t=141052)).<br> 
 Please be careful not to scratch the surrounding area, otherwise you risk a short circuit to ground.
 
 <img width="300" alt="Umbau RICHTIG" src="https://github.com/user-attachments/assets/7802c82d-23d3-48e0-8497-41203bfd3d15">
