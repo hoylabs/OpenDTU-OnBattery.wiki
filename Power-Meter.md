@@ -78,20 +78,23 @@ Subsequently the JSON Pfad you need to enter is:
 
 Some users have mentioned that their Tasmota report spikes from time to time https://github.com/helgeerbe/OpenDTU-OnBattery/discussions/851
 
-There is a solution to it: Changing the descriptor to send with every change of values:
-
-Tasmota Teleperiod is configurable between 10-300 Seconds. As Standart is 300: Tasmota sends every 5 Minutes. You can go as low as 10 Seconds.
-
-If you need faster than 10 seconds, you have to change the **descriptor**, **the information will be send with every change of values**
-
-1,77070100100700ff@1,P,W,P,**18**  
-the last entry is the number of digits + an optional flag to send the value as fast as possible code = 16 so 16+2 = 18 means 2 digits + fast send
-
-Example:
-
-If your line looks like this:  1,77070100100700ff@1,P,W,P,**0** 
-
-add 0+16=16 and change it to: 1,77070100100700ff@1,P,W,P,**16**
+There are two solutions to it: 
+- CRC-check and increase of IRQ buffer size (on the Tasmota):<br>
+M,=so3 sets serial buffer size, serial IRQ buffer size and serial dump buffer size, thus up to 3 parameters<br>
+It is essential that your irq buffer is large enough to fit your meters sml telegram. some meters have very large ones. so try with 1024 or even 1536
+since the ESP8266 has only one core and no multitasking this is necessary. **On an ESP32 this would be no issue.**<br>
+IRQ buffer it is not set by the CRC option. CRC check is an additional option that ensures data integrity. since sml telegrams have only on crc over the complete telegram your crc buffer has to be large enough.<br>
+This is the correct polling format: http:///cm?cmnd=script?sml[4]   <br>
+[Polling via REST API leads to outliers in MQTT SENSOR data #23342](https://github.com/arendst/Tasmota/discussions/23342)
+ 
+- Changing the descriptor to send with every change of values:<br>
+Tasmota Teleperiod is configurable between 10-300 Seconds. As Standart is 300: Tasmota sends every 5 Minutes. You can go as low as 10 Seconds.<br>
+If you need faster than 10 seconds, you have to change the **descriptor**, **the information will be send with every change of values**<br>
+1,77070100100700ff@1,P,W,P,**18**  <br>
+the last entry is the number of digits + an optional flag to send the value as fast as possible code = 16 so 16+2 = 18 means 2 digits + fast send<br>
+Example:<br>
+If your line looks like this:  1,77070100100700ff@1,P,W,P,**0** <br>
+add 0+16=16 and change it to: 1,77070100100700ff@1,P,W,P,**16**<br>
 
 
 
