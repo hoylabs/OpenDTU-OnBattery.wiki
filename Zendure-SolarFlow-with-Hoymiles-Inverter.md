@@ -1,3 +1,8 @@
+# Support for Zendure Solarflow with local MQTT
+
+for more details look here (many thanks to Vaterlangen for the explanations)
+[Discussion 1873](https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1873)
+
 # Konfiguration Solar-System „Zendure-OpenDTU-oB“ 
 
 ## System-Zusammensetzung (Status: April 2025)
