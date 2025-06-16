@@ -25,9 +25,12 @@ for more details look here (many thanks to Vaterlangen for the explanations)
 
 • Je 2 Solarmodule sind über 2 Y-Verteiler mit den beiden Eingängen am Hub 2000 verbunden. 
 
-• Der Ausgang am Hub 2000 wird über 4-fach-Y-Verteiler auf alle 4 Eingänge am HMS-1600 aufgeteilt.
-Es funktioniert auch mit nur 2 Eingängen am WR (z.B. 1+3 oder 2+4), dann können aber auch nur max. 800W am WR-Ausgang erzeugt werden. 3 Eingänge (z.B. 1, 3 und 4) können auch verwendet werden (max. 1200W am WR-Ausgang, genauso wie bei 4 Eingängen). 
-Bei der Verkabelung zwischen Hub und Wechselrichter ist darauf zu achten, dass gleich lange DC-Kabel mit identischem Querschnitt verwendet werden, siehe auch: [Hinweis zu DC-Kabellängen](<https://github.com/hoylabs/OpenDTU-OnBattery/wiki/Kabell%C3%A4nge%28n%29-zwischen-Batterie-und-Wechselrichter>) 
+• Der Ausgang am Hub 2000 wird über 4-fach-Y-Verteiler auf alle 4 Eingänge am HMS-1600 aufgeteilt.<br>
+Es funktioniert auch mit nur 2 Eingängen am WR (z.B. 1+3 oder 2+4), dann können aber auch nur max. 800W am WR-Ausgang erzeugt werden. <br>
+Es funktioniert auch mit nur 3 Eingängen am WR (z.B. 1, 3 und 4), dann werden max. 1200W am WR-Ausgang (genauso wie bei 4 Eingängen) erzeugt werden. <br>
+Bei der Verkabelung zwischen Hub und Wechselrichter ist darauf zu achten, dass gleich lange DC-Kabel mit identischem Querschnitt verwendet werden, siehe auch: [Hinweis zu DC-Kabellängen](<https://github.com/hoylabs/OpenDTU-OnBattery/wiki/Kabell%C3%A4nge%28n%29-zwischen-Batterie-und-Wechselrichter>) <br>
+**Update von ff-81 (June 2025)** Bei der Verwendung von allen 4 Eingängen am WR haben Anwender bemerkt, die Regelung der MPPTs gerät durcheinander (gefühlt streiten sich hierbei der Ausgang des Hub mit dem Eingang des WR um die Regelung)! Falls die Dynamischer Power Limiter Funktion nicht gut funktioniert bei einer Aufteilung auf alle 4 WR-Eingänge, koennen Sie folgendes probieren: Den Ausgang am Hub 2000 über 4-fach-Y-Verteiler auf 3 Eingänge (1, 3 und 4) am HMS-1600 aufteilen, d.h. ein Strang am Y-Verteiler bleibt unbelegt bzw. wird nicht mit Eingang 2 verbunden. <br>
+![3 Eingänge (1, 3 und 4) am HMS-1600 - Copy](https://github.com/user-attachments/assets/a4a70f47-60e8-43b5-8f18-ff9e7cc9386a)
 
 • Einrichtung des Shelly Pro 3EM erfolgt gemäß folgender Anleitung: [Einrichtung Shelly-PRO-3EM](https://support.efriends.at/hc/de/articles/19283009599005-Shelly-PRO-3EM) 
 
