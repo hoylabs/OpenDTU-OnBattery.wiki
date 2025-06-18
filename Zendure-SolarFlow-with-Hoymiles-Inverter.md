@@ -1,8 +1,3 @@
-# Support for Zendure Solarflow with local MQTT
-
-for more details look here (many thanks to Vaterlangen for the explanations)
-[Discussion 1873](https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1873)
-
 # Konfiguration Solar-System „Zendure-OpenDTU-oB“ 
 
 ## System-Zusammensetzung (Status: April 2025)
@@ -27,10 +22,31 @@ for more details look here (many thanks to Vaterlangen for the explanations)
 
 • Der Ausgang am Hub 2000 wird über 4-fach-Y-Verteiler auf alle 4 Eingänge am HMS-1600 aufgeteilt.<br>
 Es funktioniert auch mit nur 2 Eingängen am WR (z.B. 1+3 oder 2+4), dann können aber auch nur max. 800W am WR-Ausgang erzeugt werden. <br>
-Es funktioniert auch mit nur 3 Eingängen am WR (z.B. 1, 3 und 4), dann werden max. 1200W am WR-Ausgang (genauso wie bei 4 Eingängen) erzeugt werden. <br>
+Es funktioniert auch mit nur 3 Eingängen am WR (z.B. 1, 3 und 4), dann werden max. 1200W am WR-Ausgang (genauso wie bei 4 Eingängen) erzeugt. <br>
+
 Bei der Verkabelung zwischen Hub und Wechselrichter ist darauf zu achten, dass gleich lange DC-Kabel mit identischem Querschnitt verwendet werden, siehe auch: [Hinweis zu DC-Kabellängen](<https://github.com/hoylabs/OpenDTU-OnBattery/wiki/Kabell%C3%A4nge%28n%29-zwischen-Batterie-und-Wechselrichter>) <br>
-**Update von ff-81 (June 2025)** Bei der Verwendung von allen 4 Eingängen am HMS-1600 haben Anwender bemerkt, die Regelung der MPPTs gerät durcheinander (gefühlt streiten sich hierbei der Ausgang des Hub mit dem Eingang des WR um die Regelung)! Die Wechselrichter Firmware spielt dabei auch eine Rolle (vor/nach WR Firmware 2.0.4). Falls die Dynamischer Power Limiter Funktion nicht gut funktioniert bei einer Aufteilung auf alle 4 WR-Eingänge, koennen Sie folgendes probieren: Den Ausgang am Hub 2000 über 4-fach-Y-Verteiler auf 3 Eingänge (1, 3 und 4) am HMS-1600 aufteilen, d.h. ein Strang am Y-Verteiler bleibt unbelegt bzw. wird nicht mit Eingang 2 verbunden. <br>
+
+**Update von ff-81 (June 2025)** Bei der Verwendung von allen 4 Eingängen am HMS-1600 haben Anwender bemerkt, die Regelung der MPPTs gerät durcheinander (gefühlt streiten sich hierbei der Ausgang des Hub mit dem Eingang des WR um die Regelung)! Die Wechselrichter Firmware spielt dabei wohl auch eine Rolle (vor/nach WR-Firmware 2.0.4). Falls die "Dynamischer Power Limiter" Funktion nicht gut funktioniert bei einer Aufteilung auf alle 4 WR-Eingänge, dann kann man folgendes probieren: den Ausgang am Hub 2000 über 4-fach-Y-Verteiler auf 3 Eingänge (1, 3 und 4) am HMS-1600 aufteilen, d.h. ein Strang am Y-Verteiler bleibt unbelegt bzw. wird nicht mit Eingang 2 verbunden. <br>
 ![3 Eingänge (1, 3 und 4) am HMS-1600 - Copy](https://github.com/user-attachments/assets/a4a70f47-60e8-43b5-8f18-ff9e7cc9386a)
+
+Um die Anlage bei Problemen mit allen 4 Eingängen am WR ggf. trotzdem ans Laufen zu bringen, kann man auch noch folgendes versuchen. Dazu die Zendure-Anlage in der nachfolgenden Reihenfolge neu anschließen/starten:
+
+**Zendure-Anlage ausschalten:**
+* Hub ausschalten (Aus-Taste 6 Sekunden drücken)
+* Wechselrichter vom Netz trennen
+* Verbindungskabel Module zum Hub trennen
+* Akku-Kabel vom Hub trennen
+* Verbindungskabel Hub zum Wechselrichter trennen
+
+**Zendure-Anlage einschalten:**
+* Akku mit Hub verbinden
+* Wechselrichter mit Hub verbinden
+* Wechselrichter mit Netz verbinden
+* Module mit Hub verbinden
+
+Wenn es danach nicht läuft, einmal 1 Eingang direkt am Wechselrichter wieder trennen, so dass dann nur noch 3 Eingänge belegt sind. Sollte dies auch nicht funktionieren, dann einen weiteren Eingang trennen - mit nur 2 Eingängen muss es wieder funktionieren.
+Sobald es mit 3 oder 2 Eingängen läuft, die anderen Eingänge am Wechselrichter erneut anschließen. Diese Vorgehensweise hat bei einigen Anwendern geholfen bzw. funktioniert.
+
 
 • Einrichtung des Shelly Pro 3EM erfolgt gemäß folgender Anleitung: [Einrichtung Shelly-PRO-3EM](https://support.efriends.at/hc/de/articles/19283009599005-Shelly-PRO-3EM) 
 
@@ -144,7 +160,10 @@ Weitere Infos: [Einrichtung Power-Meter](https://github.com/helgeerbe/OpenDTU-On
 ![image](https://github.com/user-attachments/assets/544c2213-08c8-4660-b5fc-d380c3219bbd) 
 
 
+**Support for Zendure Solarflow with local MQTT**
 
+for more details look here (many thanks to Vaterlangen for the explanations)
+[Discussion 1873](https://github.com/hoylabs/OpenDTU-OnBattery/discussions/1873)
 
 
 
