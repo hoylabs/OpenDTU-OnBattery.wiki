@@ -26,6 +26,7 @@
 * [[Warning on Victron MPPT 100/20|Warning-about-Victron-MPPT-100-20]]
 * [[Pylontech battery|Pylontech battery]]
 * [[Pytes battery|Pytes Battery]]
+* [[Other batteries|Other-Batteries]]
 * [[Huawei AC PSU|Huawei AC PSU]]
 * [[SBS Unipower Battery|SBS-Unipower-Battery]]
 * [[Jikong JK BMS|Jikong JK BMS]]
