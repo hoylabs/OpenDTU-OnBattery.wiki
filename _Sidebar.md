@@ -8,6 +8,7 @@
 * [[Getting Help|How-to-Search-for-Solutions,-Ask-Questions,-Report-Problems]]
 * [[Hilfe erhalten|Wie-man-nach-Lösungen-sucht,-Fragen-stellt,-Probleme-meldet]]
 * [[Builds & Examples|Builds & Examples]]
+* [[Device Profile examples|device profile examples]]
 
 
 ## Advanced
