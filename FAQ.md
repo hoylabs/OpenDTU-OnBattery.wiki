@@ -30,6 +30,8 @@ Based on the above conditions, OpenDTU-OnBattery will scale the limit appropriat
 ***
 ## Can OpenDTU-OnBattery handle the information of multiple Victron MPPTs?
 
+It is not necessary to connect every Victron MPPT individually with the OpenDTU-OnBattery : If you are using (highly recommended) Victron MPPT SmartSolar models, The Victrons will be connected among them with Bluetooth. In this case, you need to connect only one Victron with the OpenDTU-OnBattery.
+
 As of Firmware 2024.03.23, OpenDTU-OnBattery supports up to two Victron MPPT charge controllers using the VE.Direct interface.
 
 As of Firmware 2024.06.03, OpenDTU-OnBattery supports up to three Victron MPPT charge controllers on ESP32-S3-USB boards (this fiddles with the available hardware UARTs to make it possible to use a third Victron MPPT. If three MPPTs are defined int the pin mapping, you will not be able to use the SmartShunt and JK BMS battery interfaces).
