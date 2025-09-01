@@ -54,7 +54,7 @@ With Battery and AC charging via Huawei Rectifier <br>
 <img width="1024" alt="Schematic - how to charge a System with HuaweiR4850" src="https://github.com/user-attachments/assets/f6568e72-651d-4bed-908f-81bbb93ff119">
 
 
-With Zendure Solar Flow  <br>
+With Zendure Solar Flow (in general, with "smart batteries" <br>
 <img width="1024" alt="Schematic - Zendure Solar Flow" src="https://github.com/user-attachments/assets/8cca5808-ea8f-4981-b82c-d5e97b89496f">
 
 
