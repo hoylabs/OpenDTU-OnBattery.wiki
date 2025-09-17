@@ -6,6 +6,14 @@ The 20%-80% SOC myth for LiFePO4 Batteries
 https://www.youtube.com/watch?v=DQeUYJoTpzg
 
 ***
+[Finding 20% and 80% SOC with LiFePO4. Why charging current and charging speed matters!](https://www.youtube.com/watch?v=qZg4Jxftw-c)
+
+It shows the tests on a 100Ah cell with different voltage and power.
+Only at 3,45V & 3,50V the cell is charged fully, no matters how much power flows into it (5A - 40A)
+Charging at lower voltages (e.g. 3,40V) it is important to lower the power to 5-10A in order to charge it fully. 
+<img width="1083" height="337" alt="image" src="https://github.com/user-attachments/assets/31b6498c-ea7e-4bc3-96d5-8c6e78286b0c" />
+
+***
 ### The maximum charge and discharge current is limited to 25A, but the Pylontech data sheet tells me the maximum is 100A
 The maximum current is limited to keep the battery healthy and reach the 10 year guarantee. 
 
