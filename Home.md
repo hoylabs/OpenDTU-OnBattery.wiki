@@ -8,7 +8,7 @@ OpenDTU-OnBattery is a fork of [OpenDTU](https://github.com/tbnobody/OpenDTU) by
 The main idea behind this fork (project):
 *  Use the extra energy to change batteries: Limit the amount of unused solar energy from small solar installations (in German "Balkonkraftwerke") that is otherwise injected into the electricity network without the user receiving any money. <br>
 Instead of giving it away, this **unused solar energy can now be stored into a battery for later use.**<br>
-*  Dynamically adjust the power output of many (HOYMILES) inverters in order maximize battery usage while avoiding consuming energy from the electricity network. 
+*  **Dynamically adjust** the power output of **multiple inverters** (HOYMILES) in order maximize battery usage while avoiding consuming energy from the electricity network. 
 *  OpenDTU-OnBattery can also be used without a battery installed: It will dynamically adjust the power output many (HOYMILES) inverters in order to **avoid surplus solar energy being sent to the electricity network!** A great contribution to the stability of the electricity network as it prevents dangerous "overproduction" peaks during summer.
 
 
