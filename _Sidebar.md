@@ -49,6 +49,7 @@
 * [[24V Battery issues with Hoymiles|24V-Battery-issues-with-Hoymiles]]
 
 ## Other
+* [[Fuses and Circuit-breakers|Fuses-and-Circuit-breakers]]
 * [[Home Assistant|Home-Assistant]]
 * [[Grafana Dashboard|Grafana-Dashboard]]
 * [[XXL Balkonkraftwerk 1500 Watt und mehr! Worauf Ihr achten solltet!|XXL-Balkonkraftwerk-1500-Watt-und-mehr!-Worauf-Ihr-achten-solltet!]]
