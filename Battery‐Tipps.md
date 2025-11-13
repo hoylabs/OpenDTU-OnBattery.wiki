@@ -108,7 +108,10 @@ A better average is the monthly one:
 ***
 
 ### Should you use 100% percent of your battery capacity each time?
-Apparently you should not! Opinions differ on how much you should use. You should form your own opinion on this (and read the manual of your battery).
+Opinions differ on how much you should use. 
+Lately, the opinion is, You should not charge it to 100% and leave it fully charge without using it.<br>
+You can however charge your battery up to 100% percent if you are going to start using it (thus discharging) immediately.<br>
+You should form your own opinion on this (and read the manual of your battery).<br>  
 
 Nevertheless, all say that you should not drain your battery down to zero 0 % percent and that you should avoid charging it to 100% percent.
 
