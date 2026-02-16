@@ -63,5 +63,5 @@
 * [[Making Cables for your HOYMILES‐CAUTION|Making-Cables-for-your-HOYMILES-‐-CAUTION]]
 * [[Network connection lost (regularly)|Network-connection-lost-(regularly)]]
 
-## troubleshooting
+## Troubleshooting
 * [[ESP32 Resets/Reboots|Unintentional ESP32 Resets/Reboots - Identifying]]
