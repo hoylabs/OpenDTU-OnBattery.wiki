@@ -64,4 +64,4 @@
 * [[Network connection lost (regularly)|Network-connection-lost-(regularly)]]
 
 ## Troubleshooting
-* [[ESP32 Resets/Reboots|Unintentional ESP32 Resets/Reboots - Identifying]]
+* [[ESP32 Resets/Reboots|Unintentional ESP32 Resets Reboots]]
