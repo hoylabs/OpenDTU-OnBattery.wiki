@@ -1,7 +1,7 @@
-There are "intended reboots," which are triggered by a deliberate process, such as installing new software, and "**unintended** reboots," which occur unexpectedly. If "**unintended** reboots" occur frequently, they can significantly disrupt the system's operation.<br>
-But before we can tackle fixing the reboot issue, we first need to find the root cause. And that's not too difficult, because the ESP32 is equipped with reset cause logging, which tells you what caused the reboot, and because that's already implemented.<br>
+There are "intentional restarts," which are triggered by a user-directed process, such as installing new software, and "**unintended** reboots," which occur unexpectedly. If "**unintended** reboots" occur frequently, they can significantly disrupt the system's operation.<br>
+However, before we can address the restart problem, we first need to find the reason for the restart. And that's not too difficult, because the ESP32 is equipped with reset cause logging, which tells you what caused the reboot, and that's already implemented.<br>
 
-However, this is not possible on every ESP32 board, not with every power supply, and certainly not if there is also a serial connection.<br>
+This is not possible on every ESP32 board, not with every power supply, and certainly not if there is also a serial connection.<br>
 Therefore, I would recommend proceeding as follows:
 
 * Disconnect the ESP32 board from the power supply, wait a few seconds, and then reconnect it. However... Do not use a serial connection under any circumstances. For example, do not connect it to a PC's USB port.
