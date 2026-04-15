@@ -16,3 +16,5 @@ If you see messages like "Vbat power on reset" or "Reset when the vdd voltage is
 For all other causes, I recommend opening an issue.
 
 If you want to know more about the 16 reboot causes, check this: [ESP32 Reset Reason](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/reset_reason.html)
+
+A reboot can also be triggered by the DPL Timeout Counter. More information can be found here: [Timeout Counter](https://opendtu-onbattery.net/firmware/mqtt_topics/#timeout-counter)
