@@ -64,11 +64,12 @@ We start with the easy way:
 ### #4.1 Create a Logfile datei with Console
 
 - Log in to your OpenDTU-onBattery web interface
-- Navigate to the settings page of the function you are having problems with, in this example "Settings" => "Dynamic Power Limiter"
-- Activate "Detailed logging" and save the change to the settings by clicking on the button below the form
-- **De**activate "Detailed logging" under "Settings" => "DTU" (exception: you are sure that your problem is related to the communication between OpenDTU-OnBattery and the inverter) and save the change to the settings by clicking on the button below the form
+- Navigate to the Settings page, Logging
+- Select the function you have problems with and from the drop-down menu switch from "Inherit from default" to "(I) Info", "(D) Debug" or "(V) Verbose" 
+- Save the change
+- Warning: A too detailed log level of the ESP-IDF Core module can significantly impact performance and lead to unpredictable behavior. **The log level setting should only be temporarily adjusted for targeted troubleshooting.** The default setting 'Error' is sufficient for normal operation.
  
-![DPL 01](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/7ba1cd1f-48c0-4c3f-8194-5d1023aa0081)
+<img width="930" height="1505" alt="image" src="https://github.com/user-attachments/assets/f07df80b-e6b1-44c9-a55e-4aa7e15a7bbf" />
 
 Go sto Info =>Console
  
