@@ -71,7 +71,7 @@ We start with the easy way:
  
 <img width="930" height="1505" alt="image" src="https://github.com/user-attachments/assets/f07df80b-e6b1-44c9-a55e-4aa7e15a7bbf" />
 
-Go sto Info =>Console
+Go to Info =>Console
  
 ![Konsole1](https://github.com/helgeerbe/OpenDTU-OnBattery/assets/129660360/493725fd-2e02-462e-b2eb-51c4165291dd)
 
