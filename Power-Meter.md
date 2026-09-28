@@ -156,7 +156,7 @@ As soon as the Tibber-Bridge web server has been activated, the credentials can 
 
 **'{IP}'** is to be replaced with the IP of the bridge, e.g. **'http://10.133.70.1/data.json?node_id=1'**
 
-Seit September 2026 ist der string leicht geändert:
+Since September 2026 the necessary string has been slightly modified by tibber:
 **'http://10.133.70.1/node_data.json?node_id=1'**
 
 Select authorization type `Basic` and enter `admin` as Username and the password obtained in step 1 above.
